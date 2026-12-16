@@ -1,0 +1,26 @@
+{
+  "name": "MTGUARD Pay",
+  "short_name": "MTGUARD Pay",
+  "start_url": "/portal",
+  "display": "standalone",
+  "background_color": "#111C36",
+  "theme_color": "#111C36",
+  "icons": [
+    {
+      "src": "/assets/brand/mtguard-app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/brand/mtguard-app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/brand/mtguard-favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# One-shot job (alternative to amlg-scheduler.service). Triggered by amlg-audit-ship.timer.
+[Unit]
+Description=AML Guardian job: audit-ship
+OnFailure=amlg-alert@%n.service
+
+[Service]
+Type=oneshot
+User=amlg
+Group=amlg
+WorkingDirectory=/opt/amlg/backend
+EnvironmentFile=/etc/amlg/amlg.env
+ExecStart=/opt/amlg/.venv/bin/python manage.py audit-ship
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0077
+ProtectSystem=strict
+ReadWritePaths=/var/lib/amlg /var/log/amlg-audit

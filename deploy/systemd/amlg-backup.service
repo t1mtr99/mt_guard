@@ -1,0 +1,15 @@
+# One-shot job (alternative to amlg-scheduler.service). Triggered by amlg-backup.timer.
+[Unit]
+OnFailure=amlg-alert@%n.service
+Description=AML Guardian job: backup
+
+[Service]
+Type=oneshot
+User=amlg
+Group=amlg
+WorkingDirectory=/opt/amlg/backend
+EnvironmentFile=/etc/amlg/amlg.env
+ExecStart=/opt/amlg/.venv/bin/python manage.py backup
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0077

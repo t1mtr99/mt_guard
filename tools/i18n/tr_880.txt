@@ -1,0 +1,179 @@
+880|Revue|مراجعة
+881|Révoquer|إلغاء
+882|Tout révoquer|إلغاء الكل
+883|Révoquer ce client ?|إلغاء هذا العميل؟
+884|Révoqué|ملغى
+885|Risque|الخطر
+886|Répartition du risque|توزيع المخاطر
+887|Niveaux de risque (score 0–100)|مستويات الخطر (الدرجة 0–100)
+888|Score de risque|درجة الخطر
+889|Score de risque {s}/100|درجة الخطر {s}/100
+890|Rôle|الدور
+891|Rôles et autorisations|الأدوار والصلاحيات
+892|Renouveler|تدوير
+893|Renouveler les secrets ?|تدوير الأسرار؟
+894|Renouvellement demandé. Un deuxième administrateur doit l’approuver.|طُلب التدوير. يجب أن يوافق عليه مسؤول ثانٍ.
+895|Lignes|الأسطر
+896|Règle|القاعدة
+897|Poids des règles (points ajoutés quand la règle se déclenche ; 0 la désactive)|أوزان القواعد (نقاط تُضاف عند تفعيل القاعدة؛ 0 يعطّلها)
+898|Base de règles (explicable)|القواعد الأساسية (قابلة للتفسير)
+899|Base de règles (pas un modèle entraîné) · {v} · évaluée le {d}|القواعد الأساسية (ليست نموذجًا مدرَّبًا) · {v} · قُيّمت في {d}
+900|Base de règles · rules-1.0.0|القواعد الأساسية · rules-1.0.0
+901|Règle :|القاعدة:
+902|Lancer la détection|تشغيل الكشف
+903|Lancez la détection pour noter les transactions existantes.|شغّل الكشف لتقييم المعاملات الموجودة.
+904|Lancez la détection pour noter cette transaction.|شغّل الكشف لتقييم هذه المعاملة.
+905|Hexadécimal SHA-1/SHA-256, deux-points autorisés.|ست عشري SHA-1/SHA-256، النقطتان مسموحتان.
+906|Empreinte SHA-256 (facultatif)|بصمة SHA-256 (اختياري)
+907|Sam|السبت
+908|Enregistrer|حفظ
+909|Enregistrer les modifications|حفظ التغييرات
+910|Enregistrer les seuils|حفظ العتبات
+911|Scanner|مسح
+912|Scanner un code QR|مسح رمز QR
+913|Renouvellement planifié|تدوير مجدول
+914|Périmètre|النطاق
+915|Portées|الصلاحيات
+916|Portées (moindre privilège)|الصلاحيات (أدنى امتياز)
+917|Dérive des scores (PSI, 30 derniers jours vs les 90 précédents)|انحراف الدرجات (PSI، آخر 30 يومًا مقابل 90 يومًا قبلها)
+918|{n} transactions notées · {m} avec une alerte|تم تقييم {n} معاملة · {m} مع تنبيه
+919|Noté {score}/100 ({level})|التقييم {score}/100 ({level})
+920|Les scores proviennent du modèle configuré. Les explications des règles restent jointes à chaque résultat.|الدرجات من النموذج المُعدّ. تبقى تفسيرات القواعد مرفقة بكل نتيجة.
+921|Scores : base de règles|الدرجات: القواعد الأساسية
+922|Exécutions de notation|عمليات التقييم
+923|Rechercher|بحث
+924|Rechercher un ID|البحث بالمعرّف
+925|Rechercher des produits et services|البحث عن منتجات وخدمات
+926|Cookies sécurisés (HTTPS uniquement)|ملفات تعريف آمنة (HTTPS فقط)
+927|Sécurité|الأمان
+928|Centre de sécurité|مركز الأمان
+929|Posture de sécurité|الوضع الأمني
+930|Jeton de sécurité manquant ou invalide. Rechargez la page.|رمز الأمان مفقود أو غير صالح. أعد تحميل الصفحة.
+931|Tout voir|عرض الكل
+932|Sélectionnez une alerte|اختر تنبيهًا
+933|Envoyer de l’argent|إرسال أموال
+934|Envoyer à|إرسال إلى
+935|Envoyer en revue|إرسال للمراجعة
+936|Émetteur|المرسل
+937|Identifiant de l’émetteur|معرّف المرسل
+938|Jours actifs de l’émetteur|أيام نشاط المرسل
+939|Écart-type des montants de l’émetteur|الانحراف المعياري لمبالغ المرسل
+940|Montant moyen de l’émetteur|متوسط مبالغ المرسل
+941|L’émetteur n’a aucun lieu habituel enregistré|ليس للمرسل أماكن معتادة مسجلة
+942|Montant maximum de l’émetteur|أكبر مبلغ للمرسل
+943|Montant minimum de l’émetteur|أصغر مبلغ للمرسل
+944|Émetteur ou destinataire|المرسل أو المستلم
+945|Identifiant utilisateur de l’émetteur|معرّف المستخدم المرسل
+946|Lieux habituels de l’émetteur : {l}|الأماكن المعتادة للمرسل: {l}
+947|Émetteurs|المرسلون
+948|Émetteurs / destinataires|المرسلون / المستلمون
+949|Émetteurs sur cette IP|المرسلون على هذا العنوان
+950|Émetteurs sur cet appareil|المرسلون على هذا الجهاز
+951|Émetteurs par IP|المرسلون لكل IP
+952|Émetteurs par appareil|المرسلون لكل جهاز
+953|Les opérations sensibles ne prennent effet qu’après l’approbation d’un deuxième administrateur (principe des quatre yeux). Les demandes expirent après 24 heures.|لا تسري العمليات الحساسة إلا بعد موافقة مسؤول ثانٍ (مبدأ العيون الأربع). تنتهي الطلبات بعد 24 ساعة.
+954|Envoyé|مُرسَل
+955|Service|خدمة
+956|Session terminée|انتهت الجلسة
+957|Session introuvable|الجلسة غير موجودة
+958|Défini par la détection · {d}|حدّده الكشف · {d}
+959|Configurer|إعداد
+960|Configurer maintenant|الإعداد الآن
+961|Configurer la double authentification|إعداد المصادقة الثنائية
+962|Configurer la double authentification|إعداد المصادقة الثنائية
+963|Configurez la double authentification pour continuer.|أعدّ المصادقة الثنائية للمتابعة.
+964|Paramètres|الإعدادات
+965|Sections des paramètres|أقسام الإعدادات
+966|Gravité|الخطورة
+967|Part|الحصة
+968|Part de l’historique de l’émetteur à cette heure|حصة سجل المرسل في هذه الساعة
+969|IP partagée|IP مشترك
+970|IP partagées (2+ émetteurs)|عناوين IP مشتركة (مرسلان أو أكثر)
+971|Partagé par plusieurs émetteurs|مشترك بين عدة مرسلين
+972|Appareil partagé|جهاز مشترك
+973|Appareils partagés (2+ émetteurs)|أجهزة مشتركة (مرسلان أو أكثر)
+974|Les parts couvrent tous les statuts de la période ; les autres panneaux suivent le filtre de statut.|تشمل الحصص كل الحالات في الفترة؛ وتتبع اللوحات الأخرى تصفية الحالة.
+975|Boutique|المتجر
+976|Affiché une seule fois.|يُعرض مرة واحدة.
+977|Se connecter|تسجيل الدخول
+978|Connectez-vous pour continuer.|سجّل الدخول للمتابعة.
+979|Connexion · AML Guardian|تسجيل الدخول · AML Guardian
+980|Se déconnecter|تسجيل الخروج
+981|Se déconnecter partout|تسجيل الخروج من كل مكان
+982|Se déconnecter partout met fin à toutes les sessions et retire tous les appareils de confiance. Changez ensuite votre mot de passe.|تسجيل الخروج من كل مكان ينهي كل الجلسات ويزيل كل الأجهزة الموثوقة. ثم غيّر كلمة مرورك.
+983|Se déconnecter partout ?|تسجيل الخروج من كل مكان؟
+984|Déconnecter les autres sessions|إنهاء الجلسات الأخرى
+985|Connexion|تسجيل الدخول
+986|E-mail de connexion|بريد تسجيل الدخول
+987|Connexions|عمليات تسجيل الدخول
+988|Signal|الإشارة
+989|Signaux|الإشارات
+990|Signaux déclenchés|الإشارات المفعّلة
+991|Connecté en tant que {name}.|متصل باسم {name}.
+992|Secret de signature|سرّ التوقيع
+993|Secret de signature (HMAC)|سرّ التوقيع (HMAC)
+994|Simuler : exécutée|محاكاة: منفّذة
+995|Simuler : échouée|محاكاة: فاشلة
+996|Simulée par le simulateur de démonstration|محاكاة بواسطة محاكي العرض
+997|Exécution simulée enregistrée|تم تسجيل التنفيذ المحاكى
+998|Mode simulation|وضع المحاكاة
+999|Depuis|منذ
+1000|Taille|الحجم
+1001|Aller au contenu|الانتقال إلى المحتوى
+1002|Certains détails demandent votre attention.|بعض التفاصيل تحتاج انتباهك.
+1003|Certains champs sont invalides.|بعض الحقول غير صالحة.
+1004|Certains seuils sont invalides.|بعض العتبات غير صالحة.
+1005|Une erreur s’est produite|حدث خطأ ما
+1006|Trier les alertes|ترتيب التنبيهات
+1007|Personnel|الموظفون
+1008|Personnel et rôles|الموظفون والأدوار
+1009|Comptes du personnel|حسابات الموظفين
+1010|Saisie par le personnel|إدخال من الموظفين
+1011|Connexion du personnel|دخول الموظفين
+1012|Commencer la configuration|بدء الإعداد
+1013|Commencez d’abord la configuration.|ابدأ الإعداد أولًا.
+1014|État|الحالة
+1015|Statut|الحالة
+1016|Répartition des statuts|توزيع الحالات
+1017|Historique des statuts|سجل الحالات
+1018|Les valeurs de statut ne sont pas fixées par le modèle de référence ; utilisez celles de votre établissement.|قيم الحالة غير محددة في النموذج المرجعي؛ استعمل قيم مؤسستك.
+1019|Statut {s}|الحالة {s}
+1020|Validité de la vérification renforcée|صلاحية التحقق الإضافي
+1021|Fractionnement : borne basse en part du montant important (0,5–0,99)|التجزئة: الحد الأدنى كنسبة من المبلغ الكبير (0.5–0.99)
+1022|Fractionnement : paiements proches du seuil par jour|التجزئة: مدفوعات قريبة من العتبة في اليوم
+1023|Dim|الأحد
+1024|Suspendre|تعليق
+1025|Suspendre l’accès au portail|تعليق الوصول إلى البوابة
+1026|Suspendre l’accès au portail ?|تعليق الوصول إلى البوابة؟
+1027|Suspendu|معلّق
+1028|Suspect|مشبوه
+1029|Suspect (moyen et plus)|مشبوه (متوسط فأعلى)
+1030|Suspects uniquement|المشبوهة فقط
+1031|Système|النظام
+1032|Système et sauvegardes|النظام والنسخ الاحتياطية
+1033|Activité du système|نشاط النظام
+1035|Piste d’audit infalsifiable|سجل تدقيق يكشف التلاعب
+1036|Falsification détectée|تم اكتشاف تلاعب
+1037|Cible|الهدف
+1038|Identifiant fiscal (NIF)|رقم التعريف الجبائي (NIF)
+1039|Le numéro de compte ou le code d’activation n’est pas valide, ou le code a expiré.|رقم الحساب أو رمز التفعيل غير صالح، أو انتهت صلاحية الرمز.
+1040|L’approbation ne correspond pas aux détails actuels de la transaction. Un nouvel examen est requis.|الموافقة لا تطابق تفاصيل المعاملة الحالية. مطلوب مراجعة جديدة.
+1041|L’approbation ne correspond plus aux détails de la transaction. Elle ne peut pas être exécutée sans nouvel examen.|لم تعد الموافقة تطابق تفاصيل المعاملة. لا يمكن تنفيذها دون مراجعة جديدة.
+1042|La banque n’a pas encore publié de produits ou services.|لم ينشر البنك منتجات أو خدمات بعد.
+1043|La caméra n’est pas disponible. Saisissez plutôt le code imprimé sous l’image QR.|الكاميرا غير متاحة. اكتب الرمز المطبوع أسفل صورة QR بدلًا من ذلك.
+1044|Le catalogue est vide|الكتالوج فارغ
+1045|Le code ne correspond pas. Vérifiez l’heure de votre téléphone et réessayez.|الرمز غير مطابق. تحقق من ساعة هاتفك وأعد المحاولة.
+1046|Le client est déconnecté immédiatement et ne peut plus se connecter ni payer depuis le portail tant que l’accès n’est pas rétabli.|يُسجَّل خروج العميل فورًا ولا يمكنه الدخول أو الدفع من البوابة حتى استعادة الوصول.
+1047|Le portail client nécessite JavaScript.|تتطلب بوابة العملاء تفعيل JavaScript.
+1048|Le tableau de bord se remplit à partir des données réelles. Ajoutez des utilisateurs et des transactions, ou importez-les depuis des fichiers CSV.|تمتلئ لوحة القيادة من السجلات الحقيقية. أضف مستخدمين ومعاملات أو استوردها من ملفات CSV.
+1049|Les données violent une contrainte de la base.|البيانات تخالف قيدًا في قاعدة البيانات.
+1050|Le simulateur d’exécution est désactivé en mode bancaire réel.|محاكي التنفيذ معطّل في الوضع البنكي الحقيقي.
+1051|Le fichier doit être un CSV encodé en UTF-8.|يجب أن يكون الملف CSV بترميز UTF-8.
+1052|L’intégrité de l’approbation est vérifiée, puis la transaction est transmise une seule fois au système de paiement. Ce n’est pas répétable.|يُتحقق من سلامة الموافقة ثم تُسلَّم المعاملة لنظام الدفع مرة واحدة. لا يمكن تكرار ذلك.
+1053|Le commerçant de ce code QR est inconnu.|التاجر في رمز QR هذا غير معروف.
+1054|Le paiement n’a pas pu être envoyé.|تعذّر إرسال الدفع.
+1055|Le paiement a été approuvé et est en cours de traitement par la banque.|تمت الموافقة على الدفع وهو قيد المعالجة لدى البنك.
+1056|Le paiement a été approuvé mais son exécution a échoué. Aucun argent n’a été prélevé.|تمت الموافقة على الدفع لكن تنفيذه فشل. لم يُقتطع أي مبلغ.
+1057|Le paiement a été exécuté. Dans cette démonstration, l’exécution est simulée : aucun argent n’a circulé.|تم تنفيذ الدفع. في هذا العرض التجريبي التنفيذ محاكى: لم تتحرك أي أموال.
+1058|Les secrets précédents restent valables 24 heures pour que la banque bascule sans interruption.|تبقى الأسرار السابقة صالحة 24 ساعة ليتمكن البنك من التحويل دون انقطاع.
+1059|L’enregistrement est référencé par d’autres ou fait référence à un enregistrement manquant.|السجل مرتبط بسجلات أخرى أو يشير إلى سجل مفقود.

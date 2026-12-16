@@ -1,0 +1,8 @@
+# Called by OnFailure= of the job units. Writes to the journal at error level; replace the
+# command by your paging tool (mail, Teams/Slack webhook...). AMLG_ALERT_WEBHOOK is also used by the app.
+[Unit]
+Description=AML Guardian alert for %i
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/logger -p user.err -t amlg "AML Guardian unit %i failed - check: journalctl -u %i"

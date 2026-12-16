@@ -1,0 +1,15 @@
+# Fails (and triggers OnFailure) when a scheduled job failed or is overdue.
+[Unit]
+Description=AML Guardian: scheduled jobs health check
+OnFailure=amlg-alert@%n.service
+
+[Service]
+Type=oneshot
+User=amlg
+Group=amlg
+WorkingDirectory=/opt/amlg/backend
+EnvironmentFile=/etc/amlg/amlg.env
+ExecStart=/opt/amlg/.venv/bin/python manage.py jobs --check
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0077

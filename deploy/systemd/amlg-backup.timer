@@ -1,0 +1,10 @@
+[Unit]
+Description=Run AML Guardian job backup on schedule
+
+[Timer]
+OnCalendar=*-*-* 02:00:00
+Persistent=true
+RandomizedDelaySec=10
+
+[Install]
+WantedBy=timers.target

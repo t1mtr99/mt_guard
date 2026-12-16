@@ -1,0 +1,176 @@
+340|Chaque code fonctionne une fois si vous perdez votre téléphone. Ils ne seront plus affichés.|كل رمز يعمل مرة واحدة إذا فقدت هاتفك. لن تُعرض مرة أخرى.
+341|Chaque règle déclenchée ajoute son poids à un score de 0 à 100. Les résultats sont explicables et ne sont pas des prédictions d’un modèle entraîné.|كل قاعدة تُفعَّل تضيف وزنها إلى درجة من 0 إلى 100. النتائج قابلة للتفسير وليست تنبؤات نموذج مدرَّب.
+342|Modifier|تعديل
+343|Modifier le code QR|تعديل رمز QR
+344|Modifier le produit / service|تعديل المنتج / الخدمة
+345|Modifier la transaction|تعديل المعاملة
+346|Modifier l’utilisateur|تعديل المستخدم
+347|E-mail|البريد الإلكتروني
+348|E-mail de connexion|البريد الإلكتروني لتسجيل الدخول
+349|Activer|تفعيل
+350|Activé|مفعّل
+351|Source de la clé de chiffrement|مصدر مفتاح التشفير
+352|Moteur|المحرّك
+354|Entrée|إدخال
+355|Saisissez un numéro de compte, d’identité ou un NIF complet.|أدخل رقم حساب أو رقم هوية أو NIF كاملًا.
+356|Saisissez le code à 6 chiffres de votre application d’authentification.|أدخل الرمز المكوّن من 6 أرقام من تطبيق المصادقة.
+357|Saisissez le code à 6 chiffres affiché par l’application.|أدخل الرمز المكوّن من 6 أرقام الذي يعرضه التطبيق.
+358|Entité|الكيان
+359|Environnement (AMLG_SECRET_KEY)|متغير البيئة (AMLG_SECRET_KEY)
+360|Escaladée|مُصعَّدة
+362|Chaque appel :|كل نداء:
+363|Chaque entrée est chaînée à la précédente par un hachage à clé : modifier, supprimer ou insérer une entrée rompt la chaîne.|كل سجل مرتبط بالسابق ببصمة مفتاحية: تعديل سجل أو حذفه أو إدراجه يكسر السلسلة.
+364|Chaque transaction signalée a été traitée, ou rien n’a encore dépassé le seuil.|تمت معالجة كل معاملة مُبلَّغ عنها، أو لم يتجاوز شيء العتبة بعد.
+365|Chaque paiement est vérifié par le système antifraude de la banque avant d’être finalisé.|يُفحص كل دفع بنظام مكافحة الاحتيال للبنك قبل إتمامه.
+366|Chaque paiement avec ses parties, produit, code QR et score de risque|كل دفعة مع أطرافها ومنتجها ورمز QR ودرجة الخطر
+367|Chaque score expliqué règle par règle|كل درجة مُفسَّرة قاعدةً بقاعدة
+368|Chaque transaction est notée de nouveau dans l’ordre chronologique avec les seuils actuels. Les alertes déjà en cours d’enquête gardent leur statut.|يُعاد تقييم كل معاملة بالترتيب الزمني بالعتبات الحالية. التنبيهات قيد التحقيق تحتفظ بحالتها.
+369|Tout, y compris les comptes du personnel, les seuils, les imports, les re-notations complètes, le journal d’audit et les secondes approbations des opérations sensibles. Les administrateurs d’une banque sont limités à leur banque.|كل شيء، بما في ذلك حسابات الموظفين والعتبات والاستيراد وإعادة التقييم الكاملة وسجل التدقيق والموافقة الثانية على العمليات الحساسة. مسؤولو البنك محصورون في بنكهم.
+370|Identifiant exact|معرّف مطابق
+371|Exécutée|منفّذة
+372|Les transactions exécutées ne sont jamais modifiées ni supprimées. Une contre-passation est enregistrée à côté de l’original, qui reste inchangé. Un deuxième administrateur doit l’approuver.|المعاملات المنفّذة لا تُعدَّل ولا تُحذف أبدًا. يُسجَّل عكس العملية بجانب الأصل الذي يبقى دون تغيير. يجب أن يوافق عليه مسؤول ثانٍ.
+373|Exécution|التنفيذ
+374|Exécution simulée — rien n’a été transféré.|تنفيذ محاكى — لم يُحوَّل أي شيء.
+375|Les scores existants gardent leur valeur jusqu’à une nouvelle détection.|تحتفظ الدرجات الحالية بقيمها حتى إعادة تشغيل الكشف.
+376|Expiration|انتهاء الصلاحية
+377|Expiré|منتهي الصلاحية
+378|Code QR expiré|رمز QR منتهي الصلاحية
+379|Expiré maintenant|منتهٍ الآن
+380|Expire|ينتهي
+381|Expire le {d}|ينتهي في {d}
+382|Échéance|تاريخ الانتهاء
+383|Expliquez la décision.|اشرح القرار.
+384|Exporter en CSV|تصدير CSV
+385|Exporter l’activité en CSV|تصدير النشاط CSV
+386|Copie d’audit externe|نسخة تدقيق خارجية
+387|Échouée|فشلت
+388|Faux positif|إنذار كاذب
+389|Données fictives, uniquement pour la démonstration.|بيانات وهمية للعرض التجريبي فقط.
+390|Fichier|الملف
+391|Fichier trop volumineux.|الملف كبير جدًا.
+392|Filtres|عوامل التصفية
+393|Les attributs définitifs de PRODUCT_SERVICE sont encore en attente de validation (point de décision 3) ; tous les champs sauf le nom sont facultatifs.|الخصائص النهائية لـ PRODUCT_SERVICE ما زالت تنتظر الاعتماد (نقطة القرار 3)؛ كل الحقول اختيارية ما عدا الاسم.
+394|Activité financière et signaux de fraude sur l’ensemble de la plateforme|النشاط المالي وإشارات الاحتيال على مستوى المنصة
+395|Rechercher|بحث
+396|Rechercher par identifiant|البحث بالمعرّف
+397|Rechercher par identifiant exact|البحث بمعرّف مطابق
+398|Déclenchements|مرات التفعيل
+399|Prénom|الاسم
+400|Vu pour la première fois|أول ظهور
+401|Signalé|مُبلَّغ عنه
+402|Pour|مقابل
+403|Pour les clients qui ont déjà un compte à la banque.|للعملاء الذين لديهم حساب لدى البنك بالفعل.
+404|Pour votre protection, notre équipe vérifiera ce paiement avant qu’il puisse aboutir.|لحمايتك، سيتحقق فريقنا من هذا الدفع قبل إتمامه.
+406|Fraude et risque|الاحتيال والمخاطر
+407|Tendance de la détection de fraude|اتجاه كشف الاحتيال
+408|Renseignement antifraude|استخبارات مكافحة الاحتيال
+409|Fréquence|التكرار
+410|Fréquence et horaire|التكرار والوقت
+411|Changements d’appareil fréquents|تغييرات متكررة للجهاز
+412|Ven|الجمعة
+413|De|من
+414|De votre application d’authentification, ou l’un de vos codes de récupération.|من تطبيق المصادقة، أو أحد رموز الاسترداد.
+415|De votre application d’authentification. Téléphone perdu ? Utilisez un de vos codes de récupération.|من تطبيق المصادقة. فقدت هاتفك؟ استعمل أحد رموز الاسترداد.
+416|Nom complet|الاسم الكامل
+417|Général|عام
+418|Indiquez un motif (au moins 3 caractères).|اذكر سببًا (3 أحرف على الأقل).
+419|Remettez ce code au client par un canal de confiance (agence, téléphone enregistré). Il n’est affiché qu’une fois.|سلّم هذا الرمز للعميل عبر قناة موثوقة (الوكالة، الهاتف المسجّل). يُعرض مرة واحدة.
+420|Fourni par votre banque. Valable 48 heures, usage unique.|يقدّمه بنكك. صالح 48 ساعة ولاستعمال واحد.
+421|Aller au portail client|الذهاب إلى بوابة العملاء
+422|Aller à une transaction, un utilisateur ou un QR par ID|انتقل إلى معاملة أو مستخدم أو QR بالمعرّف
+423|Regrouper par|تجميع حسب
+424|Guardian Pay · Portail client|Guardian Pay · بوابة العملاء
+425|Point de terminaison HTTPS|عنوان HTTPS
+426|Transmettre|تسليم
+427|Transmettre pour exécution|تسليم للتنفيذ
+428|Transmettre pour exécution ?|تسليم للتنفيذ؟
+429|Transmise pour exécution|سُلّمت للتنفيذ
+430|A accès au portail.|لديه وصول إلى البوابة.
+431|Élevé|مرتفع
+432|Montant élevé, peu d’historique|مبلغ مرتفع وسجل قليل
+433|Fréquence quotidienne élevée|تكرار يومي مرتفع
+434|Élevé à partir de|مرتفع ابتداءً من
+435|Score le plus élevé|أعلى درجة
+436|Historique|السجل
+437|Accueil|الرئيسية
+438|Heure|الساعة
+439|Comment les transactions sont notées, quels signaux se déclenchent et ce que le modèle de données ne peut pas encore détecter|كيف تُقيَّم المعاملات، وأي الإشارات تُفعَّل، وما لا يستطيع نموذج البيانات كشفه بعد
+440|Je confirme que cette transaction doit être bloquée.|أؤكد أن هذه المعاملة يجب حظرها.
+441|Je les ai enregistrés|لقد حفظتها
+442|Je les ai enregistrés — continuer|لقد حفظتها — متابعة
+443|Je les ai conservés en lieu sûr|حفظتها في مكان آمن
+444|Numéro d’identité|رقم الهوية
+445|Adresse IP|عنوان IP
+446|Adresses IP|عناوين IP
+447|Adresses IP vues avec cet appareil|عناوين IP شوهدت مع هذا الجهاز
+449|L’identifiant ne peut pas changer.|لا يمكن تغيير المعرّف.
+450|Colonnes ignorées : {c}|أعمدة تم تجاهلها: {c}
+451|Enregistrement immuable|سجل غير قابل للتعديل
+452|Importer|استيراد
+453|Historique des imports|سجل الاستيراد
+454|Importé|تم الاستيراد
+455|{n} ligne(s) importée(s).|تم استيراد {n} سطر.
+456|Import en cours…|جارٍ الاستيراد…
+457|Imports|عمليات الاستيراد
+458|Utilisé|مستعمل
+459|Incorrect.|غير صحيح.
+460|Particulier|فرد
+461|Particulier (P)|فرد (P)
+462|Particulier (P_USER)|فرد (P_USER)
+463|Particuliers (P) et organisations (ORG) titulaires de comptes|الأفراد (P) والمؤسسات (ORG) أصحاب الحسابات
+464|Information|معلومة
+465|Mot de passe initial|كلمة المرور الأولية
+466|Statut initial|الحالة الأولية
+467|Installez une application d’authentification (Google Authenticator, Microsoft Authenticator, Aegis, 2FAS…).|ثبّت تطبيق مصادقة (Google Authenticator أو Microsoft Authenticator أو Aegis أو 2FAS…).
+468|Résumé de l’intégration|ملخص التكامل
+469|Contrôle d’intégrité|فحص السلامة
+470|Intégrité vérifiée|تم التحقق من السلامة
+471|Renseignement|الاستخبارات
+472|Les adresses internes ne sont pas autorisées.|العناوين الداخلية غير مسموحة.
+473|Hôte interne.|مضيف داخلي.
+474|Les hôtes internes ne sont pas autorisés.|المضيفات الداخلية غير مسموحة.
+475|Responsable invalide.|مكلَّف غير صالح.
+476|Empreinte de certificat invalide.|بصمة شهادة غير صالحة.
+477|Code invalide.|رمز غير صالح.
+478|Jeton API invalide, expiré ou révoqué.|رمز API غير صالح أو منتهٍ أو ملغى.
+479|Invalide.|غير صالح.
+480|Invalidée|أُبطلت
+481|En enquête|قيد التحقيق
+482|Enquête|التحقيق
+483|Note d’enquête (requise pour confirmer, écarter ou clôturer)|ملاحظة التحقيق (مطلوبة عند التأكيد أو الاستبعاد أو الإغلاق)
+484|File d’enquête des transactions ayant dépassé le seuil de risque|قائمة التحقيق للمعاملات التي تجاوزت عتبة الخطر
+485|Émettre un code d’activation|إصدار رمز تفعيل
+486|Ses motifs de détection, la transaction liée et l’historique d’enquête apparaissent ici.|تظهر هنا أسباب الكشف والمعاملة المرتبطة وسجل التحقيق.
+487|Son personnel est déconnecté et ses clients API sont révoqués immédiatement.|يُسجَّل خروج موظفيه ويُلغى عملاء API الخاصون به فورًا.
+488|Chiffres clés|أرقام رئيسية
+489|Fichier de clé à côté de la base (développement)|ملف مفتاح بجانب قاعدة البيانات (للتطوير)
+490|Type|النوع
+491|Libellé|التسمية
+492|Langue|اللغة
+493|Montant important|مبلغ كبير
+494|Paiement important à partir de (DZD)|دفع كبير ابتداءً من (دج)
+495|Le plus élevé|الأكبر
+496|Montant le plus élevé|أكبر مبلغ
+497|30 derniers jours|آخر 30 يومًا
+498|7 derniers jours|آخر 7 أيام
+499|90 derniers jours|آخر 90 يومًا
+500|Nom|اللقب
+501|Vu pour la dernière fois|آخر ظهور
+502|Dernière connexion|آخر تسجيل دخول
+503|Dernière utilisation|آخر استعمال
+504|Dernière transaction|آخر معاملة
+505|Laissez vide pour en générer un.|اتركه فارغًا لتوليد واحد.
+506|Laissez vide pour conserver. La réinitialisation déconnecte la personne partout.|اتركه فارغًا للإبقاء. إعادة التعيين تسجّل خروج الشخص من كل مكان.
+507|Jeton Bearer historique (passerelle de traitement uniquement)|رمز Bearer قديم (بوابة المعالجة فقط)
+508|Jeton historique|رمز قديم
+509|Les jetons historiques n’autorisent que transactions:authorize.|الرموز القديمة لا تسمح إلا بـ transactions:authorize.
+510|Forme juridique|الشكل القانوني
+511|Code de la forme juridique|رمز الشكل القانوني
+512|Forme juridique enregistrée|تم حفظ الشكل القانوني
+513|Formes juridiques|الأشكال القانونية
+514|Laisser la détection décider (recommandé)|ترك القرار للكشف (موصى به)
+515|Cycle de vie|دورة الحياة
+516|Clair|فاتح
+517|Ligne {n} : |السطر {n}: 
+518|Liste de lieux. Appuyez sur Entrée après chacun.|قائمة أماكن. اضغط Enter بعد كل واحد.
+519|Peu d’historique : paiement important à partir de (DZD)|سجل قليل: دفع كبير ابتداءً من (دج)

@@ -1,0 +1,10 @@
+[Unit]
+Description=Run AML Guardian job deliver-webhooks on schedule
+
+[Timer]
+OnCalendar=*:*:00
+Persistent=true
+RandomizedDelaySec=10
+
+[Install]
+WantedBy=timers.target

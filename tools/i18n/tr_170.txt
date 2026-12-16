@@ -1,0 +1,170 @@
+170|Bloquer la transaction|حظر المعاملة
+171|Bloquée|محظورة
+172|Le corps doit être un objet JSON.|يجب أن يكون المحتوى كائن JSON.
+173|Le corps doit être un objet.|يجب أن يكون المحتوى كائنًا.
+174|Fil d’Ariane|مسار التنقل
+175|Parcourir la boutique|تصفّح المتجر
+176|Jour le plus chargé|اليوم الأكثر نشاطًا
+177|Entreprise|مؤسسة
+178|Les comptes professionnels ne peuvent pas payer des particuliers depuis le portail.|لا يمكن لحسابات المؤسسات الدفع لأفراد من البوابة.
+179|Lieu de l’entreprise|موقع المؤسسة
+180|Acheter|اشترِ الآن
+181|Par|بواسطة
+182|Par type de transaction|حسب نوع المعاملة
+183|Par jour de la semaine|حسب يوم الأسبوع
+184|Fichier CSV|ملف CSV
+185|Calculé à partir des transactions enregistrées ; jamais stocké.|محسوب من المعاملات المسجّلة؛ لا يُخزَّن أبدًا.
+186|La lecture par caméra n’est pas prise en charge par ce navigateur : saisissez le code imprimé sous le QR.|المسح بالكاميرا غير مدعوم في هذا المتصفح: اكتب الرمز المطبوع أسفل صورة QR.
+187|Annuler|إلغاء
+188|Non modifiable.|غير قابل للتغيير.
+189|Impossible de joindre le serveur. Vérifiez votre connexion.|تعذّر الوصول إلى الخادم. تحقق من اتصالك.
+190|Majuscules, chiffres, - ou _.|أحرف كبيرة، أرقام، - أو _.
+191|Catégorie|الفئة
+192|Modifier les détails|تعديل التفاصيل
+193|Changer le mot de passe|تغيير كلمة المرور
+194|Modification demandée. Un deuxième administrateur doit l’approuver avant qu’elle ne s’applique.|تم طلب التغيير. يجب أن يوافق عليه مسؤول ثانٍ قبل تطبيقه.
+195|Changer votre mot de passe vous déconnecte de tous les autres appareils et retire les appareils de confiance. Un code de votre application d’authentification est demandé.|تغيير كلمة المرور يسجّل خروجك من كل الأجهزة الأخرى ويزيل الأجهزة الموثوقة. يُطلب رمز من تطبيق المصادقة.
+196|Canal|القناة
+197|Vérifier|تحقق
+198|Vérifier à nouveau|تحقق مرة أخرى
+199|Vérification échouée|فشل التحقق
+200|Vérifiez l’adresse ou revenez au tableau de bord.|تحقق من العنوان أو عد إلى لوحة القيادة.
+201|Vérifiez les détails|تحقق من التفاصيل
+202|Vérifié|تم التحقق
+203|Choisissez d’abord un fichier CSV.|اختر ملف CSV أولًا.
+204|Choisissez un mot de passe|اختر كلمة مرور
+205|Choisissez une boutique ou un fournisseur|اختر متجرًا أو مزوّدًا
+206|Choisissez personne ou organisation.|اختر شخصًا أو مؤسسة.
+207|Choisissez où vous êtes|اختر مكان وجودك
+208|Choisir…|اختر…
+209|Villes ou wilayas, appuyez sur Entrée après chacune. Les paiements depuis ailleurs font l’objet d’une vérification supplémentaire.|مدن أو ولايات، اضغط Enter بعد كل واحدة. الدفع من مكان آخر يخضع لتحقق إضافي.
+210|Client|العميل
+211|Échec de l’authentification du client.|فشل التحقق من هوية العميل.
+212|Certificat client (mTLS)|شهادة العميل (mTLS)
+213|Client révoqué|تم إلغاء العميل
+214|Fermer|إغلاق
+215|Clôturée|مغلقة
+216|Code|الرمز
+217|Code de l’application|الرمز من التطبيق
+218|Code exigé à partir de|الرمز مطلوب ابتداءً من
+219|Les codes utilisés par des transactions ne peuvent pas être supprimés.|لا يمكن حذف رموز استُعملت في معاملات.
+220|Colonnes|الأعمدة
+221|Nom commercial|الاسم التجاري
+222|Effectué|مكتمل
+223|Indicateurs calculés au moment de la transaction|مؤشرات محسوبة وقت المعاملة
+224|Historique de configuration|سجل الإعدادات
+225|Version de configuration|إصدار الإعدادات
+226|Confirmer|تأكيد
+227|Confirmer et payer {a}|تأكيد ودفع {a}
+228|Confirmer et activer|تأكيد وتفعيل
+229|Confirmez qu’il s’agit bien de vous|أكّد أنك أنت
+230|Confirmez cette action avec un code de votre application d’authentification.|أكّد هذا الإجراء برمز من تطبيق المصادقة.
+231|Confirmez ce paiement avec un code de votre application d’authentification.|أكّد هذا الدفع برمز من تطبيق المصادقة.
+232|Confirmez avec un code de votre application d’authentification actuelle.|أكّد برمز من تطبيق المصادقة الحالي.
+233|Confirmé|مؤكَّد
+234|Fraude confirmée|احتيال مؤكَّد
+235|Contact|الاتصال
+236|Contact et lieux|الاتصال والأماكن
+237|Continuer|متابعة
+238|Copié dans le presse-papiers|تم النسخ إلى الحافظة
+239|Copier|نسخ
+240|Copiez les deux secrets maintenant. Ils ne sont pas stockés sous forme lisible et ne pourront plus être affichés.|انسخ السرّين الآن. لا يُخزَّنان بصيغة مقروءة ولن يُعرضا مرة أخرى.
+241|Copier les codes|نسخ الرموز
+242|Copiez-le à la main.|انسخه يدويًا.
+243|Copiez les secrets maintenant|انسخ الأسرار الآن
+244|Copiez maintenant le secret de signature du webhook ; il ne pourra plus être affiché.|انسخ سرّ توقيع الـ webhook الآن؛ لن يُعرض مرة أخرى.
+245|Copiez-les à la main.|انسخها يدويًا.
+246|Copiez ce jeton maintenant. Il n’est pas stocké et ne pourra plus être affiché.|انسخ هذا الرمز الآن. لا يُخزَّن ولن يُعرض مرة أخرى.
+247|Système bancaire central|النظام البنكي المركزي
+248|Impossible de charger cette vue|تعذّر تحميل هذه الصفحة
+249|Nombre|العدد
+250|Créer|إنشاء
+251|Créer le code QR|إنشاء رمز QR
+252|Créez une personne ou une organisation, ou importez des utilisateurs depuis un CSV.|أنشئ شخصًا أو مؤسسة، أو استورد المستخدمين من ملف CSV.
+253|Créer le compte|إنشاء الحساب
+254|Créer un compte|إنشاء حساب
+255|Créer mon compte|إنشاء حسابي
+256|Créez-en un pour chaque système bancaire qui soumet des transactions ou exécute des paiements.|أنشئ واحدًا لكل نظام بنكي يرسل معاملات أو ينفّذ مدفوعات.
+257|Créez-en une ici ou importez un fichier CSV depuis Paramètres → Import de données.|أنشئ واحدة هنا أو استورد ملف CSV من الإعدادات ← استيراد البيانات.
+258|Créer le produit|إنشاء المنتج
+259|Créer la transaction|إنشاء المعاملة
+260|Créer l’utilisateur|إنشاء المستخدم
+261|Créé|تاريخ الإنشاء
+262|Critique|حرج
+263|Critique à partir de|حرج ابتداءً من
+264|Mot de passe actuel|كلمة المرور الحالية
+265|Le mot de passe actuel est incorrect.|كلمة المرور الحالية غير صحيحة.
+266|Statut actuel|الحالة الحالية
+267|Accès client|وصول العميل
+268|Limites client|حدود العميل
+269|Client d’une autre banque|عميل لدى بنك آخر
+270|Portail client|بوابة العملاء
+271|Client depuis|عميل منذ
+272|Clients|العملاء
+273|Activité quotidienne par heure|النشاط اليومي حسب الساعة
+274|Montant quotidien par client|المبلغ اليومي لكل عميل
+275|Paiements quotidiens par client|عدد المدفوعات اليومية لكل عميل
+276|Sombre|داكن
+277|Tableau de bord|لوحة القيادة
+278|Import de données|استيراد البيانات
+279|Base de données|قاعدة البيانات
+280|Date|التاريخ
+281|Jour|اليوم
+282|Décision|القرار
+283|Webhook de décision|Webhook القرارات
+284|Les décisions sont utilisées par une intégration bancaire autorisée et auditée. L’exécution a lieu dans la banque.|تُستعمل القرارات من قبل تكامل بنكي مرخّص ومُراجَع. يتم التنفيذ داخل البنك.
+285|Refusé|مرفوض
+286|Valeurs par défaut (version 0). Chaque modification enregistrée reçoit une version, inscrite sur chaque évaluation.|القيم الافتراضية مستعملة (الإصدار 0). كل تغيير محفوظ يحصل على إصدار يُسجَّل في كل تقييم.
+287|Supprimer|حذف
+288|Supprimer le code QR ?|حذف رمز QR؟
+289|Supprimer le produit ?|حذف المنتج؟
+290|Supprimer l’utilisateur ?|حذف المستخدم؟
+291|Supprimé|تم الحذف
+292|Simulateur de démonstration|محاكي العرض التجريبي
+293|Démonstration|عرض تجريبي
+294|Description|الوصف
+295|Détails|التفاصيل
+296|Les détails ne sont visibles que par cette banque.|التفاصيل مرئية لذلك البنك فقط.
+297|Détails modifiés après approbation : la transaction repasse en revue et nécessite une nouvelle approbation.|تغيّرت التفاصيل بعد الموافقة: عادت المعاملة إلى المراجعة وتحتاج موافقة جديدة.
+298|Détectées depuis|مكتشفة من
+299|Détectées jusqu’au|مكتشفة إلى
+300|Détection|الكشف
+301|La détection recommande désormais {s}. La décision manuelle est conservée ; elle n’est jamais écrasée automatiquement.|يوصي الكشف الآن بـ {s}. يُحتفظ بالقرار اليدوي؛ ولا يُستبدل تلقائيًا أبدًا.
+302|Qualité de la détection et dérive|جودة الكشف والانحراف
+303|Motifs de détection|أسباب الكشف
+304|La détection recommande {s}.|يوصي الكشف بـ {s}.
+305|Règles de détection|قواعد الكشف
+306|Détection en cours…|الكشف قيد التشغيل…
+307|Exécutions de la détection|عمليات تشغيل الكشف
+308|Seuils de détection|عتبات الكشف
+309|Appareil|الجهاز
+310|Appareil et IP|الجهاز وعنوان IP
+311|Appareil / IP|الجهاز / IP
+312|Identifiant de l’appareil|معرّف الجهاز
+313|Fenêtre de changement d’appareil (jours)|نافذة تغيير الجهاز (أيام)
+314|Changements d’appareil|تغييرات الجهاز
+315|Appareil retiré de la confiance|لم يعد الجهاز موثوقًا
+316|Appareil déjà utilisé par l’émetteur|جهاز استعمله المرسل سابقًا
+317|Appareils|الأجهزة
+318|Appareils et IP|الأجهزة وعناوين IP
+319|Appareils / IP|الأجهزة / IP
+320|Appareils et adresses IP|الأجهزة وعناوين IP
+321|Appareils vus sur cette IP|أجهزة شوهدت على هذا العنوان
+322|Appareils, IP et QR|الأجهزة وIP وQR
+323|Appareils, IP et codes QR|الأجهزة وعناوين IP ورموز QR
+324|Modification directe en base|تعديل مباشر في قاعدة البيانات
+325|Sens|الاتجاه
+326|Désactiver|تعطيل
+327|Désactiver cette banque ?|تعطيل هذا البنك؟
+328|Désactivé|معطّل
+329|Fermer|إغلاق
+330|Adresses IP distinctes|عناوين IP مختلفة
+331|Appareils distincts|أجهزة مختلفة
+332|Appareils distincts dans la fenêtre|أجهزة مختلفة في النافذة
+333|Payeurs distincts|دافعون مختلفون
+334|Destinataires antérieurs distincts|مستلمون سابقون مختلفون
+335|Destinataires distincts|مستلمون مختلفون
+336|Destinataires distincts|مستلمون مختلفون
+337|Terminé|تم
+338|Télécharger le modèle|تنزيل النموذج
+339|Chaque banque est un locataire distinct : son personnel, ses clients, ses transactions et ses clients API sont isolés des autres banques.|كل بنك مستأجر مستقل: موظفوه وعملاؤه ومعاملاته وعملاء API الخاصون به معزولون عن البنوك الأخرى.

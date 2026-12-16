@@ -1,0 +1,22 @@
+# AML Guardian web application (waitress behind nginx). Install: copy to /etc/systemd/system/,
+# put the environment in /etc/amlg/amlg.env (mode 600, owner amlg) - never in the repository.
+[Unit]
+Description=AML Guardian web application
+After=network.target
+
+[Service]
+User=amlg
+Group=amlg
+WorkingDirectory=/opt/amlg/backend
+EnvironmentFile=/etc/amlg/amlg.env
+ExecStart=/opt/amlg/.venv/bin/waitress-serve --listen=127.0.0.1:8000 wsgi:app
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/amlg /var/log/amlg
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

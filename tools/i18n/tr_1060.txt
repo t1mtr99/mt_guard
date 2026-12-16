@@ -1,0 +1,255 @@
+1060|L’émetteur doit être un client de votre banque.|يجب أن يكون المرسل عميلًا لدى بنكك.
+1061|La demande enregistrée ne correspond pas à son empreinte et n’a pas été exécutée.|الطلب المخزَّن لا يطابق بصمته ولم يُنفَّذ.
+1062|Le code de vérification n’est pas valide.|رمز التحقق غير صالح.
+1063|Son authentificateur et ses codes de récupération cessent de fonctionner et la personne est déconnectée. À faire uniquement après vérification de son identité. Un deuxième administrateur doit approuver.|يتوقف تطبيق المصادقة ورموز الاسترداد عن العمل ويُسجَّل خروجه. افعل ذلك فقط بعد التحقق من هويته. يجب أن يوافق مسؤول ثانٍ.
+1064|Thème|المظهر
+1065|Ils ne sont affichés qu’une fois et ne sont pas stockés sous forme lisible.|تُعرض مرة واحدة فقط ولا تُخزَّن بصيغة مقروءة.
+1066|Ce jeton API n’autorise pas cette action.|رمز API هذا لا يسمح بهذا الإجراء.
+1067|Cette Idempotency-Key a été utilisée avec une autre requête.|استُعمل مفتاح Idempotency-Key هذا مع طلب مختلف.
+1068|Ce code QR n’est pas connu de la banque.|رمز QR هذا غير معروف لدى البنك.
+1069|Ce client a déjà accès au portail.|لدى هذا العميل وصول إلى البوابة بالفعل.
+1070|Ce client n’a pas encore accès au portail.|ليس لدى هذا العميل وصول إلى البوابة بعد.
+1071|Cet appareil|هذا الجهاز
+1072|Cet e-mail est déjà utilisé pour un autre compte portail.|هذا البريد مستعمل لحساب آخر في البوابة.
+1073|Cette fonction est réservée au personnel de la plateforme.|هذه الوظيفة مخصصة لموظفي المنصة.
+1074|Opération sensible. Saisissez le code actuel de votre application d’authentification (ou un code de récupération).|هذه عملية حساسة. أدخل الرمز الحالي من تطبيق المصادقة (أو رمز استرداد).
+1075|Ce n’est pas un fichier CSV texte.|هذا ليس ملف CSV نصيًا.
+1076|Ce n’est pas un code QR de paiement valide.|هذا ليس رمز QR صالحًا للدفع.
+1077|Cette forme juridique ne sera plus disponible.|لن يبقى هذا الشكل القانوني متاحًا.
+1078|Ce nonce a déjà été utilisé. Les requêtes ne peuvent pas être rejouées.|استُعمل هذا الـ nonce سابقًا. لا يمكن إعادة تشغيل الطلبات.
+1079|Cette page n’existe pas|هذه الصفحة غير موجودة
+1080|Ce paiement dépasse votre plafond quotidien.|هذا الدفع يتجاوز حدك اليومي.
+1081|Ce paiement est en cours de contre-passation.|يجري عكس هذا الدفع.
+1082|Ce paiement a été refusé pour des raisons de sécurité et n’a pas été traité.|رُفض هذا الدفع لأسباب أمنية ولم تتم معالجته.
+1083|Ce paiement a été contre-passé. L’enregistrement d’origine est conservé dans votre historique.|تم عكس هذا الدفع. يُحتفظ بالسجل الأصلي في تاريخك.
+1084|Cette demande a expiré.|انتهت صلاحية هذا الطلب.
+1085|Cette demande a été traitée par quelqu’un d’autre.|قرّر شخص آخر في هذا الطلب.
+1086|Cette règle ne s’est pas encore déclenchée.|لم تُفعَّل هذه القاعدة بعد.
+1087|Cette session|هذه الجلسة
+1088|Cette transaction est BLOQUÉE et ne peut pas être traitée.|هذه المعاملة محظورة ولا يمكن معالجتها.
+1089|Cette transaction est déjà en exécution. Sa décision ne peut plus changer ; demandez plutôt une contre-passation.|هذه المعاملة قيد التنفيذ بالفعل. لا يمكن تغيير قرارها؛ اطلب عكس العملية بدلًا من ذلك.
+1090|Cette transaction est en exécution ou exécutée. Elle ne peut pas être modifiée ;|هذه المعاملة قيد التنفيذ أو منفّذة. لا يمكن تعديلها؛
+1091|Cette transaction n’attend pas de contre-passation.|هذه المعاملة لا تنتظر عكسًا.
+1092|Cette transaction est en REVUE et ne peut pas encore être traitée.|هذه المعاملة قيد المراجعة ولا يمكن معالجتها بعد.
+1093|Cette transaction a été REJETÉE et ne peut pas être traitée.|رُفضت هذه المعاملة ولا يمكن معالجتها.
+1094|Cette transaction a déjà été transmise pour exécution.|سُلّمت هذه المعاملة للتنفيذ سابقًا.
+1095|Mise à jour des seuils|تحديث العتبات
+1096|Seuils|العتبات
+1097|Seuils de la base de règles. Les modifications s’appliquent aux nouvelles transactions ; relancez la détection pour re-noter l’historique.|عتبات القواعد الأساسية. تُطبق التغييرات على المعاملات الجديدة؛ أعد تشغيل الكشف لإعادة تقييم السجل.
+1098|Seuils enregistrés|تم حفظ العتبات
+1099|Jeu|الخميس
+1100|Cochez la confirmation pour bloquer la transaction.|حدّد خانة التأكيد لحظر المعاملة.
+1101|Heure|الوقت
+1102|Basé sur le temps, 6 chiffres, 30 secondes.|مبني على الوقت، 6 أرقام، 30 ثانية.
+1103|À|إلى
+1104|Trop d’inscriptions depuis ce réseau. Réessayez plus tard.|تسجيلات كثيرة من هذه الشبكة. أعد المحاولة لاحقًا.
+1105|Trop de requêtes. Ralentissez et réessayez bientôt.|طلبات كثيرة جدًا. تمهّل وأعد المحاولة بعد قليل.
+1106|Trop de tentatives de connexion. Attendez une minute et réessayez.|محاولات دخول كثيرة. انتظر دقيقة وأعد المحاولة.
+1107|Trop de tentatives de vérification. Attendez quelques minutes.|محاولات تحقق كثيرة. انتظر بضع دقائق.
+1108|Principaux émetteurs par volume|أكبر المرسلين حسب الحجم
+1109|Volume total|الحجم الإجمالي
+1110|Modèle entraîné|نموذج مدرَّب
+1111|Transaction|المعاملة
+1112|Identifiant de transaction|معرّف المعاملة
+1113|Activité des transactions|نشاط المعاملات
+1114|Transaction approuvée|تمت الموافقة على المعاملة
+1115|Transaction bloquée|تم حظر المعاملة
+1116|Transaction créée|تم إنشاء المعاملة
+1117|Décisions sur les transactions|قرارات المعاملات
+1118|Surveillance des transactions, notation du risque explicable et enquête sur les alertes pour les paiements instantanés.|مراقبة المعاملات وتقييم مخاطر قابل للتفسير والتحقيق في التنبيهات للمدفوعات الفورية.
+1119|Identifiant de transaction ou d’utilisateur|معرّف المعاملة أو المستخدم
+1120|Transaction rejetée|تم رفض المعاملة
+1121|Transaction contre-passée|تم عكس المعاملة
+1122|Transaction envoyée en revue|أُرسلت المعاملة للمراجعة
+1123|Statut de la transaction|حالة المعاملة
+1124|Le type de transaction ne correspond pas aux types de l’émetteur et du destinataire.|نوع المعاملة لا يطابق نوعي المرسل والمستلم.
+1125|Transaction mise à jour et re-notée|تم تحديث المعاملة وإعادة تقييمها
+1126|Volume des transactions|حجم المعاملات
+1127|Transaction {id}|المعاملة {id}
+1128|Transactions|المعاملات
+1129|Les transactions ne sont jamais supprimées. Rejetez-la (avant exécution) ou demandez une|المعاملات لا تُحذف أبدًا. ارفضها (قبل التنفيذ) أو اطلب
+1130|Transactions dans la fenêtre|المعاملات في النافذة
+1131|Transactions par jour actif|المعاملات لكل يوم نشاط
+1132|Transactions par jour (absolu)|المعاملات في اليوم (مطلق)
+1133|Transactions par période et statut, avec le volume|المعاملات حسب الفترة والحالة مع الحجم
+1134|Les transactions envoyées par cet utilisateur ne portent ni device_id ni IP.|المعاملات المرسلة من هذا المستخدم لا تحمل device_id ولا IP.
+1135|Les transactions stockent device_id et IP lorsque le canal de paiement les fournit.|تخزّن المعاملات device_id وIP عندما توفرهما قناة الدفع.
+1136|Transactions ce jour-là|المعاملات في ذلك اليوم
+1137|Transactions utilisant ce code|المعاملات التي تستعمل هذا الرمز
+1138|Transactions avec code QR|المعاملات برمز QR
+1139|Transactions en 10 minutes|المعاملات خلال 10 دقائق
+1140|Transactions en 5 minutes|المعاملات خلال 5 دقائق
+1141|Transition non autorisée.|الانتقال غير مسموح.
+1142|Faire confiance à cet appareil pendant 7 jours|الوثوق بهذا الجهاز لمدة 7 أيام
+1143|De confiance|موثوق
+1144|Appareil de confiance|جهاز موثوق
+1145|Appareils de confiance|الأجهزة الموثوقة
+1146|Proxys inverses de confiance|الوكلاء العكسيون الموثوقون
+1147|De confiance depuis le {d}|موثوق منذ {d}
+1148|Réessayer|أعد المحاولة
+1149|Essayez une autre recherche ou effacez les filtres.|جرّب بحثًا آخر أو امسح عوامل التصفية.
+1150|Essayez une autre recherche.|جرّب بحثًا آخر.
+1151|Essayez un autre statut ou filtre.|جرّب حالة أو تصفية أخرى.
+1152|Mar|الثلاثاء
+1153|L’activer|فعّلها
+1154|Deux approbateurs à partir de|موافقان ابتداءً من
+1155|Deux approbateurs différents sont requis (niveau de risque, blocage ou montant).|مطلوب موافقان مختلفان (مستوى الخطر أو الحظر أو المبلغ).
+1156|Double authentification|المصادقة الثنائية
+1157|Double authentification|المصادقة الثنائية
+1158|Double authentification pour chaque compte|مصادقة ثنائية لكل حساب
+1159|La double authentification est déjà activée.|المصادقة الثنائية مفعّلة بالفعل.
+1160|La double authentification est obligatoire sur cette plateforme. Tant qu’elle n’est pas configurée, votre compte ne peut ouvrir que cette page.|المصادقة الثنائية إلزامية في هذه المنصة. حتى إعدادها لا يمكن لحسابك فتح سوى هذه الصفحة.
+1161|La double authentification est obligatoire. Remplacez plutôt votre authentificateur.|المصادقة الثنائية إلزامية. استبدل تطبيق المصادقة بدلًا من ذلك.
+1162|La double authentification n’est pas activée.|المصادقة الثنائية غير مفعّلة.
+1163|La double authentification n’est pas configurée.|المصادقة الثنائية غير مُعدّة.
+1164|La double authentification est activée|المصادقة الثنائية مفعّلة
+1165|La double authentification est activée.|المصادقة الثنائية مفعّلة.
+1166|Double authentification pour chaque compte|مصادقة ثنائية لكل حساب
+1167|Double authentification réinitialisée|تمت إعادة تعيين المصادقة الثنائية
+1168|Configuration de la double authentification · AML Guardian|إعداد المصادقة الثنائية · AML Guardian
+1169|Approbation à deux personnes (double contrôle)|موافقة شخصين (رقابة مزدوجة)
+1170|Approbation à deux personnes des décisions sensibles|موافقة شخصين على القرارات الحساسة
+1171|Type|النوع
+1172|Tapez puis appuyez sur Entrée|اكتب ثم اضغط Enter
+1173|Le type est déduit : P→P = P2P, P→ORG = P2B, ORG→ORG = B2B.|يُستنتج النوع: P→P = P2P، P→ORG = P2B، ORG→ORG = B2B.
+1174|Non assignée|غير مُسندة
+1175|Inchangé.|دون تغيير.
+1176|En revue|قيد المراجعة
+1177|Erreur inattendue.|خطأ غير متوقع.
+1178|Action inconnue.|إجراء غير معروف.
+1179|Banque inconnue.|بنك غير معروف.
+1180|Canal inconnu.|قناة غير معروفة.
+1181|Décision inconnue|قرار غير معروف
+1182|Entité inconnue.|كيان غير معروف.
+1183|Forme juridique inconnue.|شكل قانوني غير معروف.
+1184|Commerçant inconnu.|تاجر غير معروف.
+1185|Banque inconnue ou inactive.|بنك غير معروف أو غير نشط.
+1186|Portée inconnue.|صلاحية غير معروفة.
+1187|Statut inconnu.|حالة غير معروفة.
+1188|Statut de transaction inconnu.|حالة معاملة غير معروفة.
+1189|Type de transaction inconnu.|نوع معاملة غير معروف.
+1190|Code QR non reconnu.|رمز QR غير معروف.
+1191|Heure inhabituelle : part max de l’historique (0–0,5)|ساعة غير معتادة: أقصى حصة من السجل (0–0.5)
+1192|Heure inhabituelle : historique minimal|ساعة غير معتادة: الحد الأدنى للسجل
+1193|Lieu inhabituel|مكان غير معتاد
+1194|Heure inhabituelle|وقت غير معتاد
+1195|Mettre à jour l’alerte|تحديث التنبيه
+1196|Utilisation|الاستعمال
+1197|Utilisez un client OAuth2 pour plus de portées.|استعمل عميل OAuth2 لصلاحيات أكثر.
+1198|Utilisez le compte du personnel fourni par votre administrateur.|استعمل حساب الموظف الذي قدّمه لك المسؤول.
+1199|Utilisé|مستعمل
+1200|Utilisé par les contrôles de sécurité de la banque.|تستعمله فحوص الأمان في البنك.
+1201|Utilisé {n} fois|استُعمل {n} مرة
+1202|Utilisateur|المستخدم
+1203|Identifiant utilisateur|معرّف المستخدم
+1204|Utilisateur créé|تم إنشاء المستخدم
+1205|Utilisateur supprimé|تم حذف المستخدم
+1206|Type d’utilisateur|نوع المستخدم
+1207|Utilisateur mis à jour|تم تحديث المستخدم
+1208|Nom d’utilisateur|اسم المستخدم
+1209|Nom d’utilisateur déjà pris.|اسم المستخدم مستعمل بالفعل.
+1210|Utilisateurs|المستخدمون
+1211|Les utilisateurs qui figurent dans des transactions ne peuvent pas être supprimés.|لا يمكن حذف المستخدمين الذين يظهرون في معاملات.
+1212|Utilisations après expiration|استعمالات بعد الانتهاء
+1213|Lieu habituel|مكان معتاد
+1214|Lieux habituels|الأماكن المعتادة
+1215|Heures d’envoi habituelles|ساعات الإرسال المعتادة
+1216|Valider seulement|تحقق فقط
+1217|Validation…|جارٍ التحقق…
+1218|Code de vérification|رمز التحقق
+1219|Vérifié (empreinte SHA-256)|تم التحقق (بصمة SHA-256)
+1220|Vérifier l’intégrité|التحقق من السلامة
+1221|Version|الإصدار
+1222|Tout voir|عرض الكل
+1223|Lecteur|قارئ
+1224|Volume|الحجم
+1225|Volume (DZD)|الحجم (دج)
+1226|Volumes, risque et comportement sur une période choisie|الأحجام والمخاطر والسلوك على فترة مختارة
+1227|En attente|بانتظار
+1228|Approbations en attente|موافقات بانتظار القرار
+1229|En attente d’un second approbateur|بانتظار موافِق ثانٍ
+1230|En attente d’approbation|بانتظار الموافقة
+1231|En attente d’un second approbateur|بانتظار موافِق ثانٍ
+1232|En attente de la banque|بانتظار البنك
+1233|Webhook|Webhook
+1234|L’URL du webhook doit être une URL https:// publique sans identifiants.|يجب أن يكون عنوان webhook رابط https:// عامًا دون بيانات دخول.
+1235|Secret de signature du webhook|سرّ توقيع webhook
+1236|Webhooks à livrer|Webhooks بانتظار الإرسال
+1237|Mer|الأربعاء
+1238|Semaine|الأسبوع
+1239|Poids|الوزن
+1240|Bon retour|مرحبًا بعودتك
+1241|Que faites-vous ?|ماذا تفعل؟
+1242|Ce que paient les transactions (CONCERNS)|ما تدفع مقابله المعاملات (CONCERNS)
+1243|Quand|متى
+1244|Si défini, le proxy inverse doit présenter ce certificat client vérifié.|عند ضبطه، يجب أن يقدّم الوكيل العكسي شهادة العميل هذه بعد التحقق منها.
+1245|Où êtes-vous maintenant ?|أين أنت الآن؟
+1246|D’où payez-vous habituellement ?|من أين تدفع عادة؟
+1247|Qui|من
+1248|Pourquoi prenez-vous cette décision ? (obligatoire)|لماذا تتخذ هذا القرار؟ (إلزامي)
+1249|Pourquoi ce client est-il nécessaire ?|لماذا يلزم هذا العميل؟
+1250|Pourquoi ce paiement doit-il être contre-passé ? (obligatoire)|لماذا يجب عكس هذا الدفع؟ (إلزامي)
+1251|Pourquoi ce score|لماذا هذه الدرجة
+1252|Élargissez la période ou effacez certains filtres.|وسّع الفترة أو امسح بعض عوامل التصفية.
+1253|En 1 heure|خلال ساعة
+1254|En 10 minutes|خلال 10 دقائق
+1255|En 5 minutes|خلال 5 دقائق
+1256|Sans banques, chaque enregistrement appartient à la plateforme. Ajoutez des banques pour isoler leurs données.|بدون بنوك ينتمي كل سجل إلى المنصة. أضف بنوكًا لعزل بياناتها.
+1257|X-AMLG-Nonce doit contenir 16 à 64 caractères [A-Za-z0-9_-].|يجب أن يتكون X-AMLG-Nonce من 16 إلى 64 حرفًا [A-Za-z0-9_-].
+1260|Oui|نعم
+1261|Vous avez déjà approuvé cette transaction. Une deuxième personne, différente, doit l’approuver.|لقد وافقت على هذه المعاملة. يجب أن يوافق عليها شخص ثانٍ مختلف.
+1262|Lors de l’enregistrement, vous pouvez mettre en attente, rejeter ou bloquer. L’approbation est toujours une décision distincte, prise par quelqu’un d’autre ou par la détection.|عند التسجيل يمكنك التعليق أو الرفض أو الحظر. الموافقة دائمًا قرار منفصل يتخذه شخص آخر أو الكشف.
+1263|Vous ne pouvez pas retirer votre propre accès administrateur.|لا يمكنك إزالة صلاحيات المسؤول عن نفسك.
+1264|Vous choisissez le montant|أنت تختار المبلغ
+1265|Vous avez atteint le nombre de paiements du jour. Réessayez demain ou contactez votre banque.|بلغت عدد المدفوعات اليومي. أعد المحاولة غدًا أو اتصل ببنكك.
+1266|Vous avez enregistré cette transaction, vous ne pouvez donc pas l’approuver.|أنت من سجّل هذه المعاملة، لذا لا يمكنك الموافقة عليها.
+1267|Votre compte|حسابك
+1268|Vos codes de récupération actuels cessent de fonctionner.|تتوقف رموز الاسترداد الحالية عن العمل.
+1269|Vos données servent à exécuter vos paiements et à les protéger contre la fraude (loi 18-07 relative à la protection des données personnelles).|تُستعمل بياناتك لتنفيذ مدفوعاتك وحمايتها من الاحتيال (القانون 18-07 المتعلق بحماية المعطيات ذات الطابع الشخصي).
+1270|Votre lieu|موقعك
+1271|Votre paiement a passé nos contrôles de sécurité et attend son exécution par la banque.|اجتاز دفعك فحوصنا الأمنية وينتظر التنفيذ من البنك.
+1272|Votre paiement a passé nos contrôles de sécurité. Ceci est une démonstration : aucun argent n’a circulé.|اجتاز دفعك فحوصنا الأمنية. هذا عرض تجريبي: لم تتحرك أي أموال.
+1273|Vos paiements et l’argent que vous recevez apparaîtront ici.|ستظهر هنا مدفوعاتك والأموال التي تتلقاها.
+1274|Votre demande — un autre administrateur doit décider|طلبك — يجب أن يقرر مسؤول آخر
+1275|Votre rôle ne permet pas d’approuver cette demande.|دورك لا يسمح بالموافقة على هذا الطلب.
+1276|Votre rôle ne permet pas de définir le statut d’une transaction.|دورك لا يسمح بتحديد حالة المعاملة.
+1277|Votre rôle ne permet pas cette action.|دورك لا يسمح بهذا الإجراء.
+1278|Votre session a pris fin. Reconnectez-vous.|انتهت جلستك. سجّل الدخول مجددًا.
+1283|compte|الحساب
+1286|date_from doit être antérieure à date_to.|يجب أن يكون date_from قبل date_to.
+1287|days doit être un entier.|يجب أن يكون days عددًا صحيحًا.
+1288|par défaut {d}|الافتراضي {d}
+1289|device_id et IP tels qu’enregistrés sur les transactions. Aucune empreinte ni géolocalisation n’est déduite.|device_id وIP كما سُجّلا في المعاملات. لا يُستنتج أي بصمة أو تحديد موقع.
+1293|à l’instant|الآن
+1294|kind = P ou ORG. usual_locations : plusieurs valeurs séparées par |. Colonnes personne pour P, colonnes organisation pour ORG.|kind = P أو ORG. usual_locations: عدة قيم مفصولة بـ |. أعمدة الشخص لـ P وأعمدة المؤسسة لـ ORG.
+1295|kind doit être P (personne) ou ORG (organisation).|يجب أن يكون kind إما P (شخص) أو ORG (مؤسسة).
+1296|legal_form est une classe : les organisations doivent utiliser l’une de ces valeurs. Les documents de référence ne les listent pas, elles sont donc gérées ici.|legal_form صنف: يجب أن تستعمل المؤسسات إحدى هذه القيم. لا تذكرها الوثائق المرجعية، لذا تُدار هنا.
+1297|décision manuelle|قرار يدوي
+1299|sur {n} transactions notées|من أصل {n} معاملة مُقيَّمة
+1301|page et page_size doivent être des entiers.|يجب أن يكون page وpage_size عددين صحيحين.
+1302|prix en DZD (p. ex. 1500.00). is_recurring : true/false.|السعر بالدينار (مثل 1500.00). is_recurring: true/false.
+1303|qr_expiration au format AAAA-MM-JJTHH:MM[:SS].|qr_expiration بالصيغة YYYY-MM-DDTHH:MM[:SS].
+1304|reference doit être une chaîne de 120 caractères au plus.|يجب أن يكون reference نصًا لا يتجاوز 120 حرفًا.
+1308|transaction_amount en DZD. transaction_type facultatif (déduit et vérifié à partir des types émetteur/destinataire).|transaction_amount بالدينار. transaction_type اختياري (يُستنتج ويُتحقق منه من نوعي المرسل والمستلم).
+1309|jusqu’au|حتى
+1310|jusqu’au {d}|حتى {d}
+1312|{a}–{b} sur {c}|{a}–{b} من {c}
+1313|il y a {n} j|منذ {n} يوم
+1314|il y a {n} h|منذ {n} ساعة
+1315|il y a {n} min|منذ {n} دقيقة
+1316|{n} code(s) de récupération restant(s).|تبقى {n} من رموز الاسترداد.
+1317|{n} ligne(s) rejetée(s) — rien n’a été importé.|رُفض {n} سطر — لم يُستورد شيء.
+1318|{n} ligne(s) valide(s). Lancez l’import pour les enregistrer.|{n} سطر صالح. شغّل الاستيراد لحفظها.
+1319|{n} session(s) terminée(s)|انتهت {n} جلسة
+1321|{n} transactions · dernière le {d}|{n} معاملة · آخرها {d}
+1322|{n}+ ligne(s) rejetée(s) — rien n’a été importé.|رُفض أكثر من {n} سطر — لم يُستورد شيء.
+1324|· Les décisions sont utilisées par la banque connectée pour exécuter les paiements.|· يستعمل البنك المتصل القرارات لتنفيذ المدفوعات.
+1325|· Aucune vraie banque n’est connectée. Les exécutions sont simulées et aucun argent ne circule.|· لا يوجد بنك حقيقي متصل. التنفيذ محاكى ولا تتحرك أي أموال.
+1326|· Les paiements sont simulés. Aucun argent ne circule et aucune banque n’est contactée.|· المدفوعات محاكاة. لا تتحرك أموال ولا يُتصل بأي بنك.
+1327|· expiré|· منتهي
+1328|— grant_type=client_credentials → jeton Bearer de 15 minutes.|— grant_type=client_credentials ← رمز Bearer لمدة 15 دقيقة.
+1329|— les requêtes rejouées ou non signées sont refusées.|— تُرفض الطلبات المُعادة أو غير الموقّعة.
+1332|→ décision ·|← قرار ·
+1333|→ exécutée / échouée / contre-passée.|← منفّذة / فاشلة / معكوسة.
+1334|→ l’exécution démarre une seule fois ·|← يبدأ التنفيذ مرة واحدة ·
+1335|→ nouveau statut|← الحالة الجديدة

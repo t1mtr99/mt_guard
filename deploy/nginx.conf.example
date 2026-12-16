@@ -1,0 +1,40 @@
+# TLS termination in front of waitress (nginx on the same machine). With this file set
+#   AMLG_TRUSTED_PROXY_IPS=127.0.0.1,::1   AMLG_COOKIE_SECURE=1   AMLG_FORCE_HTTPS=1
+# Behind Cloudflare (or another CDN / load balancer) as well, list ITS addresses too and use
+# nginx's real_ip module, so that only Cloudflare's ranges can set the client address.
+# Certificate: e.g. certbot --nginx -d amlg.example.dz (Let's Encrypt), or your bank's PKI.
+# HSTS is sent by the application only on HTTPS responses. Check the deployment first:
+#   python manage.py https-check https://amlg.example.dz
+# then keep the 1-year default (AMLG_HSTS_SECONDS). Do NOT enable preload before reading
+# https://hstspreload.org (it affects every sub-domain and is hard to undo).
+server {
+    listen 80;
+    server_name amlg.example.dz;
+    return 308 https://$host$request_uri;
+}
+server {
+    listen 443 ssl http2;
+    server_name amlg.example.dz;
+    ssl_certificate     /etc/ssl/amlg/fullchain.pem;
+    ssl_certificate_key /etc/ssl/amlg/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_prefer_server_ciphers off;
+    ssl_session_tickets off;
+    # Strict-Transport-Security comes from the application (AMLG_HSTS_*): not duplicated here.
+    client_max_body_size 21m;
+
+    # Optional mutual TLS for bank systems (Bank API). The app reads these headers only
+    # because the proxy is trusted; the proxy MUST overwrite them, never pass client values.
+    # ssl_client_certificate /etc/ssl/amlg/bank-ca.pem;
+    # ssl_verify_client optional;
+
+    location / {
+        proxy_pass http://127.0.0.1:8000;
+        proxy_set_header Host $host;
+        # overwrite (not append) so a client cannot inject its own values
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header X-SSL-Client-Verify $ssl_client_verify;
+        proxy_set_header X-SSL-Client-Fingerprint $ssl_client_fingerprint;
+    }
+}

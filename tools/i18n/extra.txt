@@ -1,0 +1,1182 @@
+Monitoring|Surveillance|المراقبة
+Overview|Vue d’ensemble|نظرة عامة
+Records|Registres|السجلات
+Average {a}|Moyenne {a}|المتوسط {a}
+{a} persons · {b} organizations|{a} personnes · {b} organisations|{a} شخص · {b} مؤسسة
+{n} not yet scored|{n} pas encore notées|{n} غير مُقيَّمة بعد
+{p}% of scored|{p} % des notées|{p}% من المُقيَّمة
+{n} critical|{n} critiques|{n} حرجة
+{n} days ending {d} (latest recorded transaction)|{n} jours jusqu’au {d} (dernière transaction enregistrée)|{n} يومًا حتى {d} (آخر معاملة مسجلة)
+days|jours|يومًا
+{n} alert|{n} alerte|{n} تنبيه
+{n} alerts|{n} alertes|{n} تنبيهات
+Alert #{n}|Alerte n° {n}|التنبيه رقم {n}
+Keep: {s}|Conserver : {s}|إبقاء: {s}
+Recommended: {s}|Recommandé : {s}|الموصى به: {s}
+· assigned to {n}|· assignée à {n}|· مُسندة إلى {n}
+Alert opened ({l})|Alerte ouverte ({l})|فُتح التنبيه ({l})
+Assigned to {w}|Assignée à {w}|أُسند إلى {w}
+Re-scored: {a} → {b}|Re-notée : {a} → {b}|أُعيد التقييم: {a} ← {b}
+Detected {d} · rule-based baseline {v}|Détectée le {d} · base de règles {v}|اكتُشف في {d} · القواعد الأساسية {v}
+Detected {d} · trained model {v}|Détectée le {d} · modèle entraîné {v}|اكتُشف في {d} · نموذج مدرَّب {v}
+Staff member · {d}|Membre du personnel · {d}|موظف · {d}
+Detection engine · {d}|Moteur de détection · {d}|محرك الكشف · {d}
+Outside the application · {d}|Hors application · {d}|خارج التطبيق · {d}
+system · {d}|système · {d}|النظام · {d}
+{n} transaction(s) · {a} total|{n} transaction(s) · {a} au total|{n} معاملة · {a} إجمالًا
+Lifecycle|Cycle de vie|دورة الحياة
+Execution|Exécution|التنفيذ
+Approved · {d}|Approuvée · {d}|موافق عليها · {d}
+Reported by the bank|Signalé par la banque|أبلغ عنه البنك
+Not approved: it cannot be executed.|Non approuvée : elle ne peut pas être exécutée.|غير موافق عليها: لا يمكن تنفيذها.
+Mon|Lun|الإثنين
+
+Devices & IP|Appareils & IP|الأجهزة وعناوين IP
+Registered devices (ID, IP address, location) and the transactions linked to them. No fingerprinting or geolocation is inferred.|Appareils enregistrés (identifiant, adresse IP, emplacement) et transactions liées. Aucune empreinte ni géolocalisation n’est déduite.|الأجهزة المسجلة (المعرّف، عنوان IP، الموقع) والمعاملات المرتبطة بها. لا تُستنتج أي بصمة أو تحديد للموقع.
+Add device|Ajouter un appareil|إضافة جهاز
+Edit device|Modifier l’appareil|تعديل الجهاز
+Delete device|Supprimer l’appareil|حذف الجهاز
+Delete this device?|Supprimer cet appareil ?|حذف هذا الجهاز؟
+Device added|Appareil ajouté|تمت إضافة الجهاز
+Device updated|Appareil mis à jour|تم تحديث الجهاز
+Device deleted|Appareil supprimé|تم حذف الجهاز
+Device registered|Appareil enregistré|تم تسجيل الجهاز
+transaction(s) linked|transaction(s) liée(s)|معاملة مرتبطة
+Device {n}|Appareil {n}|الجهاز {n}
+Device ID, IP or location|Identifiant, IP ou emplacement|المعرّف أو IP أو الموقع
+Unregistered identifiers|Identifiants non enregistrés|معرّفات غير مسجلة
+Unregistered identifier|Identifiant non enregistré|معرّف غير مسجل
+Identifier|Identifiant|المعرّف
+Last IP|Dernière IP|آخر IP
+Register|Enregistrer|تسجيل
+Register and link|Enregistrer et lier|تسجيل وربط
+Register {r}|Enregistrer {r}|تسجيل {r}
+No device matches|Aucun appareil ne correspond|لا يوجد جهاز مطابق
+No devices registered|Aucun appareil enregistré|لا توجد أجهزة مسجلة
+Add devices here or import them in Settings → Data import → Devices (before the transactions that use them).|Ajoutez des appareils ici ou importez-les dans Paramètres → Import de données → Appareils (avant les transactions qui les utilisent).|أضف الأجهزة هنا أو استوردها من الإعدادات ← استيراد البيانات ← الأجهزة (قبل المعاملات التي تستعملها).
+Device identifiers recorded on transactions before the device registry, or sent without an IP address or location. Register one to link its transactions. Detection already uses them.|Identifiants d’appareil enregistrés sur des transactions avant le registre des appareils, ou envoyés sans adresse IP ni emplacement. Enregistrez-en un pour lier ses transactions. La détection les utilise déjà.|معرّفات أجهزة سُجّلت في المعاملات قبل سجل الأجهزة، أو أُرسلت دون عنوان IP أو موقع. سجّل أحدها لربط معاملاته. نظام الكشف يستعملها بالفعل.
+Every identifier is registered|Tous les identifiants sont enregistrés|كل المعرّفات مسجلة
+All device identifiers on transactions are linked to a registered device.|Tous les identifiants d’appareil des transactions sont liés à un appareil enregistré.|كل معرّفات الأجهزة في المعاملات مرتبطة بجهاز مسجل.
+Not used yet|Pas encore utilisé|لم يُستعمل بعد
+Positive whole number, unique.|Nombre entier positif, unique.|عدد صحيح موجب وفريد.
+IPv4 or IPv6.|IPv4 ou IPv6.|IPv4 أو IPv6.
+Leave empty to use the next free number.|Laissez vide pour utiliser le prochain numéro libre.|اتركه فارغًا لاستعمال الرقم المتاح التالي.
+Last IP seen with this identifier.|Dernière IP vue avec cet identifiant.|آخر IP ظهر مع هذا المعرّف.
+No IP was recorded: enter the known one.|Aucune IP enregistrée : saisissez celle qui est connue.|لم يُسجَّل أي IP: أدخل العنوان المعروف.
+Required. It is never guessed.|Obligatoire. Il n’est jamais deviné.|إلزامي. لا يُخمَّن أبدًا.
+Last transaction location: {l}|Emplacement de la dernière transaction : {l}|موقع آخر معاملة: {l}
+{n} transaction(s) carry this identifier. They will be linked to the new device; existing links are never replaced.|{n} transaction(s) portent cet identifiant. Elles seront liées au nouvel appareil ; les liens existants ne sont jamais remplacés.|{n} معاملة تحمل هذا المعرّف. ستُربط بالجهاز الجديد، ولا تُستبدل الروابط الموجودة أبدًا.
+This device is linked to transactions and cannot be deleted. Transactions are never deleted, so the device stays as their evidence.|Cet appareil est lié à des transactions et ne peut pas être supprimé. Les transactions ne sont jamais supprimées : l’appareil reste comme preuve.|هذا الجهاز مرتبط بمعاملات ولا يمكن حذفه. المعاملات لا تُحذف أبدًا، لذلك يبقى الجهاز دليلًا عليها.
+This device is linked to {n} transaction(s) and cannot be deleted. Transactions are never deleted, so the device stays as their evidence.|Cet appareil est lié à {n} transaction(s) et ne peut pas être supprimé. Les transactions ne sont jamais supprimées : l’appareil reste comme preuve.|هذا الجهاز مرتبط بـ {n} معاملة ولا يمكن حذفه. المعاملات لا تُحذف أبدًا، لذلك يبقى الجهاز دليلًا عليها.
+It has no linked transactions. The deletion is recorded in the audit log.|Il n’a aucune transaction liée. La suppression est inscrite au journal d’audit.|ليست له أي معاملة مرتبطة. يُسجَّل الحذف في سجل التدقيق.
+Linked to transactions: cannot be deleted|Lié à des transactions : suppression impossible|مرتبط بمعاملات: لا يمكن حذفه
+Senders using this device ({n})|Émetteurs utilisant cet appareil ({n})|المرسلون الذين يستعملون هذا الجهاز ({n})
+Senders using this IP ({n})|Émetteurs utilisant cette IP ({n})|المرسلون الذين يستعملون هذا IP ({n})
+IP addresses seen on its transactions|Adresses IP vues sur ses transactions|عناوين IP الظاهرة في معاملاته
+Linked transactions ({n})|Transactions liées ({n})|المعاملات المرتبطة ({n})
+No linked transactions|Aucune transaction liée|لا توجد معاملات مرتبطة
+No transaction references this device yet.|Aucune transaction ne référence encore cet appareil.|لا توجد معاملة تشير إلى هذا الجهاز بعد.
+Open all in Transactions|Tout ouvrir dans Transactions|فتح الكل في المعاملات
+Transactions store the IP address when the payment channel provides it.|Les transactions stockent l’adresse IP lorsque le canal de paiement la fournit.|تخزّن المعاملات عنوان IP عندما توفره قناة الدفع.
+ID of a registered device (Devices & IP). Optional.|Identifiant d’un appareil enregistré (Appareils & IP). Facultatif.|معرّف جهاز مسجل (الأجهزة وعناوين IP). اختياري.
+Identifier not registered as a device|Identifiant non enregistré comme appareil|معرّف غير مسجل كجهاز
+{n} row(s) read|{n} ligne(s) lue(s)|{n} سطر مقروء
+{n} valid|{n} valide(s)|{n} صالح
+{n} invalid|{n} invalide(s)|{n} غير صالح
+This exact file was already imported ({d}). Importing it again is refused.|Ce fichier exact a déjà été importé ({d}). Un nouvel import est refusé.|هذا الملف نفسه استُورد من قبل ({d}). إعادة استيراده مرفوضة.
+This exact file was already imported. Nothing was changed.|Ce fichier exact a déjà été importé. Rien n’a été modifié.|هذا الملف نفسه استُورد من قبل. لم يتغير أي شيء.
+Imported on {d}.|Importé le {d}.|استُورد بتاريخ {d}.
+A device id cannot change.|L’identifiant d’un appareil ne peut pas changer.|لا يمكن تغيير معرّف الجهاز.
+A device with this id already exists.|Un appareil avec cet identifiant existe déjà.|يوجد جهاز بهذا المعرّف بالفعل.
+A positive whole number.|Un nombre entier positif.|عدد صحيح موجب.
+A positive whole number is required.|Un nombre entier positif est requis.|مطلوب عدد صحيح موجب.
+A positive whole number (the device_id of a registered device).|Un nombre entier positif (le device_id d’un appareil enregistré).|عدد صحيح موجب (device_id لجهاز مسجل).
+Unknown device. Register it in Devices (or import it) first.|Appareil inconnu. Enregistrez-le d’abord dans Appareils (ou importez-le).|جهاز غير معروف. سجّله أولًا في الأجهزة (أو استورده).
+Not a valid IPv4 or IPv6 address.|Adresse IPv4 ou IPv6 invalide.|ليس عنوان IPv4 أو IPv6 صالحًا.
+Cannot be changed.|Ne peut pas être modifié.|لا يمكن تغييره.
+Invalid device id.|Identifiant d’appareil invalide.|معرّف جهاز غير صالح.
+Invalid identifier.|Identifiant invalide.|معرّف غير صالح.
+Device not found|Appareil introuvable|الجهاز غير موجود
+Device|Appareil|الجهاز
+Unregistered identifier not found|Identifiant non enregistré introuvable|المعرّف غير المسجل غير موجود
+device_id: positive whole number, unique. device_IP: IPv4 or IPv6 address. device_location: city / wilaya. Existing devices are never overwritten: a device_id that already exists is reported as an error.|device_id : nombre entier positif, unique. device_IP : adresse IPv4 ou IPv6. device_location : ville / wilaya. Les appareils existants ne sont jamais écrasés : un device_id qui existe déjà est signalé comme erreur.|device_id: عدد صحيح موجب وفريد. device_IP: عنوان IPv4 أو IPv6. device_location: المدينة / الولاية. لا تُستبدل الأجهزة الموجودة أبدًا: أي device_id موجود مسبقًا يُعتبر خطأ.
+Import users, products & services, QR codes and devices first: every reference must already exist. device_id must be the id of a registered device. transaction_amount in DZD. transaction_type optional (derived and checked from sender/receiver kinds). transaction_status optional (REVIEW, REJECTED or BLOCKED; never APPROVED — approval is a separate decision): when empty the status starts in REVIEW and detection analyses the rows right after the import.|Importez d’abord les utilisateurs, produits & services, codes QR et appareils : chaque référence doit déjà exister. device_id doit être l’identifiant d’un appareil enregistré. transaction_amount en DZD. transaction_type facultatif (déduit et vérifié à partir des types de l’émetteur et du destinataire). transaction_status facultatif (REVIEW, REJECTED ou BLOCKED ; jamais APPROVED — l’approbation est une décision distincte) : vide, le statut commence en REVIEW et la détection analyse les lignes juste après l’import.|استورد أولًا المستخدمين والمنتجات والخدمات ورموز QR والأجهزة: يجب أن يكون كل مرجع موجودًا مسبقًا. يجب أن يكون device_id معرّف جهاز مسجل. transaction_amount بالدينار. transaction_type اختياري (يُستنتج ويُتحقق منه من نوعي المرسل والمستلم). transaction_status اختياري (REVIEW أو REJECTED أو BLOCKED؛ وليس APPROVED أبدًا — الموافقة قرار منفصل): إذا تُرك فارغًا تبدأ الحالة في REVIEW ويحلل نظام الكشف الأسطر مباشرة بعد الاستيراد.
+Actions|Actions|إجراءات
+Median|Médiane|الوسيط
+Migrations|Migrations|الترحيلات
+Data import refused|Import de données refusé|رُفض استيراد البيانات
+Device deletion refused|Suppression d’appareil refusée|رُفض حذف الجهاز
+Device identifier registered|Identifiant d’appareil enregistré|سُجّل معرّف الجهاز
+{n} per active day|{n} par jour actif|{n} في كل يوم نشاط
+Data available {a} – {b}. Periods refer to transaction dates.|Données disponibles du {a} au {b}. Les périodes se rapportent aux dates des transactions.|البيانات المتوفرة من {a} إلى {b}. الفترات تخص تواريخ المعاملات.
+Senders using more than one device within {n} days before their latest transaction.|Émetteurs ayant utilisé plus d’un appareil dans les {n} jours précédant leur dernière transaction.|المرسلون الذين استعملوا أكثر من جهاز خلال {n} يومًا قبل آخر معاملة لهم.
+Reuse limit for alerts: {n} payment(s) per code (Settings → Detection thresholds).|Limite de réutilisation pour les alertes : {n} paiement(s) par code (Paramètres → Seuils de détection).|حد إعادة الاستعمال للتنبيهات: {n} دفعة لكل رمز (الإعدادات ← عتبات الكشف).
+Awaiting detection.|En attente de détection.|في انتظار الكشف.
+Detection: low risk (score {n}) · {v}|Détection : risque faible (score {n}) · {v}|الكشف: خطر منخفض (الدرجة {n}) · {v}
+Detection: medium risk (score {n}) · {v}|Détection : risque moyen (score {n}) · {v}|الكشف: خطر متوسط (الدرجة {n}) · {v}
+Detection: high risk (score {n}) · {v}|Détection : risque élevé (score {n}) · {v}|الكشف: خطر مرتفع (الدرجة {n}) · {v}
+Detection: critical risk (score {n}) · {v}|Détection : risque critique (score {n}) · {v}|الكشف: خطر حرج (الدرجة {n}) · {v}
+Amount far from the sender's usual amounts (z-score or ratio to average).|Montant éloigné des montants habituels de l’émetteur (z-score ou rapport à la moyenne).|مبلغ بعيد عن المبالغ المعتادة للمرسل (z-score أو النسبة إلى المتوسط).
+Amount at or above an absolute threshold, whatever the history.|Montant égal ou supérieur à un seuil absolu, quel que soit l’historique.|مبلغ يساوي أو يتجاوز عتبة مطلقة مهما كان السجل.
+Large amount from a sender with too little history to compare.|Montant important d’un émetteur dont l’historique est trop court pour comparer.|مبلغ كبير من مرسل سجله قصير جدًا للمقارنة.
+Amount above the sender's previous maximum by a multiplier.|Montant dépassant d’un facteur le maximum précédent de l’émetteur.|مبلغ يتجاوز أقصى مبلغ سابق للمرسل بمُعامِل.
+Many transactions on the same day compared to a limit or the sender's usual rate.|Nombreuses transactions le même jour par rapport à une limite ou au rythme habituel de l’émetteur.|معاملات كثيرة في اليوم نفسه مقارنة بحد أو بالمعدل المعتاد للمرسل.
+Several transactions within 5 or 10 minutes.|Plusieurs transactions en 5 ou 10 minutes.|عدة معاملات خلال 5 أو 10 دقائق.
+Hour of day rarely used by the sender.|Heure rarement utilisée par l’émetteur.|ساعة نادرًا ما يستعملها المرسل.
+First payment to a recipient with an unusually high amount.|Premier paiement à un destinataire avec un montant inhabituellement élevé.|أول دفعة لمستلم بمبلغ مرتفع على غير العادة.
+Same device_id used by several senders.|Même device_id utilisé par plusieurs émetteurs.|نفس device_id يستعمله عدة مرسلين.
+Shared IP address|Adresse IP partagée|عنوان IP مشترك
+Same IP used by several senders.|Même IP utilisée par plusieurs émetteurs.|نفس IP يستعمله عدة مرسلين.
+New device and many distinct devices within a window.|Nouvel appareil et nombreux appareils distincts dans une fenêtre.|جهاز جديد وأجهزة مختلفة كثيرة خلال فترة.
+QR code used after its expiration.|Code QR utilisé après son expiration.|رمز QR مستعمل بعد انتهاء صلاحيته.
+QR code used more often than allowed.|Code QR utilisé plus souvent qu’autorisé.|رمز QR مستعمل أكثر من المسموح.
+Several same-day payments each just under the large-amount threshold, together above it.|Plusieurs paiements le même jour, chacun juste sous le seuil de montant important, ensemble au-dessus.|عدة دفعات في اليوم نفسه، كل منها تحت عتبة المبلغ الكبير بقليل، ومجموعها فوقها.
+Location not among the sender's usual locations and never used before.|Lieu absent des lieux habituels de l’émetteur et jamais utilisé auparavant.|مكان ليس من الأماكن المعتادة للمرسل ولم يُستعمل من قبل.
+Failed transaction count|Nombre de transactions échouées|عدد المعاملات الفاشلة
+Execution failures are now recorded (execution_status = failed) but there is not yet enough labelled history to weight them; they are shown in the lifecycle, not scored.|Les échecs d’exécution sont désormais enregistrés (execution_status = failed), mais l’historique étiqueté est encore insuffisant pour les pondérer ; ils apparaissent dans le cycle de vie sans être notés.|إخفاقات التنفيذ تُسجَّل الآن (execution_status = failed)، لكن السجل المصنَّف غير كافٍ بعد لإعطائها وزنًا؛ تظهر في دورة الحياة دون احتسابها في الدرجة.
+Distance / travel speed between consecutive transactions|Distance / vitesse de déplacement entre transactions consécutives|المسافة / سرعة التنقل بين معاملات متتالية
+transaction_location is a place name; no coordinates are collected, so distances cannot be computed.|transaction_location est un nom de lieu ; aucune coordonnée n’est collectée, les distances ne peuvent donc pas être calculées.|transaction_location اسم مكان؛ لا تُجمع إحداثيات، لذا لا يمكن حساب المسافات.
+VPN / proxy use|Utilisation de VPN / proxy|استعمال VPN / بروكسي
+No VPN/proxy attribute (decision point 11).|Aucun attribut VPN/proxy (point de décision 11).|لا توجد خاصية VPN/بروكسي (نقطة القرار 11).
+Not enough scored transactions to measure drift.|Pas assez de transactions notées pour mesurer la dérive.|لا توجد معاملات مُقيَّمة كافية لقياس الانحراف.
+Stable (< 0.1)|Stable (< 0,1)|مستقر (< 0.1)
+Moderate shift (0.1-0.25): review thresholds|Dérive modérée (0,1–0,25) : revoir les seuils|انحراف متوسط (0.1–0.25): راجع العتبات
+Significant shift (> 0.25): recalibrate before relying on scores|Dérive importante (> 0,25) : recalibrer avant de se fier aux scores|انحراف كبير (> 0.25): أعد المعايرة قبل الاعتماد على الدرجات
+Precision needs analysts to close alerts as confirmed fraud or false positive. These are monitoring signals, not a validated model evaluation.|La précision exige que les analystes clôturent les alertes comme fraude confirmée ou faux positif. Ce sont des signaux de surveillance, pas l’évaluation d’un modèle validé.|تتطلب الدقة أن يغلق المحللون التنبيهات كاحتيال مؤكد أو إنذار خاطئ. هذه إشارات مراقبة، وليست تقييمًا لنموذج معتمد.
+A QR code cannot be generated for an unavailable product.|Impossible de générer un code QR pour un produit indisponible.|لا يمكن توليد رمز QR لمنتج غير متوفر.
+A QR code is generated automatically for the product when it is saved (if it is available).|Un code QR est généré automatiquement pour le produit à l’enregistrement (s’il est disponible).|يُولَّد رمز QR للمنتج تلقائيًا عند حفظه (إذا كان متوفرًا).
+A whole number of units (0 or more), or empty if stock is not tracked.|Un nombre entier d’unités (0 ou plus), ou vide si le stock n’est pas suivi.|عدد صحيح من الوحدات (0 أو أكثر)، أو فارغ إذا لم يكن المخزون متتبَّعًا.
+A withdrawn, expired or replaced QR code cannot be made active again. Create a new code.|Un code QR retiré, expiré ou remplacé ne peut pas être réactivé. Créez un nouveau code.|لا يمكن إعادة تفعيل رمز QR مسحوب أو منتهٍ أو مستبدَل. أنشئ رمزًا جديدًا.
+Active QR codes|Codes QR actifs|رموز QR النشطة
+All codes of this product|Tous les codes de ce produit|كل رموز هذا المنتج
+Attempts|Tentatives|المحاولات
+Audit chain check|Vérification de la chaîne d’audit|فحص سلسلة التدقيق
+Availability|Disponibilité|التوفر
+Available|Disponible|متوفر
+Backups kept|Sauvegardes conservées|النسخ الاحتياطية المحفوظة
+Before tracking|Avant le suivi|قبل التتبع
+Check lifecycle now|Vérifier le cycle de vie|فحص دورة الحياة الآن
+Checked at scan|Vérifié au scan|فُحص عند المسح
+Code revoked|Code retiré|سُحب الرمز
+Code replaced|Code remplacé|استُبدل الرمز
+new code|nouveau code|الرمز الجديد
+Lifecycle checked|Cycle de vie vérifié|فُحصت دورة الحياة
+expired|expiré(s)|منتهٍ
+exhausted|épuisé(s)|منفد
+generated|généré(s)|مولَّد
+Could not generate a unique QR code. Nothing was saved.|Impossible de générer un code QR unique. Rien n’a été enregistré.|تعذّر توليد رمز QR فريد. لم يُحفظ أي شيء.
+DNS resolution failed.|Échec de la résolution DNS.|فشل حلّ اسم النطاق (DNS).
+Database backup|Sauvegarde de la base|النسخ الاحتياطي لقاعدة البيانات
+Download PNG|Télécharger PNG|تنزيل PNG
+Exhausted|Épuisé|منفد
+Expired|Expiré|منتهي الصلاحية
+Revoked|Retiré|مسحوب
+Generated|Généré|تاريخ التوليد
+HTTPS enforced (redirect + HSTS)|HTTPS imposé (redirection + HSTS)|فرض HTTPS (إعادة توجيه + HSTS)
+HTTPS is required.|HTTPS est obligatoire.|HTTPS إلزامي.
+Invalid port.|Port invalide.|منفذ غير صالح.
+Invalid webhook port.|Port de webhook invalide.|منفذ webhook غير صالح.
+Job|Tâche|المهمة
+Label (PDF)|Étiquette (PDF)|ملصق (PDF)
+Last run|Dernière exécution|آخر تشغيل
+Last success|Dernier succès|آخر نجاح
+Leave empty if stock is not tracked. At 0 the QR code is invalidated.|Laissez vide si le stock n’est pas suivi. À 0, le code QR est invalidé.|اتركه فارغًا إذا لم يكن المخزون متتبَّعًا. عند 0 يُلغى رمز QR.
+Leave empty if the product does not expire. When reached, the QR code expires.|Laissez vide si le produit n’expire pas. À cette date, le code QR expire.|اتركه فارغًا إذا كان المنتج لا ينتهي. عند بلوغ التاريخ ينتهي رمز QR.
+Lifecycle history|Historique du cycle de vie|سجل دورة الحياة
+New payment QR code|Nouveau code QR de paiement|رمز QR دفع جديد
+No active code while the product is unavailable. A new code is generated automatically when it is available again.|Aucun code actif tant que le produit est indisponible. Un nouveau code est généré automatiquement quand il redevient disponible.|لا يوجد رمز نشط ما دام المنتج غير متوفر. يُولَّد رمز جديد تلقائيًا عندما يتوفر من جديد.
+No active code yet: run the lifecycle check.|Pas encore de code actif : lancez la vérification du cycle de vie.|لا يوجد رمز نشط بعد: شغّل فحص دورة الحياة.
+No longer available|Plus disponible|لم يعد متوفرًا
+no longer available|plus disponible|لم يعد متوفرًا
+Out of stock|Rupture de stock|نفد المخزون
+out of stock|rupture de stock|نفد المخزون
+No scheduled job has run yet. Start `python manage.py scheduler` (or the systemd timers in deploy/) so QR codes expire and backups run even when nobody uses the platform.|Aucune tâche planifiée n’a encore tourné. Lancez `python manage.py scheduler` (ou les minuteurs systemd de deploy/) pour que les codes QR expirent et que les sauvegardes aient lieu même sans utilisateur.|لم تُشغَّل أي مهمة مجدولة بعد. شغّل `python manage.py scheduler` (أو مؤقتات systemd في deploy/) لكي تنتهي رموز QR وتُنفَّذ النسخ الاحتياطية حتى عندما لا يستعمل أحد المنصة.
+Not enforced|Non imposé|غير مفروض
+Not tracked|Non suivi|غير متتبَّع
+Only an active QR code can be downloaded or printed.|Seul un code QR actif peut être téléchargé ou imprimé.|لا يمكن تنزيل أو طباعة إلا رمز QR نشط.
+Payment code|Code de paiement|رمز دفع
+Payment code (no product)|Code de paiement (sans produit)|رمز دفع (بدون منتج)
+Payment code recorded by staff (no generated image).|Code de paiement enregistré par le personnel (pas d’image générée).|رمز دفع سجّله الموظفون (بدون صورة مولَّدة).
+Print label|Imprimer l’étiquette|طباعة الملصق
+Product QR codes are kept as history. Use Revoke to withdraw one.|Les codes QR de produits sont conservés comme historique. Utilisez Retirer pour en retirer un.|رموز QR للمنتجات تُحفظ كسجل. استعمل «سحب» لسحب أحدها.
+Product QR codes are managed automatically from the product's stock and expiry. Use Revoke or Replace to withdraw one.|Les codes QR de produits sont gérés automatiquement selon le stock et l’expiration du produit. Utilisez Retirer ou Remplacer.|رموز QR للمنتجات تُدار تلقائيًا حسب مخزون المنتج وصلاحيته. استعمل «سحب» أو «استبدال».
+Product change|Modification du produit|تعديل المنتج
+Product codes are generated and renewed automatically from stock and expiry. Payment codes, reuse and expiry are computed from transactions.|Les codes de produits sont générés et renouvelés automatiquement selon le stock et l’expiration. Les codes de paiement, la réutilisation et l’expiration sont calculés à partir des transactions.|رموز المنتجات تُولَّد وتُجدَّد تلقائيًا حسب المخزون والصلاحية. رموز الدفع وإعادة الاستعمال والانتهاء تُحسب من المعاملات.
+Products without an active QR code|Produits sans code QR actif|منتجات بدون رمز QR نشط
+QR code or product ID|Code QR ou identifiant produit|رمز QR أو معرّف المنتج
+QR lifecycle|Cycle de vie des QR|دورة حياة رموز QR
+Replace|Remplacer|استبدال
+Revoke|Retirer|سحب
+Replace code|Remplacer le code|استبدال الرمز
+Replace this QR code?|Remplacer ce code QR ?|استبدال رمز QR هذا؟
+Replaced|Remplacé|مستبدَل
+Replaced by|Remplacé par|استُبدل بـ
+Replaces|Remplace|يستبدل
+Revoke code|Retirer le code|سحب الرمز
+Revoke this QR code?|Retirer ce code QR ?|سحب رمز QR هذا؟
+Running|En cours|قيد التشغيل
+Sale / reversal|Vente / contre-passation|بيع / عكس
+Scanned code or the reference under it|Code scanné ou la référence en dessous|الرمز الممسوح أو المرجع المكتوب تحته
+Scans to a signed reference; no price, stock or internal identifier is inside.|Renvoie à une référence signée ; ni prix, ni stock, ni identifiant interne à l’intérieur.|يحيل إلى مرجع موقَّع؛ لا يحتوي على سعر أو مخزون أو معرّف داخلي.
+Scheduled job|Tâche planifiée|مهمة مجدولة
+Scheduled jobs|Tâches planifiées|المهام المجدولة
+Status changed|Statut modifié|تغيّر الحالة
+Stock|Stock|المخزون
+Stock (units)|Stock (unités)|المخزون (وحدات)
+Succeeded|Réussie|نجحت
+The code stops working at once and can never be reactivated. If the product is still available, a new code is generated.|Le code cesse immédiatement de fonctionner et ne peut jamais être réactivé. Si le produit est toujours disponible, un nouveau code est généré.|يتوقف الرمز عن العمل فورًا ولا يمكن إعادة تفعيله أبدًا. إذا كان المنتج لا يزال متوفرًا يُولَّد رمز جديد.
+The current code stops working at once and a new code is generated for the product. Printed labels must be replaced.|Le code actuel cesse immédiatement de fonctionner et un nouveau code est généré pour le produit. Les étiquettes imprimées doivent être remplacées.|يتوقف الرمز الحالي فورًا ويُولَّد رمز جديد للمنتج. يجب تبديل الملصقات المطبوعة.
+The webhook host cannot be resolved.|L’hôte du webhook est introuvable.|تعذّر حلّ عنوان مضيف الـ webhook.
+This QR code has expired and can no longer be used.|Ce code QR a expiré et ne peut plus être utilisé.|انتهت صلاحية رمز QR هذا ولم يعد صالحًا للاستعمال.
+This QR code is no longer active.|Ce code QR n’est plus actif.|رمز QR هذا لم يعد نشطًا.
+This QR code is part of a replacement history and cannot be deleted.|Ce code QR fait partie d’un historique de remplacement et ne peut pas être supprimé.|رمز QR هذا جزء من سجل استبدال ولا يمكن حذفه.
+This QR code was created before automatic generation and has no printable payload. Product codes are generated automatically.|Ce code QR a été créé avant la génération automatique et n’a pas de contenu imprimable. Les codes de produits sont générés automatiquement.|أُنشئ رمز QR هذا قبل التوليد التلقائي وليس له محتوى قابل للطباعة. رموز المنتجات تُولَّد تلقائيًا.
+This QR code was replaced by a newer one. Ask the merchant for the current code.|Ce code QR a été remplacé par un plus récent. Demandez le code actuel au commerçant.|استُبدل رمز QR هذا برمز أحدث. اطلب الرمز الحالي من التاجر.
+This QR code was withdrawn by the bank.|Ce code QR a été retiré par la banque.|سحب البنك رمز QR هذا.
+This code is no longer valid and cannot be downloaded or printed.|Ce code n’est plus valide et ne peut être ni téléchargé ni imprimé.|هذا الرمز لم يعد صالحًا ولا يمكن تنزيله أو طباعته.
+This product is no longer available.|Ce produit n’est plus disponible.|هذا المنتج لم يعد متوفرًا.
+This product is out of stock.|Ce produit est en rupture de stock.|نفد مخزون هذا المنتج.
+This product is out of stock. The QR code is no longer valid.|Ce produit est en rupture de stock. Le code QR n’est plus valide.|نفد مخزون هذا المنتج. رمز QR لم يعد صالحًا.
+This product is no longer available (expired).|Ce produit n’est plus disponible (expiré).|هذا المنتج لم يعد متوفرًا (منتهي الصلاحية).
+This product's QR codes are used by {n} transaction(s); the product cannot be deleted.|Les codes QR de ce produit sont utilisés par {n} transaction(s) ; le produit ne peut pas être supprimé.|رموز QR لهذا المنتج مستعملة في {n} معاملة؛ لا يمكن حذف المنتج.
+Too many wrong verification codes. Try again in {n} minutes.|Trop de codes de vérification erronés. Réessayez dans {n} minutes.|رموز تحقق خاطئة كثيرة. أعد المحاولة بعد {n} دقيقة.
+Unrecognised or altered QR code.|Code QR non reconnu ou altéré.|رمز QR غير معروف أو معدَّل.
+Valid until|Valide jusqu’au|صالح حتى
+valid until|valide jusqu’au|صالح حتى
+Webhook delivery|Envoi des webhooks|إرسال الـ webhooks
+QR code|Code QR|رمز QR
+Product|Produit|المنتج
+Expiration|Expiration|الانتهاء
+Staff|Personnel|الموظفون
+price in DZD (e.g. 1500.00). is_recurring: true/false. stock_quantity: units available, empty = not tracked. expires_at: YYYY-MM-DDTHH:MM, empty = no expiry. Each available product gets its QR code automatically.|prix en DZD (p. ex. 1500.00). is_recurring : true/false. stock_quantity : unités disponibles, vide = non suivi. expires_at : AAAA-MM-JJTHH:MM, vide = pas d’expiration. Chaque produit disponible reçoit automatiquement son code QR.|السعر بالدينار (مثل 1500.00). is_recurring: true/false. stock_quantity: الوحدات المتوفرة، فارغ = غير متتبَّع. expires_at: YYYY-MM-DDTHH:MM، فارغ = بدون انتهاء. كل منتج متوفر يحصل على رمز QR تلقائيًا.
+Generated for the product|Généré pour le produit|وُلِّد للمنتج
+Replacement code|Code de remplacement|رمز بديل
+Replaces {q}|Remplace {q}|يستبدل {q}
+Stock exhausted|Stock épuisé|نفد المخزون
+Product expired|Produit expiré|انتهت صلاحية المنتج
+Expiration date reached|Date d’expiration atteinte|بلغ تاريخ الانتهاء
+Status before lifecycle tracking|Statut avant le suivi du cycle de vie|الحالة قبل تتبع دورة الحياة
+Created by staff|Créé par le personnel|أنشأه الموظفون
+Changed by staff|Modifié par le personnel|عدّله الموظفون
+Initial stock|Stock initial|المخزون الأولي
+Stock updated|Stock mis à jour|حُدّث المخزون
+kind: P (person) or ORG (organization) - required by the database so that a user is exactly one of P_USER / ORG_USER. The bank account number becomes the user's identifier. usual_locations: several values separated by |. avg_transaction_amount in DZD and transaction_rate_per_day are kept as reference values; the platform computes its own from the transactions. Then import ORG_USER / P_USER.|kind : P (personne) ou ORG (organisation) — exigé par la base pour qu’un utilisateur soit exactement un P_USER ou un ORG_USER. Le numéro de compte devient l’identifiant de l’utilisateur. usual_locations : plusieurs valeurs séparées par |. avg_transaction_amount en DZD et transaction_rate_per_day sont conservés comme valeurs de référence ; la plateforme calcule les siens à partir des transactions. Importez ensuite ORG_USER / P_USER.|kind: ‏P (شخص) أو ORG (مؤسسة) — تشترطه قاعدة البيانات ليكون المستخدم إما P_USER أو ORG_USER. رقم الحساب البنكي يصبح معرّف المستخدم. usual_locations: عدة قيم مفصولة بـ |. ‏avg_transaction_amount بالدينار و transaction_rate_per_day تُحفظان كقيم مرجعية؛ والمنصة تحسب قيمها من المعاملات. ثم استورد ORG_USER / P_USER.
+user_id: the bank_acount_nuber of a USER of kind ORG, imported first. legal_form: a code defined in Settings (e.g. SARL).|user_id : le bank_acount_nuber d’un USER de type ORG, importé avant. legal_form : un code défini dans les Paramètres (ex. SARL).|user_id: رقم حساب (bank_acount_nuber) لـ USER من نوع ORG مستورد قبله. legal_form: رمز معرَّف في الإعدادات (مثل SARL).
+user_id: the bank_acount_nuber of a USER of kind P, imported first.|user_id : le bank_acount_nuber d’un USER de type P, importé avant.|user_id: رقم حساب (bank_acount_nuber) لـ USER من نوع P مستورد قبله.
+max_price in DZD (e.g. 1500.00). product_id optional (generated when empty). stock_quantity: units available, empty = not tracked. expires_at: YYYY-MM-DDTHH:MM, empty = no expiry. Each available product gets its QR code automatically.|max_price en DZD (ex. 1500.00). product_id facultatif (généré si vide). stock_quantity : unités disponibles, vide = non suivi. expires_at : AAAA-MM-JJTHH:MM, vide = pas d’expiration. Chaque produit disponible reçoit automatiquement son code QR.|max_price بالدينار (مثل 1500.00). ‏product_id اختياري (يُولَّد إذا كان فارغًا). stock_quantity: الوحدات المتوفرة، فارغ = غير متتبَّع. expires_at: ‏YYYY-MM-DDTHH:MM، فارغ = بدون انتهاء. كل منتج متوفر يحصل على رمز QR تلقائيًا.
+qr_exipiration: YYYY-MM-DDTHH:MM[:SS]. qr_reuse_count: whole number >= 0, kept as a reference value; the platform counts the payments made with each code itself.|qr_exipiration : AAAA-MM-JJTHH:MM[:SS]. qr_reuse_count : entier >= 0, conservé comme valeur de référence ; la plateforme compte elle-même les paiements faits avec chaque code.|qr_exipiration: ‏YYYY-MM-DDTHH:MM[:SS]. ‏qr_reuse_count: عدد صحيح ≥ 0، يُحفظ كقيمة مرجعية؛ والمنصة تعدّ بنفسها الدفعات المنجزة بكل رمز.
+device_id: positive whole number, unique. device_IP: IPv4 or IPv6 address. device_location: city / wilaya. Existing devices are never overwritten: a device_id that already exists is reported as an error.|device_id : entier positif, unique. device_IP : adresse IPv4 ou IPv6. device_location : ville / wilaya. Les appareils existants ne sont jamais écrasés : un device_id existant est signalé comme erreur.|device_id: عدد صحيح موجب وفريد. device_IP: عنوان IPv4 أو IPv6. device_location: المدينة / الولاية. لا تُستبدل الأجهزة الموجودة أبدًا: أي device_id موجود يُعتبر خطأ.
+Import USER, ORG_USER / P_USER, PRODUCT, QR_CODE and DEVICE first: every reference must already exist. sender_id / receiver_id: bank_acount_nuber (or user_id) of a USER. device_id: a registered DEVICE. pr_code_id: a QR_CODE. product_id, device_id and pr_code_id are optional (a transaction need not concern a product). transaction_date YYYY-MM-DD, transaction_time HH:MM[:SS], transaction_amount in DZD. Also accepted: ip, transaction_location, transaction_status (REVIEW, REJECTED or BLOCKED; never APPROVED), status_reason.|Importez d’abord USER, ORG_USER / P_USER, PRODUCT, QR_CODE et DEVICE : chaque référence doit exister. sender_id / receiver_id : bank_acount_nuber (ou user_id) d’un USER. device_id : un DEVICE enregistré. pr_code_id : un QR_CODE. product_id, device_id et pr_code_id sont facultatifs (une transaction peut ne concerner aucun produit). transaction_date AAAA-MM-JJ, transaction_time HH:MM[:SS], transaction_amount en DZD. Aussi acceptés : ip, transaction_location, transaction_status (REVIEW, REJECTED ou BLOCKED ; jamais APPROVED), status_reason.|استورد أولًا USER و ORG_USER / P_USER و PRODUCT و QR_CODE و DEVICE: يجب أن يكون كل مرجع موجودًا. sender_id / receiver_id: رقم الحساب (bank_acount_nuber) أو user_id لـ USER. device_id: جهاز مسجل (DEVICE). pr_code_id: رمز QR_CODE. ‏product_id و device_id و pr_code_id اختيارية (قد لا تخص المعاملة أي منتج). transaction_date بصيغة YYYY-MM-DD، و transaction_time بصيغة HH:MM[:SS]، و transaction_amount بالدينار. مقبولة أيضًا: ip و transaction_location و transaction_status (REVIEW أو REJECTED أو BLOCKED؛ وليس APPROVED أبدًا) و status_reason.
+A number of transactions per day (e.g. 2.5).|Un nombre de transactions par jour (ex. 2,5).|عدد معاملات في اليوم (مثل 2.5).
+A number of transactions per day between 0 and 1000000.|Un nombre de transactions par jour entre 0 et 1000000.|عدد معاملات في اليوم بين 0 و 1000000.
+A user with this bank account number already exists.|Un utilisateur avec ce numéro de compte existe déjà.|يوجد مستخدم بهذا الرقم البنكي بالفعل.
+A whole number, 0 or more.|Un nombre entier, 0 ou plus.|عدد صحيح، 0 أو أكثر.
+All fields except the name are optional.|Tous les champs sauf le nom sont facultatifs.|كل الحقول اختيارية ما عدا الاسم.
+Also accepted|Aussi acceptés|مقبولة أيضًا
+An amount in DZD (e.g. 2500.00), 0 or more.|Un montant en DZD (ex. 2500.00), 0 ou plus.|مبلغ بالدينار (مثل 2500.00)، 0 أو أكثر.
+Column(s) given twice: {c}.|Colonne(s) présente(s) deux fois : {c}.|عمود(أعمدة) مكرر: {c}.
+Each column once (an official name and its alias count as the same column).|Chaque colonne une seule fois (un nom officiel et son alias comptent comme la même colonne).|كل عمود مرة واحدة (الاسم الرسمي واسمه البديل يُعتبران نفس العمود).
+Details already exist; edit them in Users.|Les détails existent déjà ; modifiez-les dans Utilisateurs.|التفاصيل موجودة بالفعل؛ عدّلها في المستخدمين.
+First problem|Premier problème|أول مشكلة
+Max price|Prix maximum|السعر الأقصى
+Max price (DZD)|Prix maximum (DZD)|السعر الأقصى (دج)
+Maximum price|Prix maximum|السعر الأقصى
+Maximum price of the product. It is not a transaction amount.|Prix maximum du produit. Ce n’est pas un montant de transaction.|السعر الأقصى للمنتج. ليس مبلغ معاملة.
+Missing required column(s): {c}.|Colonne(s) obligatoire(s) manquante(s) : {c}.|عمود(أعمدة) إلزامي ناقص: {c}.
+Name or product ID|Nom ou identifiant produit|الاسم أو معرّف المنتج
+No USER with this bank account number or user_id. Import USER first.|Aucun USER avec ce numéro de compte ou user_id. Importez d’abord USER.|لا يوجد USER بهذا الرقم البنكي أو user_id. استورد USER أولًا.
+Not part of the schema: its values are NOT imported. Remove the column or tell us where it belongs.|Hors schéma : ses valeurs ne sont PAS importées. Retirez la colonne ou indiquez à quoi elle correspond.|ليس من المخطط: قيمه لا تُستورد. احذف العمود أو حدّد أين ينتمي.
+Rename the column to {c}|Renommez la colonne en {c}|أعد تسمية العمود إلى {c}
+Organization (ORG_USER)|Organisation (ORG_USER)|مؤسسة (ORG_USER)
+P (person) or ORG (organization).|P (personne) ou ORG (organisation).|P (شخص) أو ORG (مؤسسة).
+PRODUCT: what a transaction may concern (optional for a transaction)|PRODUCT : ce qu’une transaction peut concerner (facultatif pour une transaction)|PRODUCT: ما قد تخصه المعاملة (اختياري للمعاملة)
+Reference values supplied at import (not used by detection):|Valeurs de référence fournies à l’import (non utilisées par la détection) :|قيم مرجعية مقدَّمة عند الاستيراد (لا يستعملها الكشف):
+Rows valid / read|Lignes valides / lues|الأسطر الصالحة / المقروءة
+The ORG_USER details (NIF, name) have not been imported yet. Import them in Settings → Data import → ORG_USER.|Les détails ORG_USER (NIF, nom) ne sont pas encore importés. Importez-les dans Paramètres → Import de données → ORG_USER.|لم تُستورد تفاصيل ORG_USER (NIF، الاسم) بعد. استوردها من الإعدادات ← استيراد البيانات ← ORG_USER.
+The P_USER details (NIN, name) have not been imported yet. Import them in Settings → Data import → P_USER.|Les détails P_USER (NIN, nom) ne sont pas encore importés. Importez-les dans Paramètres → Import de données → P_USER.|لم تُستورد تفاصيل P_USER (NIN، الاسم) بعد. استوردها من الإعدادات ← استيراد البيانات ← P_USER.
+This NIF already exists.|Ce NIF existe déjà.|هذا الـ NIF موجود بالفعل.
+This NIN already exists.|Ce NIN existe déjà.|هذا الـ NIN موجود بالفعل.
+This line has more values than the header has columns.|Cette ligne a plus de valeurs que l’en-tête n’a de colonnes.|هذا السطر فيه قيم أكثر من أعمدة الترويسة.
+This user already has its details.|Cet utilisateur a déjà ses détails.|هذا المستخدم لديه تفاصيله بالفعل.
+This user is of the other kind.|Cet utilisateur est de l’autre type.|هذا المستخدم من النوع الآخر.
+Unknown user.|Utilisateur inconnu.|مستخدم غير معروف.
+Use a legal form code defined in Settings.|Utilisez un code de forme juridique défini dans les Paramètres.|استعمل رمز شكل قانوني معرَّف في الإعدادات.
+Up to|Jusqu’à|حتى
+up to|jusqu’à|حتى
+Load your extracted data as UTF-8 CSV files. Import in this order so references resolve. Each file is validated with the same rules as the forms and is imported all-or-nothing. Templates use the official column names.|Chargez vos données extraites en fichiers CSV UTF-8. Importez dans cet ordre pour que les références soient résolues. Chaque fichier est validé avec les mêmes règles que les formulaires et importé en tout-ou-rien. Les modèles utilisent les noms de colonnes officiels.|حمّل بياناتك المستخرجة كملفات CSV بترميز UTF-8. استورد بهذا الترتيب لكي تُحل المراجع. كل ملف يُفحص بنفس قواعد النماذج ويُستورد كله أو لا شيء. القوالب تستعمل أسماء الأعمدة الرسمية.
+Columns read under their official name:|Colonnes lues sous leur nom officiel :|أعمدة قُرئت باسمها الرسمي:
+Preview|Aperçu|معاينة
+first row(s)|première(s) ligne(s)|سطر(أسطر) أولى
+{n} column(s) not in the schema|{n} colonne(s) hors schéma|{n} عمود(أعمدة) خارج المخطط
+Duplicate {k} in this file (first on line {n}).|{k} en double dans ce fichier (première fois ligne {n}).|{k} مكرر في هذا الملف (أول مرة في السطر {n}).
+An unexpected error occurred. Reference {r} (see the server log).|Une erreur inattendue s’est produite. Référence {r} (voir le journal du serveur).|حدث خطأ غير متوقع. المرجع {r} (راجع سجل الخادم).
+NIN|NIN|NIN
+Line|Ligne|السطر
+A new code was created. The old one no longer works.|Un nouveau code a été créé. L’ancien ne fonctionne plus.|تم إنشاء رمز جديد. الرمز القديم لم يعد صالحًا.
+AML · Fraud intelligence|LBC · Renseignement antifraude|مكافحة تبييض الأموال · استخبارات الاحتيال
+Financial security intelligence|Intelligence en sécurité financière|استخبارات الأمن المالي
+Account holder: |Titulaire du compte : |صاحب الحساب: 
+Another customer can scan this code to send you money. It does not contain your account number.|Un autre client peut scanner ce code pour vous envoyer de l’argent. Il ne contient pas votre numéro de compte.|يمكن لعميل آخر مسح هذا الرمز لإرسال المال إليك. لا يحتوي على رقم حسابك.
+Approved, being processed|Approuvé, en cours de traitement|مقبول، قيد المعالجة
+Camera access was refused. Allow the camera for this site in your browser settings, or enter the reference manually.|L’accès à la caméra a été refusé. Autorisez la caméra pour ce site dans les réglages du navigateur, ou saisissez la référence.|رُفض الوصول إلى الكاميرا. اسمح بالكاميرا لهذا الموقع في إعدادات المتصفح، أو أدخل المرجع يدويًا.
+Camera preview|Aperçu de la caméra|معاينة الكاميرا
+Cancel request|Annuler la demande|إلغاء الطلب
+Cancelled|Annulée|ملغى
+Choose the amount, show the QR code to your customer: they scan it in MTGUARD Pay, check the details and confirm.|Choisissez le montant et montrez le code QR à votre client : il le scanne dans MTGUARD Pay, vérifie les détails et confirme.|اختر المبلغ واعرض رمز QR على عميلك: يمسحه في MTGUARD Pay، يتحقق من التفاصيل ثم يؤكد.
+Close the scanner|Fermer le scanner|إغلاق الماسح
+Confirm the payment|Confirmer le paiement|تأكيد الدفع
+Copy is not available in this browser. Select the reference instead.|La copie n’est pas disponible dans ce navigateur. Sélectionnez la référence.|النسخ غير متاح في هذا المتصفح. حدّد المرجع بدلًا من ذلك.
+Copy reference|Copier la référence|نسخ المرجع
+Create payment QR code|Créer le code QR de paiement|إنشاء رمز QR للدفع
+Database file permissions|Permissions du fichier de base|صلاحيات ملف قاعدة البيانات
+Declined by the bank|Refusé par la banque|رفضه البنك
+Details missing|Détails manquants|التفاصيل ناقصة
+Details missing (no P_USER / ORG_USER row)|Détails manquants (aucune ligne P_USER / ORG_USER)|التفاصيل ناقصة (لا يوجد سطر P_USER / ORG_USER)
+Details missing: import its P_USER or ORG_USER row|Détails manquants : importez sa ligne P_USER ou ORG_USER|التفاصيل ناقصة: استورد سطر P_USER أو ORG_USER الخاص به
+Encryption key|Clé de chiffrement|مفتاح التشفير
+Enter reference manually|Saisir la référence|إدخال المرجع يدويًا
+Environment / secrets manager (AMLG_SECRET_KEY)|Environnement / gestionnaire de secrets (AMLG_SECRET_KEY)|متغيرات البيئة / مدير الأسرار (AMLG_SECRET_KEY)
+Flashlight|Lampe|المصباح
+Held for review by the bank|Retenu pour vérification par la banque|معلّق للمراجعة من البنك
+Job failure alerts|Alertes d’échec des tâches|تنبيهات فشل المهام
+Key file next to the database (development) — run manage.py key-move|Fichier de clé à côté de la base (développement) — lancez manage.py key-move|ملف المفتاح بجانب قاعدة البيانات (تطوير) — شغّل manage.py key-move
+Key file readable by other accounts|Fichier de clé lisible par d’autres comptes|ملف المفتاح مقروء من حسابات أخرى
+Key fingerprint|Empreinte de la clé|بصمة المفتاح
+Log and audit only (AMLG_ALERT_WEBHOOK not set)|Journal et audit uniquement (AMLG_ALERT_WEBHOOK non défini)|السجل والتدقيق فقط (AMLG_ALERT_WEBHOOK غير معرّف)
+Looking for a QR code…|Recherche d’un code QR…|جارٍ البحث عن رمز QR…
+Mandatory|Obligatoire|إلزامية
+Merchant|Commerçant|التاجر
+Merchant ID|Identifiant du commerçant|معرّف التاجر
+Merchant payment request|Demande de paiement du commerçant|طلب دفع من التاجر
+New payment request|Nouvelle demande de paiement|طلب دفع جديد
+No camera was found on this device. Enter the reference printed under the QR code.|Aucune caméra sur cet appareil. Saisissez la référence imprimée sous le code QR.|لم يُعثر على كاميرا في هذا الجهاز. أدخل المرجع المطبوع تحت رمز QR.
+No payment requests yet.|Aucune demande de paiement pour l’instant.|لا توجد طلبات دفع بعد.
+None — forwarded headers are ignored|Aucun — les en-têtes transférés sont ignorés|لا شيء — تُتجاهل الترويسات المُمرَّرة
+Not configured (AMLG_AUDIT_FILE / AMLG_AUDIT_SYSLOG)|Non configurée (AMLG_AUDIT_FILE / AMLG_AUDIT_SYSLOG)|غير مُعدّة (AMLG_AUDIT_FILE / AMLG_AUDIT_SYSLOG)
+Note|Note|ملاحظة
+Note for the customer (optional)|Note pour le client (facultatif)|ملاحظة للعميل (اختياري)
+Off (enable after HTTPS is verified)|Désactivé (à activer après vérification du HTTPS)|معطّل (يُفعَّل بعد التحقق من HTTPS)
+Only business accounts (organizations) can create payment requests.|Seuls les comptes professionnels (organisations) peuvent créer des demandes de paiement.|حسابات المؤسسات وحدها يمكنها إنشاء طلبات دفع.
+Out of stock or expired.|En rupture de stock ou expiré.|نفد المخزون أو انتهت الصلاحية.
+Overdue|En retard|متأخرة
+Owner only|Propriétaire uniquement|المالك فقط
+Paid|Payée|مدفوع
+Payment request|Demande de paiement|طلب دفع
+Person or organization|Personne ou organisation|شخص أو مؤسسة
+Position the QR code inside the frame|Placez le code QR dans le cadre|ضع رمز QR داخل الإطار
+QR code accepted.|Code QR accepté.|تم قبول رمز QR.
+QR code read. Checking with the bank…|Code QR lu. Vérification auprès de la banque…|تمت قراءة رمز QR. جارٍ التحقق مع البنك…
+Receive|Encaisser|استلام
+Receive a payment|Encaisser un paiement|استلام دفعة
+Receive money|Recevoir de l’argent|استلام المال
+Recent requests|Demandes récentes|الطلبات الأخيرة
+Reference copied|Référence copiée|تم نسخ المرجع
+Reference printed under the QR code (PR-…)|Référence imprimée sous le code QR (PR-…)|المرجع المطبوع تحت رمز QR (PR-…)
+Regenerate|Régénérer|إعادة الإنشاء
+Renew the code|Renouveler le code|تجديد الرمز
+Scan QR Code|Scanner le code QR|مسح رمز QR
+Scan again|Scanner à nouveau|المسح مرة أخرى
+Scan another code|Scanner un autre code|مسح رمز آخر
+Scan the QR code or type its reference.|Scannez le code QR ou saisissez sa référence.|امسح رمز QR أو اكتب مرجعه.
+Separate key file (owner-only)|Fichier de clé séparé (propriétaire uniquement)|ملف مفتاح منفصل (للمالك فقط)
+Set by the merchant.|Fixé par le commerçant.|يحدّده التاجر.
+Starting the camera…|Démarrage de la caméra…|جارٍ تشغيل الكاميرا…
+Switch camera|Changer de caméra|تبديل الكاميرا
+The camera could not start. Try again or enter the reference manually.|La caméra n’a pas pu démarrer. Réessayez ou saisissez la référence.|تعذّر تشغيل الكاميرا. أعد المحاولة أو أدخل المرجع يدويًا.
+The camera is being used by another application. Close it and try again.|La caméra est utilisée par une autre application. Fermez-la et réessayez.|الكاميرا مستخدمة من تطبيق آخر. أغلقه وأعد المحاولة.
+The camera is not available. Enter the reference manually.|La caméra n’est pas disponible. Saisissez la référence.|الكاميرا غير متاحة. أدخل المرجع يدويًا.
+The camera needs a secure connection (HTTPS). Enter the reference manually.|La caméra exige une connexion sécurisée (HTTPS). Saisissez la référence.|تتطلب الكاميرا اتصالًا آمنًا (HTTPS). أدخل المرجع يدويًا.
+The camera was paused. Tap “Scan again” to continue.|La caméra a été mise en pause. Touchez « Scanner à nouveau » pour continuer.|أُوقفت الكاميرا مؤقتًا. اضغط «المسح مرة أخرى» للمتابعة.
+The customer cannot change it.|Le client ne peut pas le modifier.|لا يمكن للعميل تغييره.
+The customer opens MTGUARD Pay → Pay → Pay a merchant → QR code.|Le client ouvre MTGUARD Pay → Payer → Payer un commerçant → Code QR.|يفتح العميل MTGUARD Pay ← الدفع ← الدفع لتاجر ← رمز QR.
+They check the amount and confirm. This page updates by itself.|Il vérifie le montant et confirme. Cette page se met à jour toute seule.|يتحقق من المبلغ ويؤكد. تتحدث هذه الصفحة تلقائيًا.
+They tap “Scan QR Code” and point the camera at this code (or type the reference).|Il touche « Scanner le code QR » et vise ce code (ou saisit la référence).|يضغط «مسح رمز QR» ويوجّه الكاميرا نحو هذا الرمز (أو يكتب المرجع).
+This QR code could not be checked.|Ce code QR n’a pas pu être vérifié.|تعذّر التحقق من رمز QR هذا.
+This QR code identifies a person's account: choose Send money.|Ce code QR identifie le compte d’une personne : choisissez Envoyer de l’argent.|يحدد رمز QR هذا حساب شخص: اختر إرسال المال.
+This QR code is not valid for a payment.|Ce code QR n’est pas valable pour un paiement.|رمز QR هذا غير صالح للدفع.
+This account QR code is not valid (it may have been renewed).|Ce code QR de compte n’est pas valide (il a peut-être été renouvelé).|رمز QR الخاص بالحساب غير صالح (ربما تم تجديده).
+This browser cannot use the camera. Enter the reference manually.|Ce navigateur ne peut pas utiliser la caméra. Saisissez la référence.|لا يستطيع هذا المتصفح استخدام الكاميرا. أدخل المرجع يدويًا.
+This camera cannot be used. Try another camera or enter the reference manually.|Cette caméra ne peut pas être utilisée. Essayez-en une autre ou saisissez la référence.|لا يمكن استخدام هذه الكاميرا. جرّب كاميرا أخرى أو أدخل المرجع يدويًا.
+This is a merchant's payment QR code: choose Pay a merchant.|C’est le code QR de paiement d’un commerçant : choisissez Payer un commerçant.|هذا رمز QR للدفع لتاجر: اختر الدفع لتاجر.
+This is your own request.|C’est votre propre demande.|هذا طلبك أنت.
+This page was loaded over HTTPS|Cette page a été chargée en HTTPS|تم تحميل هذه الصفحة عبر HTTPS
+This payment request has already been used. It cannot be paid twice.|Cette demande de paiement a déjà été utilisée. Elle ne peut pas être payée deux fois.|تم استخدام طلب الدفع هذا من قبل. لا يمكن دفعه مرتين.
+This payment request has expired. Ask the merchant for a new QR code.|Cette demande de paiement a expiré. Demandez un nouveau code QR au commerçant.|انتهت صلاحية طلب الدفع هذا. اطلب رمز QR جديدًا من التاجر.
+This payment request is not known to the bank.|Cette demande de paiement n’est pas connue de la banque.|طلب الدفع هذا غير معروف لدى البنك.
+The merchant cancelled this payment request.|Le commerçant a annulé cette demande de paiement.|ألغى التاجر طلب الدفع هذا.
+The recipient's details are incomplete.|Les informations du destinataire sont incomplètes.|بيانات المستفيد غير مكتملة.
+This user has no P_USER or ORG_USER details yet, so its type is unknown.|Cet utilisateur n’a pas encore de détails P_USER ou ORG_USER : son type est inconnu.|لا توجد لهذا المستخدم تفاصيل P_USER أو ORG_USER بعد، لذا نوعه غير معروف.
+This user is already the other type.|Cet utilisateur est déjà de l’autre type.|هذا المستخدم من النوع الآخر بالفعل.
+A user cannot change between person and organization.|Un utilisateur ne peut pas passer de personne à organisation.|لا يمكن للمستخدم التحول بين شخص ومؤسسة.
+Transaction reference|Référence de la transaction|مرجع المعاملة
+Transaction type does not match the sender and receiver types.|Le type de transaction ne correspond pas aux types de l’émetteur et du destinataire.|نوع المعاملة لا يطابق نوعي المرسل والمستلم.
+Unknown or renewed code.|Code inconnu ou renouvelé.|رمز غير معروف أو تم تجديده.
+Unknown request.|Demande inconnue.|طلب غير معروف.
+Valid for|Valable|صالح لمدة
+Valid until|Valable jusqu’au|صالح حتى
+Waiting for payment|En attente de paiement|في انتظار الدفع
+Webhook configured|Webhook configuré|تم إعداد Webhook
+You cannot send money to yourself.|Vous ne pouvez pas vous envoyer de l’argent.|لا يمكنك إرسال المال إلى نفسك.
+Your account QR code|Le code QR de votre compte|رمز QR الخاص بحسابك
+Your payment QR code will appear here.|Votre code QR de paiement apparaîtra ici.|سيظهر رمز QR الخاص بالدفع هنا.
+e.g. Order 1042|ex. Commande 1042|مثلًا: الطلب 1042
+5 minutes|5 minutes|5 دقائق
+15 minutes|15 minutes|15 دقيقة
+30 minutes|30 minutes|30 دقيقة
+1 hour|1 heure|ساعة واحدة
+24 hours|24 heures|24 ساعة
+Payment received|Paiement reçu|تم استلام الدفعة
+Product or service|Produit ou service|المنتج أو الخدمة
+Payment method|Moyen de paiement|طريقة الدفع
+Description|Description|الوصف
+or enter the reference|ou saisissez la référence|أو أدخل المرجع
+Check|Vérifier|تحقق
+Type|Type|النوع
+Pay to|Payer à|الدفع إلى
+Reference|Référence|المرجع
+Transaction|Transaction|المعاملة
+Persons|Personnes|الأشخاص
+Organizations|Organisations|المؤسسات
+Individual (P_USER)|Particulier (P_USER)|فرد (P_USER)
+Type: {t} (cannot be changed)|Type : {t} (non modifiable)|النوع: {t} (لا يمكن تغييره)
+HTTPS enforced (redirect)|HTTPS imposé (redirection)|فرض HTTPS (إعادة توجيه)
+HSTS|HSTS|HSTS
+Trusted reverse proxies|Proxys inverses de confiance|الوكلاء العكسيون الموثوقون
+External audit copy|Copie d’audit externe|نسخة تدقيق خارجية
+Yes|Oui|نعم
+No|Non|لا
+Scan QR Code · {n}|Scanner le code QR · {n}|مسح رمز QR · {n}
+The amount is set by the merchant: {a} DZD.|Le montant est fixé par le commerçant : {a} DZD.|المبلغ يحدده التاجر: {a} دج.
+Your profile details are not complete yet. Please contact your bank.|Les informations de votre profil ne sont pas encore complètes. Contactez votre banque.|بيانات ملفك الشخصي غير مكتملة بعد. يرجى الاتصال بالبنك.
+This recipient cannot receive payments yet.|Ce destinataire ne peut pas encore recevoir de paiements.|لا يمكن لهذا المستفيد استلام الدفعات بعد.
+This has no person or organization details yet. Import its P_USER or ORG_USER row first.|Pas encore de détails personne ou organisation. Importez d’abord sa ligne P_USER ou ORG_USER.|لا توجد بعد تفاصيل الشخص أو المؤسسة. استورد أولًا سطر P_USER أو ORG_USER.
+This user has no person or organization details yet. Import its P_USER or ORG_USER row first.|Cet utilisateur n’a pas encore de détails personne ou organisation. Importez d’abord sa ligne P_USER ou ORG_USER.|لا توجد لهذا المستخدم تفاصيل شخص أو مؤسسة بعد. استورد أولًا سطر P_USER أو ORG_USER.
+Person or organization details are required.|Les détails de la personne ou de l’organisation sont obligatoires.|تفاصيل الشخص أو المؤسسة مطلوبة.
+A user is either a person (P_USER) or an organization (ORG_USER), not both.|Un utilisateur est soit une personne (P_USER), soit une organisation (ORG_USER), pas les deux.|المستخدم إما شخص (P_USER) أو مؤسسة (ORG_USER)، وليس الاثنين.
+The sender has no P_USER or ORG_USER details yet.|L’émetteur n’a pas encore de détails P_USER ou ORG_USER.|ليس للمرسل تفاصيل P_USER أو ORG_USER بعد.
+Only a pending request can be cancelled.|Seule une demande en attente peut être annulée.|يمكن إلغاء الطلب المعلّق فقط.
+This request was already paid or is being processed; create a new request instead.|Cette demande a déjà été payée ou est en traitement ; créez plutôt une nouvelle demande.|تم دفع هذا الطلب أو هو قيد المعالجة؛ أنشئ طلبًا جديدًا بدلًا من ذلك.
+This payment request has already been used.|Cette demande de paiement a déjà été utilisée.|تم استخدام طلب الدفع هذا من قبل.
+You cannot pay your own payment request.|Vous ne pouvez pas payer votre propre demande de paiement.|لا يمكنك دفع طلب الدفع الخاص بك.
+The payment details changed while you were paying. Please review and try again.|Les détails du paiement ont changé pendant votre paiement. Vérifiez et réessayez.|تغيّرت تفاصيل الدفع أثناء الدفع. راجعها وأعد المحاولة.
+Payment requests|Demandes de paiement|طلبات الدفع
+Assistant · answers from your platform data|Assistant · répond à partir des données de la plateforme|مساعد · يجيب من بيانات منصتك
+Read-only. MEGU looks up records and rules; decisions stay with you.|Lecture seule. MEGU consulte les enregistrements et les règles ; les décisions restent les vôtres.|للقراءة فقط. يبحث MEGU في السجلات والقواعد؛ والقرار يبقى لك.
+Ask about a transaction, a customer, the open alerts or how a score is built. Answers come from the records you are allowed to see.|Posez une question sur une transaction, un client, les alertes ouvertes ou le calcul d’un score. Les réponses viennent des enregistrements auxquels vous avez accès.|اسأل عن معاملة أو عميل أو التنبيهات المفتوحة أو طريقة حساب الدرجة. تأتي الإجابات من السجلات المسموح لك برؤيتها.
+Open alerts|Alertes ouvertes|التنبيهات المفتوحة
+Detection rules|Règles de détection|قواعد الكشف
+Check an amount|Vérifier un montant|التحقق من مبلغ
+What can you do?|Que pouvez-vous faire ?|ماذا يمكنك أن تفعل؟
+Show the open alerts|Montre les alertes ouvertes|اعرض التنبيهات المفتوحة
+Explain the detection rules|Explique les règles de détection|اشرح قواعد الكشف
+Is 1 000 000 DZD a large amount?|1 000 000 DZD est-il un montant important ?|هل 1 000 000 دج مبلغ كبير؟
+Help|Aide|مساعدة
+Transaction ID, user ID, “open alerts”, an amount…|ID de transaction, ID utilisateur, « alertes ouvertes », un montant…|معرّف معاملة، معرّف مستخدم، «التنبيهات المفتوحة»، مبلغ…
+Ask MEGU|Demander à MEGU|اسأل MEGU
+Send|Envoyer|إرسال
+Close MEGU|Fermer MEGU|إغلاق MEGU
+Open MEGU, the assistant|Ouvrir MEGU, l’assistant|فتح MEGU، المساعد
+Looking it up…|Recherche en cours…|جارٍ البحث…
+Needs attention|À examiner|يحتاج إلى انتباه
+Nothing to review|Rien à examiner|لا شيء للمراجعة
+Try again|Réessayer|أعد المحاولة
+The answer could not be loaded: {m}|La réponse n’a pas pu être chargée : {m}|تعذّر تحميل الإجابة: {m}
+network error|erreur réseau|خطأ في الشبكة
+Too many questions in a minute. Wait a moment.|Trop de questions en une minute. Patientez un instant.|أسئلة كثيرة خلال دقيقة. انتظر قليلًا.
+Transaction {id}|Transaction {id}|المعاملة {id}
+User {id}|Utilisateur {id}|المستخدم {id}
+This transaction has not been scored by detection yet.|Cette transaction n’a pas encore été notée par la détection.|لم تُقيَّم هذه المعاملة بعد.
+Rules that fired ({n}), score {s}/100:|Règles déclenchées ({n}), score {s}/100 :|القواعد التي انطلقت ({n})، الدرجة {s}/100:
+No detection rule fired for this transaction.|Aucune règle de détection ne s’est déclenchée pour cette transaction.|لم تنطلق أي قاعدة كشف لهذه المعاملة.
+Alert #{n} is {st}.|L’alerte n° {n} est {st}.|التنبيه رقم {n}: {st}.
+Open the transaction|Ouvrir la transaction|فتح المعاملة
+Open the alert|Ouvrir l’alerte|فتح التنبيه
+Open the profile|Ouvrir le profil|فتح الملف
+Their transactions|Ses transactions|معاملاته
+Payments sent|Paiements envoyés|الدفعات المرسلة
+Average amount|Montant moyen|متوسط المبلغ
+Total sent|Total envoyé|إجمالي المرسل
+Distinct devices|Appareils distincts|أجهزة مختلفة
+There are no open alerts.|Il n’y a aucune alerte ouverte.|لا توجد تنبيهات مفتوحة.
+Alerts open when a transaction reaches the configured risk level; closed alerts stay in the Alert center.|Une alerte s’ouvre quand une transaction atteint le niveau de risque configuré ; les alertes clôturées restent dans le centre d’alertes.|يُفتح تنبيه عندما تبلغ المعاملة مستوى الخطر المحدد؛ وتبقى التنبيهات المغلقة في مركز التنبيهات.
+{n} open alerts, by severity:|{n} alertes ouvertes, par gravité :|{n} تنبيهات مفتوحة حسب الخطورة:
+Most urgent:|Les plus urgentes :|الأكثر إلحاحًا:
+Points added when it fires|Points ajoutés quand elle se déclenche|النقاط المضافة عند انطلاقها
+State|État|الحالة
+Active|Active|مفعّلة
+Off|Désactivée|معطّلة
+Detection settings|Paramètres de détection|إعدادات الكشف
+Detection is rule-based and explainable: each rule that fires adds its points to a 0-100 score. {n} rules are active with the current settings (version {v}).|La détection repose sur des règles explicables : chaque règle déclenchée ajoute ses points à un score de 0 à 100. {n} règles sont actives avec les paramètres actuels (version {v}).|الكشف مبني على قواعد قابلة للتفسير: كل قاعدة تنطلق تضيف نقاطها إلى درجة من 0 إلى 100. {n} قاعدة مفعّلة بالإعدادات الحالية (الإصدار {v}).
+Current thresholds:|Seuils actuels :|العتبات الحالية:
+Not covered by the data available: {list}.|Non couvert par les données disponibles : {list}.|غير مشمول بالبيانات المتاحة: {list}.
+Large amount threshold|Seuil de montant important|عتبة المبلغ الكبير
+High amount with little history|Montant élevé, peu d’historique|مبلغ كبير مع سجل قليل
+Medium risk from|Risque moyen à partir de|خطر متوسط ابتداءً من
+High risk from|Risque élevé à partir de|خطر مرتفع ابتداءً من
+Critical risk from|Risque critique à partir de|خطر حرج ابتداءً من
+An amount on its own is not a risk score: most rules compare it with the sender's history. With the current settings:|Un montant seul n’est pas un score de risque : la plupart des règles le comparent à l’historique de l’émetteur. Avec les paramètres actuels :|المبلغ وحده ليس درجة خطر: معظم القواعد تقارنه بسجل المرسل. بالإعدادات الحالية:
+It reaches the large-amount threshold: “Large amount” would add {p} points.|Il atteint le seuil de montant important : « Montant important » ajouterait {p} points.|يبلغ عتبة المبلغ الكبير: قاعدة «مبلغ كبير» تضيف {p} نقطة.
+From a sender with fewer than {h} payments, “High amount, little history” would add {p} points.|Venant d’un émetteur avec moins de {h} paiements, « Montant élevé, peu d’historique » ajouterait {p} points.|من مرسل لديه أقل من {h} دفعات، تضيف قاعدة «مبلغ كبير، سجل قليل» {p} نقطة.
+It is just under the threshold: {c} such payments on the same day would be flagged as possible structuring.|Il est juste sous le seuil : {c} paiements de ce type le même jour seraient signalés comme fractionnement possible.|إنه تحت العتبة مباشرة: {c} دفعات مماثلة في اليوم نفسه تُعلَّم كتجزئة محتملة.
+It does not reach any fixed amount threshold. History-based rules (deviation from the sender's average, above their maximum) can still fire.|Il n’atteint aucun seuil fixe. Les règles fondées sur l’historique (écart à la moyenne de l’émetteur, dépassement de son maximum) peuvent encore se déclencher.|لا يبلغ أي عتبة ثابتة. القواعد المبنية على السجل (الانحراف عن متوسط المرسل، تجاوز حده الأقصى) يمكن أن تنطلق مع ذلك.
+I could not match this question to the platform's data.|Je n’ai pas pu relier cette question aux données de la plateforme.|لم أستطع ربط هذا السؤال ببيانات المنصة.
+I answer from this platform's records and current detection settings. You can ask me:|Je réponds à partir des enregistrements de la plateforme et des paramètres de détection actuels. Vous pouvez me demander :|أجيب من سجلات هذه المنصة وإعدادات الكشف الحالية. يمكنك أن تسألني عن:
+a transaction ID, to see its risk score and the rules that fired|un ID de transaction, pour voir son score et les règles déclenchées|معرّف معاملة، لرؤية درجة خطرها والقواعد التي انطلقت
+a user ID, to see their activity and open alerts|un ID utilisateur, pour voir son activité et ses alertes ouvertes|معرّف مستخدم، لرؤية نشاطه وتنبيهاته المفتوحة
+“open alerts”, to see what needs review first|« alertes ouvertes », pour voir ce qui doit être examiné en premier|«التنبيهات المفتوحة»، لمعرفة ما يجب مراجعته أولًا
+“detection rules” or a rule name, to see how scores are built|« règles de détection » ou le nom d’une règle, pour voir comment les scores sont calculés|«قواعد الكشف» أو اسم قاعدة، لمعرفة كيف تُحسب الدرجات
+an amount in DZD, to see which thresholds it reaches|un montant en DZD, pour voir quels seuils il atteint|مبلغًا بالدينار، لمعرفة العتبات التي يبلغها
+I am not a trained AI model and I never change data: decisions stay with you.|Je ne suis pas un modèle d’IA entraîné et je ne modifie jamais les données : les décisions restent les vôtres.|لست نموذج ذكاء اصطناعي مدرَّبًا ولا أغيّر البيانات أبدًا: القرار يبقى لك.
+Fraud & risk|Fraude et risque|الاحتيال والمخاطر
+Alert center|Centre d’alertes|مركز التنبيهات
+Sender|Émetteur|المرسل
+Receiver|Destinataire|المستلم
+Decision|Décision|القرار
+Risk|Risque|الخطر
+Name|Nom|الاسم
+Date|Date|التاريخ
+Amount|Montant|المبلغ
+Medium|Moyen|متوسط
+High|Élevé|مرتفع
+Critical|Critique|حرج
+Ask about a transaction, user or alert|Une transaction, un utilisateur ou une alerte ?|اسأل عن معاملة أو مستخدم أو تنبيه
+Read-only · decisions stay with you|Lecture seule · les décisions restent les vôtres|للقراءة فقط · القرار يبقى لك
+No transaction {id} that you can access.|Aucune transaction {id} à laquelle vous avez accès.|لا توجد معاملة {id} يمكنك الوصول إليها.
+No user {id} that you can access.|Aucun utilisateur {id} auquel vous avez accès.|لا يوجد مستخدم {id} يمكنك الوصول إليه.
+No payment {id} that you can access.|Aucun paiement {id} auquel vous avez accès.|لا توجد دفعة {id} يمكنك الوصول إليها.
+No open alert is assigned to you.|Aucune alerte ouverte ne vous est assignée.|لا يوجد تنبيه مفتوح مسند إليك.
+{n} open alerts are assigned to you:|{n} alertes ouvertes vous sont assignées :|{n} تنبيهات مفتوحة مسندة إليك:
+{n} matching transactions, {total} DZD in total. Latest:|{n} transactions correspondantes, {total} DZD au total. Les plus récentes :|{n} معاملات مطابقة، بمجموع {total} دج. الأحدث:
+Open the list|Ouvrir la liste|فتح القائمة
+Your account at a glance:|Votre compte en bref :|حسابك باختصار:
+Account|Compte|الحساب
+Approved amount sent|Montant envoyé approuvé|المبلغ المرسل المقبول
+Payments received|Paiements reçus|الدفعات المستلمة
+Amount received|Montant reçu|المبلغ المستلم
+On hold for review|En attente de vérification|معلّقة للمراجعة
+Declined|Refusés|مرفوضة
+Payment history|Historique des paiements|سجل الدفعات
+No payment matches.|Aucun paiement ne correspond.|لا توجد دفعة مطابقة.
+{n} payments match. Latest:|{n} paiements correspondent. Les plus récents :|{n} دفعات مطابقة. الأحدث:
+Direction|Sens|الاتجاه
+Sent|Envoyé|مرسلة
+Received|Reçu|مستلمة
+Counterparty|Contrepartie|الطرف الآخر
+Payment {id}|Paiement {id}|الدفعة {id}
+Open the payment|Ouvrir le paiement|فتح الدفعة
+Your payment limits:|Vos plafonds de paiement :|حدود الدفع الخاصة بك:
+Daily amount limit|Plafond journalier|الحد اليومي للمبلغ
+Used today|Utilisé aujourd’hui|المستعمل اليوم
+Remaining today|Restant aujourd’hui|المتبقي اليوم
+Payments today|Paiements aujourd’hui|دفعات اليوم
+Maximum per payment|Maximum par paiement|الحد الأقصى للدفعة الواحدة
+Code required from|Code exigé à partir de|يُطلب الرمز ابتداءً من
+You have no payment requests yet.|Vous n’avez pas encore de demande de paiement.|ليس لديك أي طلب دفع بعد.
+Receive a payment|Recevoir un paiement|استلام دفعة
+Your latest payment requests:|Vos dernières demandes de paiement :|آخر طلبات الدفع الخاصة بك:
+I could not match this question to your account.|Je n’ai pas pu relier cette question à votre compte.|لم أستطع ربط هذا السؤال بحسابك.
+I answer from your own account only. You can ask me:|Je réponds uniquement à partir de votre propre compte. Vous pouvez me demander :|أجيب من حسابك أنت فقط. يمكنك أن تسألني عن:
+a payment reference, to see what happened to it|une référence de paiement, pour savoir ce qu’il est devenu|مرجع دفعة، لمعرفة ما حدث لها
+“my last payments”, “payments on hold” or “received payments”|« mes derniers paiements », « paiements en attente » ou « paiements reçus »|«آخر دفعاتي» أو «الدفعات المعلقة» أو «الدفعات المستلمة»
+“my limits”, to see what you can still pay today|« mes plafonds », pour voir ce que vous pouvez encore payer aujourd’hui|«حدودي»، لمعرفة ما يمكنك دفعه بعد اليوم
+“summary”, for your totals|« résumé », pour vos totaux|«ملخص»، لمجاميعك
+“payment requests”, to follow your QR payment requests|« demandes de paiement », pour suivre vos demandes de paiement QR|«طلبات الدفع»، لمتابعة طلبات الدفع عبر QR
+I never make or change a payment: you stay in control.|Je n’effectue ni ne modifie jamais un paiement : vous gardez le contrôle.|لا أنفّذ أي دفعة ولا أغيّرها أبدًا: القرار بيدك.
+Assistant · answers from your own account|Assistant · répond à partir de votre propre compte|مساعد · يجيب من حسابك أنت
+Ask about your payments or limits|Vos paiements ou vos plafonds ?|اسأل عن دفعاتك أو حدودك
+Ask about your payments, a payment reference or your limits. I only see your own account and never make a payment.|Posez une question sur vos paiements, une référence ou vos plafonds. Je ne vois que votre propre compte et n’effectue jamais de paiement.|اسأل عن دفعاتك أو مرجع دفعة أو حدودك. أرى حسابك أنت فقط ولا أنفّذ أي دفعة.
+My last payments|Mes derniers paiements|آخر دفعاتي
+Show my last payments|Afficher mes derniers paiements|اعرض آخر دفعاتي
+Payments on hold|Paiements en attente|الدفعات المعلقة
+Do I have payments on hold?|Ai-je des paiements en attente ?|هل لدي دفعات معلقة؟
+My limits|Mes plafonds|حدودي
+What are my limits today?|Quelles sont mes limites aujourd’hui ?|ما هي حدودي اليوم؟
+Show my payment requests|Afficher mes demandes de paiement|اعرض طلبات الدفع الخاصة بي
+Summary|Résumé|ملخص
+Summary of my account|Résumé de mon compte|ملخص حسابي
+Worded by Nemotron (AI) · figures from the records shown|Rédigé par Nemotron (IA) · chiffres issus des enregistrements affichés|صاغها Nemotron (ذكاء اصطناعي) · الأرقام من السجلات المعروضة
+The AI wording could not be checked against the records, so the rule engine answered.|La rédaction de l’IA n’a pas pu être vérifiée par rapport aux enregistrements : le moteur de règles a répondu.|تعذّر التحقق من صياغة الذكاء الاصطناعي مقابل السجلات، فأجاب محرك القواعد.
+The AI model is unavailable; the rule engine answered.|Le modèle d’IA est indisponible ; le moteur de règles a répondu.|نموذج الذكاء الاصطناعي غير متاح؛ أجاب محرك القواعد.
+One open alert is assigned to you:|Une alerte ouverte vous est assignée :|تنبيه مفتوح واحد مسند إليك:
+One matching transaction, {total} DZD:|Une transaction correspondante, {total} DZD :|معاملة مطابقة واحدة، {total} دج:
+One payment matches:|Un paiement correspond :|دفعة مطابقة واحدة:
+ or | ou | أو 
+ · administrators| · administrateurs| · المسؤولون
+30 days before|30 jours précédents|الـ30 يومًا السابقة
+A document was also submitted by another customer|Un document a aussi été fourni par un autre client|قُدّمت وثيقة أيضًا من عميل آخر
+A finding is a lead for an investigator, not proof of money laundering.|Un constat est une piste d’enquête, pas une preuve de blanchiment.|الملاحظة مؤشر للتحقيق، وليست دليلًا على تبييض الأموال.
+A finding is a lead for an investigator, not proof of money laundering. Each one keeps the transactions that support it.|Un constat est une piste d’enquête, pas une preuve de blanchiment. Chacun conserve les transactions qui l’appuient.|الملاحظة مؤشر للتحقيق، وليست دليلًا على تبييض الأموال. تحتفظ كل ملاحظة بالمعاملات التي تستند إليها.
+A legal representative|Un représentant légal|ممثل قانوني
+A match stays potential until a reviewer decides|Une correspondance reste potentielle jusqu’à la décision d’un analyste|تبقى المطابقة محتملة إلى أن يقرر المراجع
+A new version replaces the active list of the same name; the old one is kept as evidence.|Une nouvelle version remplace la liste active du même nom ; l’ancienne est conservée comme preuve.|النسخة الجديدة تحل محل القائمة النشطة بالاسم نفسه؛ وتُحفظ القديمة كدليل.
+A note is required.|Une note est obligatoire.|الملاحظة مطلوبة.
+A verified identity does not mean a low risk: your classification is recorded separately from the automated assessment.|Une identité vérifiée ne signifie pas un risque faible : votre classement est enregistré séparément de l’évaluation automatique.|الهوية المتحقق منها لا تعني خطرًا منخفضًا: يُسجَّل تصنيفك منفصلًا عن التقييم الآلي.
+AML findings|Constats LBC|ملاحظات مكافحة التبييض
+AML findings by pattern|Constats LBC par schéma|ملاحظات مكافحة التبييض حسب النمط
+AML monitoring|Surveillance LBC|رقابة مكافحة التبييض
+AML monitoring runs every hour.|La surveillance LBC s’exécute toutes les heures.|تعمل رقابة مكافحة التبييض كل ساعة.
+Accept|Accepter|قبول
+Accepted|Accepté|مقبول
+Active list|Liste active|قائمة نشطة
+Activity above profile|Activité supérieure au profil|نشاط يفوق الملف المرجعي
+Add|Ajouter|إضافة
+Add a director, representative or shareholder|Ajouter un dirigeant, un représentant ou un associé|إضافة مسيّر أو ممثل أو شريك
+Add document|Ajouter le document|إضافة الوثيقة
+Add this person|Ajouter cette personne|إضافة هذا الشخص
+Address|Adresse|العنوان
+Alerts closed as false positives|Alertes classées faux positifs|تنبيهات أُغلقت كإنذار خاطئ
+Alerts confirmed as fraud|Alertes confirmées comme fraude|تنبيهات مؤكدة كاحتيال
+Alerts detected|Alertes détectées|التنبيهات المكتشفة
+All verifications|Toutes les vérifications|كل عمليات التحقق
+Also present, not added: {l}|Aussi présent, non additionné : {l}|موجود أيضًا ولم يُضف: {l}
+An identity document|Une pièce d’identité|وثيقة هوية
+Any pattern|Tous les schémas|كل الأنماط
+Any screening|Tout filtrage|أي نتيجة فحص
+Articles of association|Statuts|القانون الأساسي
+Authenticity is decided by a reviewer; no automatic provider is connected.|L’authenticité est décidée par un analyste ; aucun prestataire automatique n’est connecté.|يقرر المراجع صحة الوثائق؛ لا يوجد مزوّد آلي متصل.
+Automated assessment|Évaluation automatique|التقييم الآلي
+Automated customer risk|Risque client automatique|خطر العميل الآلي
+Average time to decision|Délai moyen de décision|متوسط مدة القرار
+Being reviewed by your bank|En cours d’examen par votre banque|قيد المراجعة من بنكك
+Beneficial owner|Bénéficiaire effectif|المستفيد الحقيقي
+Beneficial owner threshold: {p}% · declared ownership {d}%|Seuil de bénéficiaire effectif : {p} % · détention déclarée {d} %|عتبة المستفيد الحقيقي: {p}% · الملكية المصرّح بها {d}%
+Beneficial owners declaration|Déclaration des bénéficiaires effectifs|تصريح المستفيدين الحقيقيين
+Business activity|Activité|النشاط
+CSV or XML file|Fichier CSV ou XML|ملف CSV أو XML
+CSV with the columns name, aliases (separated by ;), birth_date, nationality, reference — or the UN consolidated list XML. Every verification is screened again.|CSV avec les colonnes name, aliases (séparés par ;), birth_date, nationality, reference — ou le XML de la liste récapitulative de l’ONU. Toutes les vérifications sont refiltrées.|ملف CSV بالأعمدة name وaliases (مفصولة بـ ;) وbirth_date وnationality وreference — أو ملف XML للقائمة الموحدة للأمم المتحدة. يُعاد فحص كل عمليات التحقق.
+Chain|Chaîne|السلسلة
+Check the AML monitoring settings.|Vérifiez les paramètres de surveillance LBC.|تحقق من إعدادات رقابة مكافحة التبييض.
+Check the expiry date.|Vérifiez la date d’expiration.|تحقق من تاريخ الانتهاء.
+Check the highlighted fields.|Vérifiez les champs signalés.|تحقق من الحقول المحددة.
+Checks|Contrôles|عمليات التحقق
+Choose a file|Choisir un fichier|اختر ملفًا
+Choose a file.|Choisissez un fichier.|اختر ملفًا.
+Columns: name, aliases, birth_date, nationality, reference.|Colonnes : name, aliases, birth_date, nationality, reference.|الأعمدة: name وaliases وbirth_date وnationality وreference.
+Commercial register extract|Extrait du registre du commerce|مستخرج السجل التجاري
+Commercial register number (RC)|Numéro du registre du commerce (RC)|رقم السجل التجاري
+Companies (KYB)|Entreprises (KYB)|الشركات (KYB)
+Company details|Informations de l’entreprise|معلومات الشركة
+Complete the steps below and submit them for review.|Complétez les étapes ci-dessous puis soumettez-les.|أكمل الخطوات التالية ثم أرسلها للمراجعة.
+Compliance|Conformité|الامتثال
+Confirm match|Confirmer la correspondance|تأكيد المطابقة
+Confirm the match|Confirmer la correspondance|تأكيد المطابقة
+Confirmed match|Correspondance confirmée|مطابقة مؤكدة
+Confirmed|Confirmée|مؤكدة
+Contact your bank to find out what is needed.|Contactez votre banque pour savoir ce qui manque.|اتصل ببنكك لمعرفة ما هو مطلوب.
+Control|Contrôle|السيطرة
+Control by other means|Contrôle par d’autres moyens|السيطرة بوسائل أخرى
+Counterparties|Contreparties|الأطراف المقابلة
+Customer|Client|العميل
+Customer name or ID|Nom ou identifiant du client|اسم العميل أو معرّفه
+Customer risk (automated)|Risque client (automatique)|خطر العميل (آلي)
+Customer risk policy {v}|Politique de risque client {v}|سياسة خطر العملاء {v}
+Customers at high risk|Clients à risque élevé|عملاء ذوو خطر مرتفع
+Customers at critical risk|Clients à risque critique|عملاء ذوو خطر حرج
+Customers at medium risk|Clients à risque moyen|عملاء ذوو خطر متوسط
+Customers at low risk|Clients à risque faible|عملاء ذوو خطر منخفض
+Customers start their verification from the portal; staff can also open one from a user page.|Les clients commencent leur vérification depuis le portail ; le personnel peut aussi en ouvrir une depuis la fiche utilisateur.|يبدأ العملاء التحقق من البوابة؛ ويمكن للموظفين فتحه أيضًا من صفحة المستخدم.
+Date of birth|Date de naissance|تاريخ الميلاد
+Date of incorporation|Date de constitution|تاريخ التأسيس
+Deactivate|Désactiver|تعطيل
+Decided in 30 days|Décidées sur 30 jours|قرارات خلال 30 يومًا
+Decision must be confirmed or false_positive.|La décision doit être confirmed ou false_positive.|يجب أن يكون القرار confirmed أو false_positive.
+Decision recorded|Décision enregistrée|تم تسجيل القرار
+Declared|Déclaré|مصرّح به
+Declared as politically exposed|Déclaré personne politiquement exposée|مصرّح بأنه شخص معرّض سياسيًا
+Declared company details|Informations déclarées de l’entreprise|معلومات الشركة المصرّح بها
+Declared identity|Identité déclarée|الهوية المصرّح بها
+Declared ownership would exceed 100%.|La détention déclarée dépasserait 100 %.|الملكية المصرّح بها ستتجاوز 100%.
+Details saved|Informations enregistrées|تم حفظ المعلومات
+Detection and investigations|Détection et enquêtes|الكشف والتحقيقات
+Director|Dirigeant|مسيّر
+Dismissed|Écarté|مستبعدة
+Document|Document|الوثيقة
+Document accepted|Document accepté|تم قبول الوثيقة
+Document added|Document ajouté|تمت إضافة الوثيقة
+Document expiry (optional)|Expiration du document (facultatif)|انتهاء صلاحية الوثيقة (اختياري)
+Document expiry date|Date d’expiration du document|تاريخ انتهاء صلاحية الوثيقة
+Document number|Numéro du document|رقم الوثيقة
+Document type|Type de document|نوع الوثيقة
+Documents|Documents|الوثائق
+Does not match|Ne correspond pas|غير مطابق
+Download|Télécharger|تنزيل
+Driving licence|Permis de conduire|رخصة السياقة
+Each dimension is recorded separately|Chaque dimension est enregistrée séparément|يُسجَّل كل بُعد على حدة
+Encrypted at rest · PDF, JPEG, PNG|Chiffrés au repos · PDF, JPEG, PNG|مشفرة عند التخزين · PDF وJPEG وPNG
+Engine {v}. Changes apply to the next run; existing findings are kept.|Moteur {v}. Les changements s’appliquent à la prochaine exécution ; les constats existants sont conservés.|المحرك {v}. تُطبّق التغييرات في التشغيل القادم؛ وتُحفظ الملاحظات الحالية.
+Entries|Entrées|المدخلات
+Everything is ready. Once submitted, your details are locked until your bank has reviewed them.|Tout est prêt. Une fois soumises, vos informations sont verrouillées jusqu’à l’examen de votre banque.|كل شيء جاهز. بعد الإرسال تُقفل معلوماتك حتى يراجعها بنكك.
+Expected monthly payments (DZD)|Paiements mensuels prévus (DZD)|المدفوعات الشهرية المتوقعة (دج)
+Expiry date (identity documents)|Date d’expiration (pièces d’identité)|تاريخ انتهاء الصلاحية (وثائق الهوية)
+Explain the decision (documents compared, dates of birth...).|Justifiez la décision (documents comparés, dates de naissance…).|علّل القرار (الوثائق المقارنة، تواريخ الميلاد...).
+Explain the outcome.|Expliquez l’issue.|اشرح النتيجة.
+Export a plain PDF.|Exportez un PDF simple.|صدّر ملف PDF بسيطًا.
+Export customer risk|Exporter le risque client|تصدير خطر العملاء
+Fan-in / fan-out window (hours)|Fenêtre de concentration / dispersion (heures)|نافذة التجميع / التوزيع (ساعات)
+Fan-in / fan-out: distinct accounts|Concentration / dispersion : comptes distincts|التجميع / التوزيع: حسابات مختلفة
+Fan-in / fan-out: minimum total (DZD)|Concentration / dispersion : total minimum (DZD)|التجميع / التوزيع: الحد الأدنى للمجموع (دج)
+File SHA-256|SHA-256 du fichier|بصمة SHA-256 للملف
+Fill in your details first.|Renseignez d’abord vos informations.|املأ معلوماتك أولًا.
+Finding|Constat|الملاحظة
+Finding updated|Constat mis à jour|تم تحديث الملاحظة
+Finding: {s}|Constat : {s}|الملاحظة: {s}
+Give the reason for the rejection.|Indiquez le motif du refus.|اذكر سبب الرفض.
+Hard rule: {r}|Règle impérative : {r}|قاعدة ملزمة: {r}
+High-risk counterparty|Contrepartie à haut risque|طرف مقابل عالي الخطورة
+Home address|Adresse du domicile|عنوان السكن
+How the score is built|Comment le score est calculé|كيف تُحسب الدرجة
+I hold, or a close relative holds, an important public function (politically exposed person)|J’exerce, ou un proche exerce, une fonction publique importante (personne politiquement exposée)|أشغل، أو يشغل أحد أقاربي، وظيفة عمومية مهمة (شخص معرّض سياسيًا)
+ID of the legal representative|Pièce d’identité du représentant légal|وثيقة هوية الممثل القانوني
+ID or passport number|Numéro de pièce d’identité ou de passeport|رقم بطاقة الهوية أو جواز السفر
+Identity|Identité|الهوية
+Identity document|Pièce d’identité|وثيقة الهوية
+Identity matching|Concordance d’identité|مطابقة الهوية
+Identity verification, screening, AML monitoring and customer risk|Vérification d’identité, filtrage, surveillance LBC et risque client|التحقق من الهوية والفحص ورقابة مكافحة التبييض وخطر العملاء
+Identity verified|Identité vérifiée|تم التحقق من الهوية
+In review|En examen|قيد المراجعة
+Information can only be requested on a submitted case.|Des informations ne peuvent être demandées que pour un dossier soumis.|لا يمكن طلب معلومات إلا لملف مُرسل.
+Information requested from the customer: {m}|Informations demandées au client : {m}|معلومات مطلوبة من العميل: {m}
+Invalid body.|Corps de requête invalide.|محتوى الطلب غير صالح.
+KYC and KYB|KYC et KYB|KYC وKYB
+KYC, KYB & AML|KYC, KYB et LBC|KYC وKYB ومكافحة التبييض
+Latest assessment per customer|Dernière évaluation par client|آخر تقييم لكل عميل
+Layering chain|Chaîne d’empilement|سلسلة تمويه
+Legal name|Raison sociale|الاسم القانوني
+Legal representative|Représentant légal|الممثل القانوني
+Linked transactions|Transactions liées|المعاملات المرتبطة
+List|Liste|القائمة
+List deactivated|Liste désactivée|تم تعطيل القائمة
+List file|Fichier de liste|ملف القائمة
+List name|Nom de la liste|اسم القائمة
+List the legal representative, the directors and every person who owns at least {p}% of the capital or controls the company otherwise.|Indiquez le représentant légal, les dirigeants et toute personne détenant au moins {p} % du capital ou contrôlant l’entreprise autrement.|اذكر الممثل القانوني والمسيّرين وكل شخص يملك {p}% على الأقل من رأس المال أو يسيطر على الشركة بطريقة أخرى.
+Lists|Listes|القوائم
+Lists: {l}|Listes : {l}|القوائم: {l}
+Load a list|Charger une liste|تحميل قائمة
+Load a sanctions list in Screening lists; until then results are “not screened”, never “clear”.|Chargez une liste de sanctions dans Listes de filtrage ; d’ici là les résultats sont « non filtré », jamais « aucune correspondance ».|حمّل قائمة عقوبات في قوائم الفحص؛ وإلى ذلك الحين تكون النتائج «لم يُفحص» وليست «لا مطابقة».
+Load the list|Charger la liste|تحميل القائمة
+Loaded|Chargée|حُمّلت
+Look-back window (days)|Période d’analyse (jours)|فترة التحليل (أيام)
+Main source of funds|Principale origine des fonds|المصدر الرئيسي للأموال
+Many recipients (fan-out)|Nombreux destinataires (dispersion)|مستلمون كثيرون (توزيع)
+Many senders (fan-in)|Nombreux émetteurs (concentration)|مرسلون كثيرون (تجميع)
+Mark as false positive|Marquer comme faux positif|تعليم كإنذار خاطئ
+Masked: your role cannot see identity data|Masqué : votre rôle ne permet pas de voir les données d’identité|محجوب: دورك لا يسمح برؤية بيانات الهوية
+Matches the record|Correspond au dossier|مطابق للسجل
+Message to the customer|Message au client|رسالة إلى العميل
+Missing: {m}|Manquant : {m}|ناقص: {m}
+Monitoring runs every hour over the last 30 days of transactions.|La surveillance s’exécute toutes les heures sur les 30 derniers jours de transactions.|تعمل الرقابة كل ساعة على معاملات آخر 30 يومًا.
+Monitoring thresholds|Seuils de surveillance|عتبات الرقابة
+Name and source are required.|Le nom et la source sont obligatoires.|الاسم والمصدر مطلوبان.
+National ID card|Carte nationale d’identité|بطاقة التعريف الوطنية
+Nationality|Nationalité|الجنسية
+Needs review|À examiner|تحتاج مراجعة
+No document yet|Aucun document pour l’instant|لا توجد وثيقة بعد
+No entry with a name was found in the file.|Aucune entrée avec un nom n’a été trouvée dans le fichier.|لم يُعثر على أي مدخل يحمل اسمًا في الملف.
+No finding here|Aucun constat ici|لا توجد ملاحظات هنا
+No finding yet|Aucun constat pour l’instant|لا توجد ملاحظات بعد
+No list loaded yet|Aucune liste chargée|لم تُحمّل أي قائمة بعد
+No match|Aucune correspondance|لا مطابقة
+No owner reaches the threshold: the senior managing officials are reported as beneficial owners.|Aucun associé n’atteint le seuil : les dirigeants principaux sont déclarés bénéficiaires effectifs.|لا يبلغ أي مالك العتبة: يُصرَّح بالمسيّرين الرئيسيين كمستفيدين حقيقيين.
+No party declared yet|Aucune personne déclarée|لم يُصرَّح بأي طرف بعد
+No sanctions list is loaded: describe the manual screening you performed|Aucune liste de sanctions n’est chargée : décrivez le filtrage manuel effectué|لا توجد قائمة عقوبات محمّلة: صف الفحص اليدوي الذي أجريته
+No sanctions list is loaded: every screening reads “Not screened”, never “No match”.|Aucune liste de sanctions n’est chargée : chaque filtrage indique « Non filtré », jamais « Aucune correspondance ».|لا توجد قائمة عقوبات محمّلة: كل فحص يظهر «لم يُفحص» وليس «لا مطابقة».
+No sanctions list loaded|Aucune liste de sanctions chargée|لا توجد قائمة عقوبات محمّلة
+No verification here|Aucune vérification ici|لا توجد عمليات تحقق هنا
+No verification yet|Aucune vérification pour l’instant|لا يوجد تحقق بعد
+Nobody listed yet|Personne n’est encore indiqué|لم يُذكر أي شخص بعد
+Nobody reaches the ownership threshold: your directors and representatives are reported as beneficial owners.|Personne n’atteint le seuil de détention : vos dirigeants et représentants sont déclarés bénéficiaires effectifs.|لا يبلغ أحد عتبة الملكية: يُصرَّح بمسيّريك وممثليك كمستفيدين حقيقيين.
+None yet|Aucune pour l’instant|لا شيء بعد
+Not assessed yet|Pas encore évalué|لم يُقيَّم بعد
+Not available until alerts are reviewed|Indisponible tant que les alertes ne sont pas examinées|غير متاح حتى تُراجع التنبيهات
+Not checked|Non contrôlé|لم يُتحقق منه
+Not required|Non requis|غير مطلوب
+Not screened|Non filtré|لم يُفحص
+Not started|Non commencée|لم يبدأ
+Note (optional)|Note (facultatif)|ملاحظة (اختياري)
+Nothing declared yet|Rien n’a encore été déclaré|لم يُصرَّح بشيء بعد
+Occupation|Profession|المهنة
+Only PDF, JPEG and PNG files are accepted.|Seuls les fichiers PDF, JPEG et PNG sont acceptés.|لا تُقبل إلا ملفات PDF وJPEG وPNG.
+Only a pending case can be submitted.|Seul un dossier en attente peut être soumis.|لا يمكن إرسال إلا ملف قيد الانتظار.
+Only a submitted case can be verified.|Seul un dossier soumis peut être vérifié.|لا يمكن التحقق إلا من ملف مُرسل.
+Only a verified, rejected or expired case can be reopened.|Seul un dossier vérifié, refusé ou expiré peut être rouvert.|لا يمكن إعادة فتح إلا ملف متحقق منه أو مرفوض أو منتهي الصلاحية.
+Open AML findings|Constats LBC ouverts|ملاحظات مكافحة التبييض المفتوحة
+Open AML findings (high)|Constats LBC ouverts (élevés)|ملاحظات مفتوحة (مرتفعة)
+Open AML findings (medium / low)|Constats LBC ouverts (moyens / faibles)|ملاحظات مفتوحة (متوسطة / منخفضة)
+Open a verification|Ouvrir une vérification|فتح عملية تحقق
+Open the customer profile|Ouvrir la fiche client|فتح ملف العميل
+Open the verification|Ouvrir la vérification|فتح عملية التحقق
+Other control|Autre forme de contrôle|سيطرة أخرى
+Other controller|Autre personne de contrôle|متحكم آخر
+Other document|Autre document|وثيقة أخرى
+Outcome (required)|Issue (obligatoire)|النتيجة (مطلوبة)
+Ownership|Détention|الملكية
+Ownership and control|Détention et contrôle|الملكية والسيطرة
+Ownership at or above the threshold|Détention égale ou supérieure au seuil|ملكية تساوي العتبة أو تتجاوزها
+PDF files with scripts, launch actions or embedded files are refused.|Les PDF contenant des scripts, des actions de lancement ou des fichiers intégrés sont refusés.|تُرفض ملفات PDF التي تحتوي على نصوص برمجية أو أوامر تشغيل أو ملفات مضمّنة.
+PDF, JPEG or PNG, 5 MB maximum. Make sure every corner is visible and the text is readable.|PDF, JPEG ou PNG, 5 Mo maximum. Vérifiez que les quatre coins sont visibles et le texte lisible.|PDF أو JPEG أو PNG، بحد أقصى 5 ميغابايت. تأكد من ظهور كل الزوايا ووضوح النص.
+PDF, JPEG or PNG.|PDF, JPEG ou PNG.|PDF أو JPEG أو PNG.
+PEP confirmed by screening|PPE confirmée par le filtrage|شخص معرّض سياسيًا مؤكد بالفحص
+PEP declared|PPE déclarée|شخص معرّض سياسيًا مصرّح به
+Parties are only declared for companies.|Les personnes ne sont déclarées que pour les entreprises.|لا يُصرَّح بالأطراف إلا للشركات.
+Party|Personne|الطرف
+Pass-through of funds|Transit de fonds|عبور الأموال
+Pass-through window (hours)|Fenêtre de transit (heures)|نافذة العبور (ساعات)
+Pass-through: minimum received (DZD)|Transit : montant reçu minimum (DZD)|العبور: الحد الأدنى المستلم (دج)
+Pass-through: share sent on (0-1)|Transit : part réexpédiée (0-1)|العبور: النسبة المحوّلة (0-1)
+Passport|Passeport|جواز السفر
+Pattern|Schéma|النمط
+People|Personnes|الأشخاص
+Person added|Personne ajoutée|تمت إضافة الشخص
+Persons (KYC)|Personnes (KYC)|الأشخاص (KYC)
+Place of birth|Lieu de naissance|مكان الميلاد
+Politically exposed person|Personne politiquement exposée|شخص معرّض سياسيًا
+Politically exposed persons (PEP)|Personnes politiquement exposées (PPE)|الأشخاص المعرّضون سياسيًا
+Potential match|Correspondance potentielle|مطابقة محتملة
+Potential match from a name similarity of {n}/100|Correspondance potentielle à partir d’une similarité de nom de {n}/100|مطابقة محتملة ابتداءً من تشابه أسماء {n}/100
+Precision of reviewed alerts|Précision des alertes examinées|دقة التنبيهات المراجعة
+Profile|Profil|الملف
+Profile: minimum volume (DZD)|Profil : volume minimum (DZD)|الملف: الحد الأدنى للحجم (دج)
+Profile: times the reference|Profil : multiple de la référence|الملف: عدد مرات المرجع
+Proof of address|Justificatif de domicile|إثبات العنوان
+Proof required|Justificatif requis|الإثبات مطلوب
+Publisher and download URL|Éditeur et adresse de téléchargement|الناشر ورابط التنزيل
+Purged (retention)|Supprimé (conservation)|حُذف (انتهاء مدة الحفظ)
+Reason|Motif|السبب
+Reason (shown in the history)|Motif (affiché dans l’historique)|السبب (يظهر في السجل)
+Reassess|Réévaluer|إعادة التقييم
+Registered address|Siège social|المقر الاجتماعي
+Reject|Refuser|رفض
+Reject the document|Refuser le document|رفض الوثيقة
+Reject the verification|Refuser la vérification|رفض التحقق
+Remove|Retirer|إزالة
+Reopen|Rouvrir|إعادة الفتح
+Reopen the case before adding documents.|Rouvrez le dossier avant d’ajouter des documents.|أعد فتح الملف قبل إضافة الوثائق.
+Reopen the case before changing the declaration.|Rouvrez le dossier avant de modifier la déclaration.|أعد فتح الملف قبل تعديل التصريح.
+Reopen the case before changing the parties.|Rouvrez le dossier avant de modifier les personnes.|أعد فتح الملف قبل تعديل الأطراف.
+Reopen the verification|Rouvrir la vérification|إعادة فتح التحقق
+Request information|Demander des informations|طلب معلومات
+Required to dismiss or close.|Obligatoire pour écarter ou clôturer.|مطلوب للاستبعاد أو الإغلاق.
+Required: {l}|Requis : {l}|مطلوب: {l}
+Review note|Note d’examen|ملاحظة المراجعة
+Reviewer’s decision|Décision de l’analyste|قرار المراجع
+Reviewer’s risk|Risque selon l’analyste|تقدير المراجع للخطر
+Reviewer's risk|Risque selon l’analyste|تقدير المراجع للخطر
+Risk: {l} ({s}/100)|Risque : {l} ({s}/100)|الخطر: {l} ({s}/100)
+Roles|Rôles|الأدوار
+Run AML monitoring|Lancer la surveillance LBC|تشغيل رقابة مكافحة التبييض
+SARL, SPA, EURL…|SARL, SPA, EURL…|SARL، SPA، EURL…
+Salary, pension, business income…|Salaire, pension, revenus d’activité…|راتب، معاش، دخل نشاط…
+Sanctions|Sanctions|العقوبات
+Save details|Enregistrer|حفظ المعلومات
+Say why the case is reopened.|Indiquez pourquoi le dossier est rouvert.|اذكر سبب إعادة فتح الملف.
+Say why the document is rejected.|Indiquez pourquoi le document est refusé.|اذكر سبب رفض الوثيقة.
+Screen again|Refiltrer|إعادة الفحص
+Screening|Filtrage|الفحص
+Screening lists|Listes de filtrage|قوائم الفحص
+Screening match|Correspondance de filtrage|مطابقة في الفحص
+Screening matches|Correspondances de filtrage|مطابقات الفحص
+Screening matches to review|Correspondances à examiner|مطابقات تحتاج مراجعة
+Screening: {s}|Filtrage : {s}|الفحص: {s}
+Senior managing official|Dirigeant principal|مسيّر رئيسي
+Senior managing official (no owner above the threshold)|Dirigeant principal (aucun associé au-dessus du seuil)|مسيّر رئيسي (لا مالك فوق العتبة)
+Share of capital (%)|Part du capital (%)|الحصة من رأس المال (%)
+Shareholder|Associé|شريك
+Some information or documents are missing.|Des informations ou des documents manquent.|بعض المعلومات أو الوثائق ناقصة.
+Source|Source|المصدر
+Still missing:|Il manque encore :|ما زال ناقصًا:
+Still missing: {m}|Il manque encore : {m}|ما زال ناقصًا: {m}
+Structuring over several days|Fractionnement sur plusieurs jours|تجزئة على عدة أيام
+Structuring window (days)|Fenêtre de fractionnement (jours)|نافذة التجزئة (أيام)
+Structuring: payments|Fractionnement : paiements|التجزئة: الدفعات
+Subject: {s}|Personne filtrée : {s}|الشخص المفحوص: {s}
+Submit|Soumettre|إرسال
+Submit for review|Soumettre pour examen|إرسال للمراجعة
+Submitted|Soumis|تم الإرسال
+Submitted. Your bank will review it.|Soumis. Votre banque va l’examiner.|تم الإرسال. سيراجعه بنكك.
+Tax ID certificate (NIF)|Attestation de NIF|شهادة رقم التعريف الجبائي
+Tax ID (NIF)|NIF|رقم التعريف الجبائي
+Tell the customer what is needed.|Indiquez au client ce qui est nécessaire.|أخبر العميل بما هو مطلوب.
+The CSV must be UTF-8.|Le CSV doit être en UTF-8.|يجب أن يكون ملف CSV بترميز UTF-8.
+The CSV needs a 'name' column.|Le CSV doit contenir une colonne « name ».|يحتاج ملف CSV إلى عمود 'name'.
+The XML file cannot be read.|Le fichier XML est illisible.|تعذّرت قراءة ملف XML.
+The beneficial owners|Les bénéficiaires effectifs|المستفيدون الحقيقيون
+The case cannot be verified yet.|Le dossier ne peut pas encore être vérifié.|لا يمكن التحقق من الملف بعد.
+The customer has not started a verification. You can open one, for example after an in-branch visit.|Le client n’a pas commencé de vérification. Vous pouvez en ouvrir une, par exemple après un passage en agence.|لم يبدأ العميل التحقق. يمكنك فتحه، مثلًا بعد زيارة للوكالة.
+The file is empty or too large (30 MB maximum).|Le fichier est vide ou trop volumineux (30 Mo maximum).|الملف فارغ أو كبير جدًا (30 ميغابايت كحد أقصى).
+The file is empty.|Le fichier est vide.|الملف فارغ.
+The file is too large.|Le fichier est trop volumineux.|الملف كبير جدًا.
+The reviewer’s own classification is recorded separately on each verification.|Le classement de l’analyste est enregistré séparément sur chaque vérification.|يُسجَّل تصنيف المراجع منفصلًا في كل عملية تحقق.
+This case cannot be rejected in its current state.|Ce dossier ne peut pas être refusé dans son état actuel.|لا يمكن رفض هذا الملف في حالته الحالية.
+This customer has no person or organisation details yet.|Ce client n’a pas encore d’informations de personne ou d’organisation.|لا توجد لهذا العميل معلومات شخص أو مؤسسة بعد.
+This customer has no person or organisation details.|Ce client n’a pas d’informations de personne ou d’organisation.|لا توجد لهذا العميل معلومات شخص أو مؤسسة.
+This match has already been reviewed.|Cette correspondance a déjà été examinée.|تمت مراجعة هذه المطابقة من قبل.
+This tool is not available to this user.|Cet outil n’est pas disponible pour cet utilisateur.|هذه الأداة غير متاحة لهذا المستخدم.
+To review|À examiner|للمراجعة
+Too long.|Trop long.|طويل جدًا.
+Transaction risk|Risque des transactions|خطر المعاملات
+Transactions|Transactions|المعاملات
+Type a question.|Tapez une question.|اكتب سؤالًا.
+UN Security Council consolidated list|Liste récapitulative du Conseil de sécurité de l’ONU|القائمة الموحدة لمجلس الأمن الدولي
+Unknown decision.|Décision inconnue.|قرار غير معروف.
+Unknown document type.|Type de document inconnu.|نوع وثيقة غير معروف.
+Unknown list type.|Type de liste inconnu.|نوع قائمة غير معروف.
+Unknown tool.|Outil inconnu.|أداة غير معروفة.
+Updated|Mise à jour|آخر تحديث
+Used only to verify your identity, as required by anti-money-laundering rules. Stored encrypted.|Utilisées uniquement pour vérifier votre identité, comme l’exigent les règles de lutte contre le blanchiment. Stockées chiffrées.|تُستعمل فقط للتحقق من هويتك كما تفرضه قواعد مكافحة تبييض الأموال. تُخزّن مشفرة.
+Valid until {d}|Valable jusqu’au {d}|صالح حتى {d}
+Verification|Vérification|التحقق
+Verification and risk|Vérification et risque|التحقق والخطر
+Verification case|Dossier de vérification|ملف التحقق
+Verification cases|Dossiers de vérification|ملفات التحقق
+Verification in progress|Vérification en cours|التحقق جارٍ
+Verification not accepted|Vérification non acceptée|لم يُقبل التحقق
+Verification opened|Vérification ouverte|فُتح التحقق
+Verification status|État des vérifications|حالة التحقق
+Verification to renew|Vérification à renouveler|تحقق يجب تجديده
+Verifications|Vérifications|عمليات التحقق
+Verifications to review|Vérifications à examiner|عمليات تحقق للمراجعة
+Verified|Vérifiée|متحقق منه
+Verify|Vérifier|تأكيد التحقق
+Verify the customer|Vérifier le client|التحقق من العميل
+Verify your identity|Vérifiez votre identité|تحقق من هويتك
+Version or date|Version ou date|النسخة أو التاريخ
+Viewing is recorded in the audit log|La consultation est enregistrée dans le journal d’audit|يُسجَّل الاطلاع في سجل التدقيق
+Voting rights|Droits de vote|حقوق التصويت
+What did you compare? (identity number, date of birth, nationality…)|Qu’avez-vous comparé ? (numéro d’identité, date de naissance, nationalité…)|ما الذي قارنته؟ (رقم الهوية، تاريخ الميلاد، الجنسية…)
+Which function?|Quelle fonction ?|ما هي الوظيفة؟
+Why is the case reopened?|Pourquoi le dossier est-il rouvert ?|لماذا يُعاد فتح الملف؟
+Window|Fenêtre|الفترة
+XML with a DOCTYPE or entities is refused.|Un XML avec DOCTYPE ou entités est refusé.|يُرفض ملف XML يحتوي على DOCTYPE أو كيانات.
+You will see the decision here. You do not need to do anything.|Vous verrez la décision ici. Vous n’avez rien à faire.|سترى القرار هنا. لا تحتاج إلى فعل أي شيء.
+Your bank asks:|Votre banque demande :|يطلب بنكك:
+Your bank asks: {m}|Votre banque demande : {m}|يطلب بنكك: {m}
+Your bank must know who its customers are. Fill in your details, add your documents, then submit them for review.|Votre banque doit connaître ses clients. Renseignez vos informations, ajoutez vos documents puis soumettez-les.|يجب أن يعرف بنكك عملاءه. املأ معلوماتك وأضف وثائقك ثم أرسلها للمراجعة.
+Your details|Vos informations|معلوماتك
+Your risk classification|Votre classement du risque|تصنيفك للخطر
+Your risk classification (optional)|Votre classement du risque (facultatif)|تصنيفك للخطر (اختياري)
+Your verification has expired. Update your details or documents, then submit them again.|Votre vérification a expiré. Mettez à jour vos informations ou documents puis soumettez-les à nouveau.|انتهت صلاحية التحقق. حدّث معلوماتك أو وثائقك ثم أرسلها من جديد.
+Your verification is being reviewed. You cannot change it now.|Votre vérification est en cours d’examen. Vous ne pouvez pas la modifier maintenant.|التحقق قيد المراجعة. لا يمكنك تعديله الآن.
+Your verification is valid until the date shown. Your bank may ask you to renew it earlier.|Votre vérification est valable jusqu’à la date indiquée. Votre banque peut demander un renouvellement plus tôt.|التحقق صالح حتى التاريخ المذكور. قد يطلب بنكك تجديده قبل ذلك.
+Your verification:|Votre vérification :|التحقق الخاص بك:
+accepted or rejected.|accepted ou rejected.|accepted أو rejected.
+cap {n}|plafond {n}|الحد الأقصى {n}
+{c} in the last 30 days · {p} the 30 days before|{c} sur les 30 derniers jours · {p} sur les 30 jours précédents|{c} خلال آخر 30 يومًا · {p} في الـ30 يومًا السابقة
+{g}: {i} (+{n})|{g} : {i} (+{n})|{g}: {i} (+{n})
+{n} customers without a case|{n} clients sans dossier|{n} عملاء بدون ملف
+{n} entries loaded · {c} verifications screened again|{n} entrées chargées · {c} vérifications refiltrées|حُمّل {n} مدخل · أُعيد فحص {c} عملية تحقق
+{n} linked transactions|{n} transactions liées|{n} معاملات مرتبطة
+{n} new findings from {t} transactions|{n} nouveaux constats sur {t} transactions|{n} ملاحظات جديدة من {t} معاملة
+{n} open|{n} ouverts|{n} مفتوحة
+Compliance of {id}|Conformité de {id}|امتثال {id}
+What drives the automated risk:|Ce qui détermine le risque automatique :|ما يحدد الخطر الآلي:
+The automated level and the reviewer's decision are kept separate.|Le niveau automatique et la décision de l’analyste restent distincts.|يبقى المستوى الآلي وقرار المراجع منفصلين.
+Compliance work in your scope:|Travail de conformité dans votre périmètre :|أعمال الامتثال ضمن نطاقك:
+No sanctions list is loaded: screening results are “not screened”, never “clear”.|Aucune liste de sanctions n’est chargée : les résultats sont « non filtré », jamais « aucune correspondance ».|لا توجد قائمة عقوبات محمّلة: نتائج الفحص «لم يُفحص» وليست «لا مطابقة».
+No open AML finding matches.|Aucun constat LBC ouvert ne correspond.|لا توجد ملاحظة مفتوحة مطابقة.
+{n} open AML findings. A finding is a lead to investigate, not proof:|{n} constats LBC ouverts. Un constat est une piste, pas une preuve :|{n} ملاحظات مفتوحة. الملاحظة مؤشر للتحقيق وليست دليلًا:
+You have not started your identity verification yet.|Vous n’avez pas encore commencé la vérification de votre identité.|لم تبدأ بعد التحقق من هويتك.
+Open my verification|Ouvrir ma vérification|فتح عملية التحقق
+Verify my identity|Vérifier mon identité|التحقق من هويتي
+Status|Statut|الحالة
+of which flagged|dont signalées|منها مُعلَّمة
+Status changed|Statut modifié|تغيّرت الحالة
+Not accepted|Non accepté|غير مقبول
+Received|Reçu|مستلم
+verified|vérifiées|متحقق منها
+rejected|refusées|مرفوضة
+Investigating|En cours d’enquête|قيد التحقيق
+Escalated|Escaladé|مُصعّد
+Open|Ouvert|مفتوحة
+Closed|Clôturé|مغلقة
+until {d}|jusqu’au {d}|حتى {d}
+LOW|FAIBLE|منخفض
+MEDIUM|MOYEN|متوسط
+HIGH|ÉLEVÉ|مرتفع
+CRITICAL|CRITIQUE|حرج
+no verification on file|aucune vérification au dossier|لا يوجد تحقق في الملف
+verification pending|vérification en attente|التحقق قيد الانتظار
+verification in review|vérification en examen|التحقق قيد المراجعة
+verification needs review|vérification à examiner|التحقق يحتاج مراجعة
+verification rejected|vérification refusée|التحقق مرفوض
+verification expired|vérification expirée|التحقق منتهي الصلاحية
+identity mismatch|identité non concordante|عدم تطابق الهوية
+document rejected|document refusé|وثيقة مرفوضة
+document also used by another customer|document aussi utilisé par un autre client|وثيقة استعملها عميل آخر أيضًا
+confirmed sanctions match|correspondance de sanctions confirmée|مطابقة عقوبات مؤكدة
+confirmed sanctions match (hard rule: CRITICAL)|correspondance de sanctions confirmée (règle impérative : CRITIQUE)|مطابقة عقوبات مؤكدة (قاعدة ملزمة: حرج)
+potential sanctions match|correspondance de sanctions potentielle|مطابقة عقوبات محتملة
+potential PEP match|correspondance PPE potentielle|مطابقة محتملة لشخص معرّض سياسيًا
+not screened (no sanctions list)|non filtré (aucune liste de sanctions)|لم يُفحص (لا توجد قائمة عقوبات)
+critical-risk transaction (90 days)|transaction à risque critique (90 jours)|معاملة ذات خطر حرج (90 يومًا)
+high-risk transaction (90 days)|transaction à risque élevé (90 jours)|معاملة ذات خطر مرتفع (90 يومًا)
+medium-risk transaction (90 days)|transaction à risque moyen (90 jours)|معاملة ذات خطر متوسط (90 يومًا)
+open high-severity finding|constat ouvert de gravité élevée|ملاحظة مفتوحة شديدة الخطورة
+open medium finding|constat ouvert moyen|ملاحظة مفتوحة متوسطة
+open low finding|constat ouvert faible|ملاحظة مفتوحة منخفضة
+account younger than 30 days|compte de moins de 30 jours|حساب عمره أقل من 30 يومًا
+no owner above the threshold (senior manager reported)|aucun associé au-dessus du seuil (dirigeant déclaré)|لا مالك فوق العتبة (صُرّح بالمسيّر)
+Within a group only the strongest indicator counts; score = sum of group values (each capped), capped at 100.|Dans un groupe, seul l’indicateur le plus fort compte ; score = somme des groupes (chacun plafonné), plafonnée à 100.|داخل كل مجموعة يُحتسب أقوى مؤشر فقط؛ الدرجة = مجموع قيم المجموعات (لكل منها حد أقصى)، بحد أقصى 100.
+One active list|Une liste active|قائمة نشطة واحدة
+{n} active lists|{n} listes actives|{n} قوائم نشطة
+{n} flagged|{n} signalées|{n} مُعلَّمة
+{n} high|{n} élevés|{n} مرتفعة
+
+A QR code for each product, withdrawn when it expires or sells out|Un code QR par produit, retiré à l’expiration ou en rupture de stock|رمز QR لكل منتج، يُسحب عند انتهاء الصلاحية أو نفاد المخزون
+A business account and a customer account are separate. If you need both, create each one with its own email address.|Un compte professionnel et un compte client sont distincts. Si vous avez besoin des deux, créez chacun avec sa propre adresse e-mail.|حساب المؤسسة وحساب الزبون منفصلان. إذا احتجت إلى الاثنين، فأنشئ كل حساب ببريد إلكتروني خاص به.
+A receipt for each completed payment|Un reçu pour chaque paiement terminé|إيصال لكل دفعة مكتملة
+Account reactivated|Compte réactivé|أُعيد تفعيل الحساب
+Accounts|Comptes|الحسابات
+Accounts, verifications and totals of your bank|Comptes, vérifications et totaux de votre banque|حسابات بنكك وعمليات التحقق والمجاميع
+Add my current position|Ajouter ma position actuelle|إضافة موقعي الحالي
+After registering, send your documents: your bank verifies the business before you can sell.|Après l’inscription, envoyez vos documents : votre banque vérifie l’entreprise avant que vous puissiez vendre.|بعد التسجيل أرسل وثائقك: يتحقق بنكك من المؤسسة قبل أن تتمكن من البيع.
+After registering, your bank verifies your identity before you can pay.|Après l’inscription, votre banque vérifie votre identité avant que vous puissiez payer.|بعد التسجيل يتحقق بنكك من هويتك قبل أن تتمكن من الدفع.
+Ask for a change|Demander un changement|طلب تغيير
+Bank administration|Administration bancaire|إدارة البنك
+Business accounts. Individuals are administered in the bank console, without their details.|Comptes professionnels. Les particuliers sont gérés dans la console bancaire, sans leurs données.|حسابات المؤسسات. يُدار الأفراد من وحدة تحكم البنك دون عرض بياناتهم.
+Business locations to verify|Emplacements d’entreprises à vérifier|مواقع مؤسسات بانتظار التحقق
+Business name, ID or account reference (AC-…)|Nom de l’entreprise, ID ou référence de compte (AC-…)|اسم المؤسسة أو المعرّف أو مرجع الحساب (AC-…)
+Business payments, and buyers’ payments that need a security decision. Buyers stay private.|Paiements des entreprises, et paiements d’acheteurs qui demandent une décision de sécurité. Les acheteurs restent privés.|مدفوعات المؤسسات، ومدفوعات المشترين التي تحتاج إلى قرار أمني. تبقى هوية المشترين خاصة.
+Business portal|Portail professionnel|بوابة المؤسسات
+Businesses|Entreprises|المؤسسات
+Businesses and merchants|Entreprises et commerçants|المؤسسات والتجار
+Buying something?|Vous voulez acheter ?|تريد الشراء؟
+Code sent to your email address|Code envoyé à votre adresse e-mail|الرمز المُرسل إلى بريدك الإلكتروني
+Completed and pending sales of your products will appear here.|Les ventes terminées et en attente de vos produits apparaîtront ici.|ستظهر هنا مبيعات منتجاتك المكتملة والمعلّقة.
+Create a business account|Créer un compte professionnel|إنشاء حساب مؤسسة
+Create a customer account|Créer un compte client|إنشاء حساب زبون
+Customers and businesses: go to the home page|Clients et entreprises : aller à la page d’accueil|الزبائن والمؤسسات: إلى الصفحة الرئيسية
+Delete this product?|Supprimer ce produit ?|حذف هذا المنتج؟
+Every open session ends now and the holder cannot sign in, sell or pay.|Toutes les sessions ouvertes se terminent et le titulaire ne peut plus se connecter, vendre ni payer.|تنتهي كل الجلسات المفتوحة الآن ولا يمكن لصاحب الحساب تسجيل الدخول أو البيع أو الدفع.
+Every payment is checked for fraud before it is approved.|Chaque paiement passe un contrôle antifraude avant d’être approuvé.|تخضع كل دفعة لفحص مكافحة الاحتيال قبل الموافقة عليها.
+Far from the seller|Loin du vendeur|بعيد عن البائع
+Far from the seller, from (km)|Loin du vendeur, à partir de (km)|بعيد عن البائع، ابتداءً من (كم)
+Give it to the account holder through a trusted channel. It is shown once and expires after 48 hours.|Remettez-le au titulaire par un canal sûr. Il est affiché une seule fois et expire après 48 heures.|سلّمه لصاحب الحساب عبر قناة موثوقة. يُعرض مرة واحدة وتنتهي صلاحيته بعد 48 ساعة.
+Give my location|Indiquer mon emplacement|تحديد موقعي
+Go to transaction, business or QR ID|Aller à une transaction, une entreprise ou un code QR|الانتقال إلى معاملة أو مؤسسة أو رمز QR
+Identity and purchase stay private, also during a security review.|L’identité et l’achat restent privés, même pendant un contrôle de sécurité.|تبقى الهوية وعملية الشراء خاصتين حتى أثناء المراجعة الأمنية.
+Impossible travel|Déplacement impossible|تنقّل مستحيل
+Impossible travel, from (km/h)|Déplacement impossible, à partir de (km/h)|تنقّل مستحيل، ابتداءً من (كم/سا)
+It leaves the shop and its QR code stops working. Past sales and receipts are kept.|Il quitte la boutique et son code QR ne fonctionne plus. Les ventes et reçus passés sont conservés.|يُزال من المتجر ويتوقف رمز QR الخاص به. تُحفظ المبيعات والإيصالات السابقة.
+Known from your verification:|Connu par votre vérification :|معروف من عملية التحقق:
+Last request not accepted:|Dernière demande non acceptée :|لم يُقبل آخر طلب:
+Location|Lieu|الموقع
+Location accepted|Emplacement accepté|قُبل الموقع
+Location is blocked for this site in your browser. You can still pay; the payment may need an extra check.|La localisation est bloquée pour ce site dans votre navigateur. Vous pouvez quand même payer ; un contrôle supplémentaire peut être demandé.|الموقع الجغرافي محظور لهذا الموقع في متصفحك. يمكنك الدفع رغم ذلك، وقد يلزم فحص إضافي.
+Location not available|Localisation non disponible|الموقع غير متاح
+Location refused|Emplacement refusé|رُفض الموقع
+Log in|Se connecter|تسجيل الدخول
+MTGUARD home page|Page d’accueil MTGUARD|الصفحة الرئيسية لـ MTGUARD
+New QR code ready|Nouveau code QR prêt|رمز QR الجديد جاهز
+New business?|Nouvelle entreprise ?|مؤسسة جديدة؟
+No account matches|Aucun compte ne correspond|لا يوجد حساب مطابق
+No sales yet|Aucune vente pour l’instant|لا توجد مبيعات بعد
+No valid QR code: the product is out of stock or expired. A new one is made when you add stock or change the date.|Aucun code QR valide : le produit est en rupture ou expiré. Un nouveau code est créé quand vous ajoutez du stock ou changez la date.|لا يوجد رمز QR صالح: المنتج نفد أو انتهت صلاحيته. يُنشأ رمز جديد عند إضافة مخزون أو تغيير التاريخ.
+No verified location yet.|Aucun emplacement vérifié pour l’instant.|لا يوجد موقع متحقق منه بعد.
+Optional, more precise. Do it at your shop.|Facultatif, plus précis. Faites-le dans votre magasin.|اختياري وأكثر دقة. قم بذلك وأنت في متجرك.
+Optional. With it, signing in and confirming payments also asks for a 6-digit code from an app on your phone, so a stolen password is not enough.|Facultatif. La connexion et la confirmation des paiements demandent aussi un code à 6 chiffres d’une application sur votre téléphone : un mot de passe volé ne suffit plus.|اختياري. عند تفعيله يُطلب أيضًا رمز من 6 أرقام من تطبيق على هاتفك عند تسجيل الدخول وتأكيد الدفع، فلا تكفي كلمة مرور مسروقة.
+Print it next to the product. Customers scan it and see the name and current price.|Imprimez-le à côté du produit. Les clients le scannent et voient le nom et le prix actuel.|اطبعه بجانب المنتج. يمسحه الزبائن فيظهر لهم الاسم والسعر الحالي.
+Printable label|Étiquette à imprimer|ملصق للطباعة
+Private buyer|Acheteur privé|مشترٍ خاص
+Private individual|Particulier (privé)|فرد (خاص)
+Individual|Particulier|فرد
+Product QR code|Code QR du produit|رمز QR للمنتج
+Product deleted|Produit supprimé|حُذف المنتج
+Products, prices and stock, one by one or from a CSV file|Produits, prix et stock, un par un ou depuis un fichier CSV|المنتجات والأسعار والمخزون، واحدًا تلو الآخر أو من ملف CSV
+QR payments between verified businesses and customers|Paiements QR entre entreprises et clients vérifiés|مدفوعات QR بين مؤسسات وزبائن تم التحقق منهم
+Reactivate|Réactiver|إعادة التفعيل
+Reactivate this account?|Réactiver ce compte ?|إعادة تفعيل هذا الحساب؟
+Suspend|Suspendre|تعليق
+Account suspended|Compte suspendu|عُلّق الحساب
+Refuse|Refuser|رفض
+Refuse this location?|Refuser cet emplacement ?|رفض هذا الموقع؟
+Registered location|Emplacement enregistré|الموقع المسجّل
+Replace the QR code?|Remplacer le code QR ?|استبدال رمز QR؟
+Sales|Ventes|المبيعات
+Sales and receipts|Ventes et reçus|المبيعات والإيصالات
+Sales, low stock, expired products and verification decisions will appear here.|Les ventes, stocks faibles, produits expirés et décisions de vérification apparaîtront ici.|ستظهر هنا المبيعات والمخزون المنخفض والمنتجات المنتهية وقرارات التحقق.
+Scan a product and pay for it.|Scannez un produit et payez-le.|امسح رمز المنتج وادفع ثمنه.
+See the current price|Voir le prix actuel|عرض السعر الحالي
+Sell your products and services with QR codes.|Vendez vos produits et services avec des codes QR.|بِع منتجاتك وخدماتك برموز QR.
+Selling something?|Vous voulez vendre ?|تريد البيع؟
+Send to my bank|Envoyer à ma banque|إرسال إلى بنكي
+Sent. Your bank will check it.|Envoyé. Votre banque va le vérifier.|تم الإرسال. سيتحقق منه بنكك.
+Show the QR code|Afficher le code QR|عرض رمز QR
+Suspend this account?|Suspendre ce compte ?|تعليق هذا الحساب؟
+Suspicious coordinates|Coordonnées suspectes|إحداثيات مشبوهة
+{n} can sell now|{n} peuvent vendre actuellement|{n} يمكنها البيع الآن
+{n} suspended|{n} suspendus|{n} معلّقة
+Go to the business portal|Aller au portail professionnel|الانتقال إلى بوابة المؤسسات
+Go to the customer portal|Aller au portail client|الانتقال إلى بوابة الزبائن
+The accepted location is the reference of the fraud checks|L’emplacement accepté sert de référence aux contrôles antifraude|الموقع المقبول هو مرجع فحوص مكافحة الاحتيال
+The bank checks it with your business verification. It is then used to protect your sales against fraud.|La banque le contrôle avec la vérification de votre entreprise. Il sert ensuite à protéger vos ventes contre la fraude.|يتحقق منه البنك مع التحقق من مؤسستك، ثم يُستخدم لحماية مبيعاتك من الاحتيال.
+The holder can sign in again.|Le titulaire peut se reconnecter.|يمكن لصاحب الحساب تسجيل الدخول من جديد.
+The identity file of an individual opens only while a submission waits for a decision.|Le dossier d’identité d’un particulier ne s’ouvre que lorsqu’une demande attend une décision.|لا يُفتح ملف هوية الفرد إلا عندما يكون هناك طلب بانتظار القرار.
+The position is not available. You can continue without it.|La position n’est pas disponible. Vous pouvez continuer sans elle.|الموقع غير متاح. يمكنك المتابعة بدونه.
+The printed code stops working at once. Print the new one.|Le code imprimé cesse de fonctionner immédiatement. Imprimez le nouveau.|يتوقف الرمز المطبوع فورًا. اطبع الرمز الجديد.
+The product, QR code, device and place of a buyer’s payment are private.|Le produit, le code QR, l’appareil et le lieu du paiement d’un acheteur sont privés.|المنتج ورمز QR والجهاز ومكان دفع المشتري معلومات خاصة.
+The product, seller and price appear after the scan|Le produit, le vendeur et le prix s’affichent après le scan|يظهر المنتج والبائع والسعر بعد المسح
+The same code as in the shop. Scan it from another phone to pay for this product.|Le même code qu’en magasin. Scannez-le avec un autre téléphone pour payer ce produit.|الرمز نفسه الموجود في المتجر. امسحه من هاتف آخر لدفع ثمن هذا المنتج.
+This browser or connection does not support passkeys. Confirm with a code from your authenticator app or with your password.|Ce navigateur ou cette connexion ne prend pas en charge les clés d’accès. Confirmez avec un code de votre application d’authentification ou votre mot de passe.|هذا المتصفح أو الاتصال لا يدعم مفاتيح المرور. أكّد برمز من تطبيق المصادقة أو بكلمة المرور.
+This is a sensitive operation. Enter your password again.|Opération sensible. Saisissez à nouveau votre mot de passe.|عملية حساسة. أدخل كلمة المرور مرة أخرى.
+This payment needs an extra check:|Ce paiement demande un contrôle supplémentaire :|تحتاج هذه الدفعة إلى فحص إضافي:
+Totals only. Individual buyers and what they buy are never shown.|Totaux uniquement. Les acheteurs et leurs achats ne sont jamais affichés.|مجاميع فقط. لا يُعرض المشترون الأفراد ولا مشترياتهم أبدًا.
+Turn off|Désactiver|إيقاف
+Turn off two-factor authentication?|Désactiver l’authentification à deux facteurs ?|إيقاف المصادقة الثنائية؟
+Two-factor authentication turned off|Authentification à deux facteurs désactivée|أُوقفت المصادقة الثنائية
+Waiting for your bank:|En attente de votre banque :|بانتظار بنكك:
+When you pay, your browser asks to share your location. It is compared with the seller’s registered address to detect fraud. You can refuse: the payment may then need an extra check.|Au moment de payer, votre navigateur demande à partager votre position. Elle est comparée à l’adresse enregistrée du vendeur pour détecter la fraude. Vous pouvez refuser : un contrôle supplémentaire peut alors être demandé.|عند الدفع يطلب متصفحك مشاركة موقعك. يُقارن بالعنوان المسجّل للبائع لكشف الاحتيال. يمكنك الرفض، وقد يلزم عندها فحص إضافي.
+Where your business is|Où se trouve votre entreprise|أين تقع مؤسستك
+Why does it change?|Pourquoi change-t-il ?|ما سبب التغيير؟
+Wilaya|Wilaya|الولاية
+You only choose the quantity and confirm|Vous choisissez seulement la quantité et confirmez|تختار الكمية فقط وتؤكد
+Your bank verifies it. Buyers cannot change it, and it is compared with the position of each payment.|Votre banque le vérifie. Les acheteurs ne peuvent pas le modifier ; il est comparé à la position de chaque paiement.|يتحقق منه بنكك. لا يمكن للمشترين تغييره، ويُقارن بموقع كل دفعة.
+Your bank will look at it before it goes through. With a passkey or two-factor authentication you could confirm it yourself:|Votre banque l’examinera avant qu’il soit exécuté. Avec une clé d’accès ou l’authentification à deux facteurs, vous pourriez le confirmer vous-même :|سيراجعها بنكك قبل تنفيذها. باستخدام مفتاح مرور أو المصادقة الثنائية يمكنك تأكيدها بنفسك:
+Your business|Votre entreprise|مؤسستك
+Your password|Votre mot de passe|كلمة المرور
+Your password alone will open your account. Recovery codes stop working and your other sessions end. Passkeys are kept.|Votre mot de passe suffira à ouvrir votre compte. Les codes de récupération cessent de fonctionner et vos autres sessions se terminent. Les clés d’accès sont conservées.|ستكفي كلمة المرور وحدها لفتح حسابك. تتوقف رموز الاسترداد وتنتهي جلساتك الأخرى. تبقى مفاتيح المرور.
+Your products, stock, QR codes and sales.|Vos produits, stocks, codes QR et ventes.|منتجاتك ومخزونك ورموز QR ومبيعاتك.
+it differs from your usual payments|il diffère de vos paiements habituels|تختلف عن مدفوعاتك المعتادة
+the amount is high|le montant est élevé|المبلغ مرتفع
+there were several wrong attempts|il y a eu plusieurs tentatives erronées|جرت عدة محاولات خاطئة
+this browser is new|ce navigateur est nouveau|هذا المتصفح جديد
+Ask for a change of location instead.|Demandez plutôt un changement d’emplacement.|اطلب تغيير الموقع بدلًا من ذلك.
+Business accounts cannot buy. Use a personal customer account.|Les comptes professionnels ne peuvent pas acheter. Utilisez un compte client personnel.|لا يمكن لحسابات المؤسسات الشراء. استخدم حساب زبون شخصيًا.
+Give a reason.|Indiquez un motif.|اذكر السبب.
+Give the reason for the refusal.|Indiquez le motif du refus.|اذكر سبب الرفض.
+Individual buyers and their purchases are private. The bank sees totals only.|Les acheteurs et leurs achats sont privés. La banque ne voit que des totaux.|المشترون الأفراد ومشترياتهم معلومات خاصة. لا يرى البنك سوى المجاميع.
+Position and wilaya do not match.|La position et la wilaya ne correspondent pas.|الموقع والولاية غير متطابقين.
+Required for a change.|Obligatoire pour un changement.|مطلوب عند التغيير.
+Say why the location changes.|Indiquez pourquoi l’emplacement change.|اذكر سبب تغيير الموقع.
+The account already has this status.|Le compte a déjà ce statut.|الحساب بهذه الحالة بالفعل.
+The business location is verified by the bank.|L’emplacement de l’entreprise est vérifié par la banque.|موقع المؤسسة يتحقق منه البنك.
+The location report is not valid.|Les données de localisation ne sont pas valides.|بيانات الموقع غير صالحة.
+The password is not correct.|Le mot de passe est incorrect.|كلمة المرور غير صحيحة.
+The price of this product changed. Open it again to see the current price.|Le prix de ce produit a changé. Rouvrez-le pour voir le prix actuel.|تغيّر سعر هذا المنتج. افتحه من جديد لرؤية السعر الحالي.
+The seller no longer offers this product.|Le vendeur ne propose plus ce produit.|لم يعد البائع يعرض هذا المنتج.
+The shop position is not valid.|La position du magasin n’est pas valide.|موقع المتجر غير صالح.
+This account has no portal access yet. Issue an activation code first.|Ce compte n’a pas encore accès au portail. Émettez d’abord un code d’activation.|ليس لهذا الحساب وصول إلى البوابة بعد. أصدر رمز تفعيل أولًا.
+This function belongs to the business portal.|Cette fonction appartient au portail professionnel.|هذه الوظيفة تخص بوابة المؤسسات.
+This is a business account. Use the business portal.|Ceci est un compte professionnel. Utilisez le portail professionnel.|هذا حساب مؤسسة. استخدم بوابة المؤسسات.
+This is a customer account. Use the customer portal.|Ceci est un compte client. Utilisez le portail client.|هذا حساب زبون. استخدم بوابة الزبائن.
+This location request was already decided.|Cette demande d’emplacement a déjà été traitée.|سبق البت في طلب الموقع هذا.
+This payment cannot be confirmed that way.|Ce paiement ne peut pas être confirmé de cette façon.|لا يمكن تأكيد هذه الدفعة بهذه الطريقة.
+This payment now needs a stronger confirmation. Confirm it again.|Ce paiement demande maintenant une confirmation renforcée. Confirmez-le à nouveau.|تحتاج هذه الدفعة الآن إلى تأكيد أقوى. أكّدها من جديد.
+This person has no submission waiting for a decision. Identity files open only during a review.|Cette personne n’a aucune demande en attente de décision. Les dossiers d’identité ne s’ouvrent que pendant un examen.|ليس لهذا الشخص طلب بانتظار القرار. لا تُفتح ملفات الهوية إلا أثناء المراجعة.
+This position is not in the chosen wilaya.|Cette position n’est pas dans la wilaya choisie.|هذا الموقع ليس في الولاية المختارة.
+This product has no valid QR code: it is out of stock, expired or removed.|Ce produit n’a pas de code QR valide : il est en rupture, expiré ou retiré.|ليس لهذا المنتج رمز QR صالح: نفد أو انتهت صلاحيته أو أُزيل.
+Too many wrong attempts. Start the payment again.|Trop de tentatives erronées. Recommencez le paiement.|محاولات خاطئة كثيرة. ابدأ الدفع من جديد.
+Low stock|Stock faible|مخزون منخفض
+Product expired|Produit expiré|انتهت صلاحية المنتج
+{p}: {n} left.|{p} : il en reste {n}.|{p}: بقي {n}.
+{p} is sold out. Its QR code no longer works until you add stock.|{p} est épuisé. Son code QR ne fonctionne plus tant que vous n’ajoutez pas de stock.|نفد {p}. لن يعمل رمز QR الخاص به حتى تضيف مخزونًا.
+{p} expired. Its QR code no longer works until you change the date.|{p} a expiré. Son code QR ne fonctionne plus tant que vous ne changez pas la date.|انتهت صلاحية {p}. لن يعمل رمز QR الخاص به حتى تغيّر التاريخ.
+Business location accepted|Emplacement de l’entreprise accepté|قُبل موقع المؤسسة
+Business location not accepted|Emplacement de l’entreprise non accepté|لم يُقبل موقع المؤسسة
+Your registered location is now used by the security checks.|Votre emplacement enregistré est maintenant utilisé par les contrôles de sécurité.|يُستخدم موقعك المسجّل الآن في الفحوص الأمنية.
+Reported position far from the seller's registered business location.|Position déclarée éloignée de l’emplacement enregistré du vendeur.|الموقع المُبلّغ عنه بعيد عن الموقع المسجّل للبائع.
+Two payments whose reported positions are too far apart for the time between them.|Deux paiements dont les positions sont trop éloignées pour le temps écoulé.|دفعتان موقعاهما متباعدان جدًا بالنسبة إلى الوقت الفاصل بينهما.
+Reported coordinates with a pattern typical of fabricated positions.|Coordonnées présentant un motif typique de positions fabriquées.|إحداثيات بنمط معتاد للمواقع المزيفة.
+The payer's device location was refused or could not be read.|La localisation de l’appareil du payeur a été refusée ou n’a pas pu être lue.|رُفض موقع جهاز الدافع أو تعذّرت قراءته.
+For your protection, our team will check this payment before it can go through. You will see the decision in your history. You do not need to do anything.|Pour votre protection, notre équipe vérifiera ce paiement avant qu’il soit exécuté. Vous verrez la décision dans votre historique. Vous n’avez rien à faire.|لحمايتك، سيتحقق فريقنا من هذه الدفعة قبل تنفيذها. سترى القرار في سجلّك. لا يلزمك فعل أي شيء.
+This payment was declined for security reasons and was not processed. If you think this is a mistake, contact your bank with the payment reference.|Ce paiement a été refusé pour des raisons de sécurité et n’a pas été exécuté. Si vous pensez qu’il s’agit d’une erreur, contactez votre banque avec la référence du paiement.|رُفضت هذه الدفعة لأسباب أمنية ولم تُنفَّذ. إذا كنت تعتقد أن هذا خطأ، فاتصل ببنكك مع مرجع الدفعة.
+After review, this payment was not accepted and was not processed. Contact your bank with the payment reference for details.|Après examen, ce paiement n’a pas été accepté ni exécuté. Contactez votre banque avec la référence du paiement pour plus de détails.|بعد المراجعة لم تُقبل هذه الدفعة ولم تُنفَّذ. اتصل ببنكك مع مرجع الدفعة لمعرفة التفاصيل.

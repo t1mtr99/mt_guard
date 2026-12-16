@@ -1,0 +1,10 @@
+[Unit]
+Description=Run AML Guardian job verify-audit on schedule
+
+[Timer]
+OnCalendar=*-*-* 02:30:00
+Persistent=true
+RandomizedDelaySec=10
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,94 @@
+alert.export|Alerts exported|Alertes exportées|تصدير التنبيهات
+alert.update|Alert updated|Alerte mise à jour|تحديث تنبيه
+analytics.export|Analytics exported|Analyses exportées|تصدير التحليلات
+api_client.create|API client created|Client API créé|إنشاء عميل API
+api_client.create_requested|API client requested|Client API demandé|طلب عميل API
+api_client.revoke|API client revoked|Client API révoqué|إلغاء عميل API
+api_client.rotated|API client secrets rotated|Secrets du client API renouvelés|تدوير أسرار عميل API
+api_client.rotate_requested|Secret rotation requested|Renouvellement de secret demandé|طلب تدوير الأسرار
+audit.verified|Audit chain verified|Chaîne d’audit vérifiée|التحقق من سلسلة التدقيق
+auth.2fa_disabled|Two-factor turned off|Double authentification désactivée|تعطيل المصادقة الثنائية
+auth.2fa_enabled|Two-factor turned on|Double authentification activée|تفعيل المصادقة الثنائية
+auth.2fa_recovery_regenerated|New recovery codes|Nouveaux codes de récupération|رموز استرداد جديدة
+auth.2fa_setup_started|Two-factor setup started|Configuration 2FA commencée|بدء إعداد المصادقة الثنائية
+auth.device_revoked|Trusted device revoked|Appareil de confiance révoqué|إلغاء جهاز موثوق
+auth.device_trusted|Device trusted for 7 days|Appareil de confiance pour 7 jours|الوثوق بجهاز لمدة 7 أيام
+auth.devices_revoked|All trusted devices revoked|Tous les appareils de confiance révoqués|إلغاء كل الأجهزة الموثوقة
+auth.login|Signed in|Connexion|تسجيل الدخول
+auth.login_failed|Failed sign-in|Échec de connexion|محاولة دخول فاشلة
+auth.logout|Signed out|Déconnexion|تسجيل الخروج
+auth.logout_all|Signed out everywhere|Déconnexion partout|تسجيل الخروج من كل مكان
+auth.password_changed|Password changed|Mot de passe modifié|تغيير كلمة المرور
+auth.session_revoked|Session ended|Session terminée|إنهاء جلسة
+auth.sessions_revoked|Other sessions ended|Autres sessions terminées|إنهاء الجلسات الأخرى
+auth.step_up|Identity confirmed (step-up)|Identité confirmée (vérification renforcée)|تأكيد الهوية (تحقق إضافي)
+auth.step_up_failed|Step-up failed|Vérification renforcée échouée|فشل التحقق الإضافي
+bank.create|Bank created|Banque créée|إنشاء بنك
+bank.update|Bank updated|Banque mise à jour|تحديث بنك
+bank.webhook_set|Bank webhook set|Webhook bancaire défini|ضبط webhook البنك
+bank_api.replay_blocked|Replayed request blocked|Requête rejouée bloquée|حظر طلب مُعاد
+bank_api.signature_invalid|Invalid request signature|Signature de requête invalide|توقيع طلب غير صالح
+bank_api.token_issued|Bank API token issued|Jeton API bancaire émis|إصدار رمز API بنكي
+bank_api.token_refused|Bank API token refused|Jeton API bancaire refusé|رفض رمز API بنكي
+bank_api.transaction_submitted|Transaction submitted by a bank|Transaction soumise par une banque|معاملة مرسلة من بنك
+customer.2fa_reset|Customer two-factor reset|Double authentification du client réinitialisée|إعادة تعيين المصادقة الثنائية للعميل
+customer.access_changed|Customer access changed|Accès client modifié|تغيير وصول العميل
+customer.activation_issued|Activation code issued|Code d’activation émis|إصدار رمز تفعيل
+data.import|Data imported|Données importées|استيراد البيانات
+data.import_checked|Import checked|Import vérifié|التحقق من الاستيراد
+detection.scan|Detection run|Détection lancée|تشغيل الكشف
+legal_form.create|Legal form created|Forme juridique créée|إنشاء شكل قانوني
+legal_form.delete|Legal form deleted|Forme juridique supprimée|حذف شكل قانوني
+legal_form.update|Legal form updated|Forme juridique mise à jour|تحديث شكل قانوني
+pending_action.approved|Request approved|Demande approuvée|الموافقة على طلب
+pending_action.rejected|Request rejected|Demande rejetée|رفض طلب
+portal.activated|Portal access activated|Accès au portail activé|تفعيل الوصول إلى البوابة
+portal.login|Customer signed in|Connexion client|دخول عميل
+portal.login_failed|Failed customer sign-in|Échec de connexion client|دخول عميل فاشل
+portal.logout|Customer signed out|Déconnexion client|خروج عميل
+portal.password_changed|Customer password changed|Mot de passe client modifié|تغيير كلمة مرور العميل
+portal.payment_initiated|Payment initiated|Paiement initié|بدء دفع
+portal.profile_updated|Customer profile updated|Profil client mis à jour|تحديث ملف العميل
+portal.registered|Customer registered|Client inscrit|تسجيل عميل
+portal.security.2fa_enabled|Two-factor turned on|Double authentification activée|تفعيل المصادقة الثنائية
+portal.security.2fa_setup_started|Two-factor setup started|Configuration 2FA commencée|بدء إعداد المصادقة الثنائية
+portal.security.device_revoked|Trusted device revoked|Appareil de confiance révoqué|إلغاء جهاز موثوق
+portal.security.device_trusted|Device trusted for 7 days|Appareil de confiance pour 7 jours|الوثوق بجهاز لمدة 7 أيام
+portal.security.devices_revoked|All trusted devices revoked|Tous les appareils de confiance révoqués|إلغاء كل الأجهزة الموثوقة
+portal.security.logout_all|Signed out everywhere|Déconnexion partout|تسجيل الخروج من كل مكان
+portal.security.recovery_regenerated|New recovery codes|Nouveaux codes de récupération|رموز استرداد جديدة
+portal.security.session_revoked|Session ended|Session terminée|إنهاء جلسة
+portal.security.sessions_revoked|Other sessions ended|Autres sessions terminées|إنهاء الجلسات الأخرى
+portal.security.step_up|Identity confirmed (step-up)|Identité confirmée (vérification renforcée)|تأكيد الهوية (تحقق إضافي)
+portal.security.step_up_failed|Step-up failed|Vérification renforcée échouée|فشل التحقق الإضافي
+product.create|Product created|Produit créé|إنشاء منتج
+product.delete|Product deleted|Produit supprimé|حذف منتج
+product.update|Product updated|Produit mis à jour|تحديث منتج
+qr.create|QR code created|Code QR créé|إنشاء رمز QR
+qr.delete|QR code deleted|Code QR supprimé|حذف رمز QR
+qr.update|QR code updated|Code QR mis à jour|تحديث رمز QR
+settings.detection_change_requested|Threshold change requested|Modification des seuils demandée|طلب تغيير العتبات
+settings.detection_updated|Thresholds updated|Seuils mis à jour|تحديث العتبات
+staff.2fa_reset|Staff two-factor reset|Double authentification réinitialisée|إعادة تعيين المصادقة الثنائية لموظف
+staff.2fa_reset_requested|Two-factor reset requested|Réinitialisation 2FA demandée|طلب إعادة تعيين المصادقة الثنائية
+staff.create|Staff account created|Compte du personnel créé|إنشاء حساب موظف
+staff.update|Staff account updated|Compte du personnel mis à jour|تحديث حساب موظف
+system.backup|Backup created|Sauvegarde créée|إنشاء نسخة احتياطية
+system.restore|Database restored|Base restaurée|استرجاع قاعدة البيانات
+transaction.approval_recorded|Approval recorded (waiting for a second approver)|Approbation enregistrée (en attente d’un second approbateur)|تسجيل موافقة (بانتظار موافِق ثانٍ)
+transaction.create|Transaction recorded|Transaction enregistrée|تسجيل معاملة
+transaction.delete_refused|Deletion refused|Suppression refusée|رفض الحذف
+transaction.execution_reported|Execution reported by the bank|Exécution signalée par la banque|تنفيذ أبلغ عنه البنك
+transaction.execution_simulated|Execution simulated|Exécution simulée|تنفيذ محاكى
+transaction.export|Transactions exported|Transactions exportées|تصدير المعاملات
+transaction.processing_authorized|Handed over for execution|Transmise pour exécution|تسليم للتنفيذ
+transaction.processing_refused|Processing refused by the gate|Traitement refusé par la passerelle|رفض المعالجة من البوابة
+transaction.rescore|Transaction re-scored|Transaction re-notée|إعادة تقييم معاملة
+transaction.reversal_requested|Reversal requested|Contre-passation demandée|طلب عكس العملية
+transaction.status_changed|Decision changed|Décision modifiée|تغيير القرار
+transaction.update|Transaction edited|Transaction modifiée|تعديل معاملة
+user.create|User created|Utilisateur créé|إنشاء مستخدم
+user.delete|User deleted|Utilisateur supprimé|حذف مستخدم
+user.lookup|Identifier lookup|Recherche par identifiant|بحث بالمعرّف
+user.update|User updated|Utilisateur mis à jour|تحديث مستخدم
+user.view_sensitive|Sensitive data viewed|Données sensibles consultées|الاطلاع على بيانات حساسة

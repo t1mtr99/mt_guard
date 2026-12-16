@@ -1,0 +1,26 @@
+# Scheduled jobs in one long-running process: QR lifecycle (every AMLG_QR_MAINTAIN_MINUTES),
+# webhook delivery (every minute), daily backup + audit-chain check (AMLG_BACKUP_HOUR).
+# Every run is recorded (Settings -> System, `manage.py jobs`); failures are logged at ERROR
+# level and written to the audit log. Use EITHER this service OR the timers below, not both.
+[Unit]
+OnFailure=amlg-alert@%n.service
+Description=AML Guardian scheduled jobs
+After=network.target
+
+[Service]
+User=amlg
+Group=amlg
+WorkingDirectory=/opt/amlg/backend
+EnvironmentFile=/etc/amlg/amlg.env
+ExecStart=/opt/amlg/.venv/bin/python manage.py scheduler
+Restart=always
+RestartSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/amlg /var/log/amlg /var/backups/amlg
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

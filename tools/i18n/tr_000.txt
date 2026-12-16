@@ -1,0 +1,159 @@
+5|12 caractères minimum, lettres et chiffres.|12 حرفًا على الأقل، أحرف وأرقام.
+6|123456 ou code de récupération|123456 أو رمز استرداد
+7|4 à 34 caractères.|من 4 إلى 34 حرفًا.
+8|90e centile|المئين التسعون
+10|Une banque avec cet identifiant ou ce nom existe déjà.|يوجد بنك بهذا المعرّف أو الاسم بالفعل.
+11|Un jeton d’accès Bearer est requis.|رمز وصول Bearer مطلوب.
+12|Un client portant ce nom existe déjà.|يوجد عميل برمجي بهذا الاسم بالفعل.
+13|Un autre administrateur doit approuver votre propre demande.|يجب أن يوافق مسؤول آخر على طلبك.
+14|Un mot de passe seul ne suffit pas pour accéder aux données financières. Vous saisirez un code à 6 chiffres de votre téléphone à la connexion et avant les opérations sensibles.|كلمة المرور وحدها لا تكفي للوصول إلى البيانات المالية. ستُدخل رمزًا من 6 أرقام من هاتفك عند تسجيل الدخول وقبل العمليات الحساسة.
+15|Un motif est requis.|السبب مطلوب.
+16|Une note de résolution est requise pour ce statut.|ملاحظة الحل مطلوبة لهذه الحالة.
+17|Une transaction ne peut pas être enregistrée déjà approuvée. Elle est approuvée après la détection ou|لا يمكن تسجيل معاملة وهي موافق عليها مسبقًا. تتم الموافقة بعد الكشف أو
+18|Une transaction avec cet identifiant existe déjà.|توجد معاملة بهذا المعرّف بالفعل.
+19|Un appareil de confiance ne remplace jamais cette vérification.|الجهاز الموثوق لا يعوّض هذا التحقق أبدًا.
+20|Un appareil de confiance évite le code à la connexion pendant exactement {n} jours. Il n’évite jamais la vérification des opérations sensibles.|يعفي الجهاز الموثوق من الرمز عند تسجيل الدخول لمدة {n} أيام بالضبط. ولا يعفي أبدًا من التحقق في العمليات الحساسة.
+21|Un utilisateur est soit une personne, soit une organisation, pas les deux.|المستخدم إما شخص أو مؤسسة، وليس الاثنين معًا.
+22|Le type d’un utilisateur ne peut pas être modifié.|لا يمكن تغيير نوع المستخدم.
+23|Un certificat client valide est requis pour ce client.|شهادة عميل صالحة مطلوبة لهذا العميل.
+24|Une valeur est hors de la plage ou du format autorisés.|قيمة خارج النطاق أو الصيغة المسموح بها.
+25|AML Guardian notifie la banque quand une décision ou une exécution change. Chaque appel est signé : X-AMLG-Signature: t=<time>,v1=HMAC-SHA256(secret, "<time>." + body). Seules les adresses HTTPS publiques sont acceptées.|يُبلغ AML Guardian البنك عند تغيّر قرار أو تنفيذ. كل نداء موقّع: X-AMLG-Signature: t=<time>,v1=HMAC-SHA256(secret, "<time>." + body). لا تُقبل إلا عناوين HTTPS عامة.
+26|AML Guardian nécessite JavaScript.|يتطلب AML Guardian تفعيل JavaScript.
+28|AMLG-QR:… ou la référence sous le code|AMLG-QR:… أو المرجع أسفل الرمز
+29|AMLG_MODEL_PATH est défini mais le fichier n’existe pas.|تم ضبط AMLG_MODEL_PATH لكن الملف غير موجود.
+30|Client API|عميل API
+31|Clients API|عملاء API
+32|APPROUVÉE|موافق عليها
+33|APPROVED n’est pas autorisé à la création.|حالة APPROVED غير مسموحة عند الإنشاء.
+34|Au-dessus du maximum historique|أعلى من الحد الأقصى التاريخي
+35|Accès|الوصول
+36|Compte|الحساب
+37|Compte actif|الحساب نشط
+38|Compte créé|تم إنشاء الحساب
+39|Titulaire du compte :|صاحب الحساب:
+40|N° de compte, n° d’identité, NIF, e-mail ou téléphone|رقم الحساب، رقم الهوية، NIF، البريد أو الهاتف
+41|Numéro de compte|رقم الحساب
+42|Virement de compte à compte|تحويل من حساب إلى حساب
+43|Type de compte|نوع الحساب
+44|Compte mis à jour|تم تحديث الحساب
+45|Comptes, configuration de la détection et administration du système|الحسابات، إعدادات الكشف وإدارة النظام
+46|Action|الإجراء
+47|Activer|تفعيل
+48|Activer l’accès au portail|تفعيل الوصول إلى البوابة
+49|Code d’activation|رمز التفعيل
+50|Actif|نشط
+51|Détecteur actif|الكاشف النشط
+52|Sessions actives|الجلسات النشطة
+53|Activité|النشاط
+54|Ajouter un compte|إضافة حساب
+55|Ajoutez un compte avec « Saisir une clé de configuration » :|أضف حسابًا عبر «إدخال مفتاح الإعداد»:
+56|Ajouter une banque|إضافة بنك
+57|Ajouter une forme juridique|إضافة شكل قانوني
+58|Ajoutez les formes juridiques utilisées par votre établissement (par exemple SARL, SPA, EURL) avant de créer des organisations.|أضف الأشكال القانونية التي تستعملها مؤسستك (مثل SARL وSPA وEURL) قبل إنشاء المؤسسات.
+59|Administration|الإدارة
+60|Administrateur|مسؤول
+61|Après date_to.|بعد date_to.
+62|Après examen, ce paiement n’a pas été accepté et n’a pas été traité.|بعد المراجعة، لم يُقبل هذا الدفع ولم تتم معالجته.
+63|Alerte|تنبيه
+64|Alerte n°|تنبيه رقم
+65|Centre d’alertes|مركز التنبيهات
+66|Alerte mise à jour|تم تحديث التنبيه
+67|Alertes|التنبيهات
+68|Alertes par date de transaction et gravité|التنبيهات حسب تاريخ المعاملة والخطورة
+69|Tout|الكل
+70|Toutes les actions|كل الإجراءات
+71|Toutes les alertes|كل التنبيهات
+72|Toutes les catégories|كل الفئات
+73|Tous les canaux|كل القنوات
+74|Tous les codes|كل الرموز
+75|Toutes les données|كل البيانات
+76|Toutes les décisions|كل القرارات
+77|Tous les appareils révoqués|تم إلغاء كل الأجهزة
+78|Toutes notées|كلها مُقيَّمة
+79|Toutes les sessions se terminent, y compris celle-ci, et aucun appareil ne reste de confiance.|تنتهي كل الجلسات بما فيها هذه، ولا يبقى أي جهاز موثوقًا.
+80|Tous les statuts|كل الحالات
+81|Tous les types|كل الأنواع
+82|Déjà client de la banque ?|عميل لدى البنك بالفعل؟
+83|Existe déjà.|موجود بالفعل.
+84|Déjà inscrit ?|مسجّل بالفعل؟
+85|Déjà pris.|مستعمل بالفعل.
+86|Montant|المبلغ
+87|Montant (DZD)|المبلغ (دج)
+88|Écart de montant|انحراف المبلغ
+89|Montant en DZD|المبلغ بالدينار
+90|Montant au choix|مبلغ حسب اختيارك
+91|Tranches de montant (DZD)|شرائح المبالغ (دج)
+92|Montant envoyé ce jour-là|المبلغ المرسل في ذلك اليوم
+93|Score z du montant|القيمة المعيارية z للمبلغ
+94|Un jeton OAuth2 d’un client bancaire est requis.|رمز OAuth2 لعميل بنكي مطلوب.
+95|Un client OAuth2 appartient à une seule banque.|ينتمي عميل OAuth2 إلى بنك واحد.
+96|Un administrateur doit ajouter des formes juridiques dans Paramètres → Formes juridiques.|يجب على مسؤول إضافة الأشكال القانونية في الإعدادات ← الأشكال القانونية.
+97|Un administrateur doit définir les formes juridiques avant la création d’organisations.|يجب على مسؤول تحديد الأشكال القانونية قبل إنشاء المؤسسات.
+98|Une erreur inattendue s’est produite.|حدث خطأ غير متوقع.
+99|Analysé juste après l’import : {n} transaction(s), {m} alerte(s).|تم التحليل مباشرة بعد الاستيراد: {n} معاملة، {m} تنبيه.
+100|Analyste|محلل
+101|Analyses|التحليلات
+102|Les analyses sont calculées uniquement à partir des transactions enregistrées.|تُحسب التحليلات من المعاملات المسجلة فقط.
+103|Un autre administrateur doit réinitialiser votre double authentification.|يجب على مسؤول آخر إعادة تعيين مصادقتك الثنائية.
+104|Indifférent|أيّ
+105|Tout état d’exécution|أي حالة تنفيذ
+106|Toute forme juridique|أي شكل قانوني
+107|Tout risque|أي خطر
+108|Toute gravité|أي خطورة
+109|Tout statut|أي حالة
+110|N’importe qui|أي شخص
+111|Appliquer aux transactions existantes ?|تطبيق على المعاملات الموجودة؟
+112|Approbation enregistrée. Une deuxième personne habilitée doit approuver avant qu’elle ne prenne effet.|تم تسجيل الموافقة. يجب أن يوافق شخص ثانٍ مخوَّل قبل أن تسري.
+113|Approbations|الموافقات
+114|Approbations (quatre yeux)|الموافقات (مبدأ العيون الأربع)
+115|Approuver|موافقة
+116|Approuver et exécuter ?|الموافقة والتنفيذ؟
+117|Approuvée|موافق عليها
+118|Approuvée et exécutée|تمت الموافقة والتنفيذ
+119|Approuvé par|وافق عليه
+120|Approuvée ≠ Exécutée|موافق عليها ≠ منفّذة
+121|Approuvée, non exécutée|موافق عليها، غير منفّذة
+122|Approuvée, pas encore exécutée.|موافق عليها، لم تُنفّذ بعد.
+123|Approbateur|الموافِق
+124|Tel qu’enregistré auprès de la banque, p. ex. SARL.|كما هو مسجّل لدى البنك، مثل SARL.
+125|M’assigner|إسناد إليّ
+126|Assignées à moi|مسندة إليّ
+127|Responsable|المكلَّف
+128|Le responsable doit être un analyste ou un administrateur actif.|يجب أن يكون المكلَّف محللًا أو مسؤولًا نشطًا.
+129|Transactions associées|المعاملات المرتبطة
+130|Au moins 12 caractères avec lettres et chiffres.|12 حرفًا على الأقل مع أحرف وأرقام.
+131|Au moins 3 caractères.|3 أحرف على الأقل.
+132|Au moins un administrateur de plateforme actif est requis.|مطلوب مسؤول منصة نشط واحد على الأقل.
+133|Joignez un fichier CSV.|أرفق ملف CSV.
+134|Attention|تنبيه
+135|Chaîne d’audit rompue à l’entrée {n} ({p}). Enquêtez immédiatement.|سلسلة التدقيق مكسورة عند السجل {n} ({p}). حقّق فورًا.
+136|Chaîne d’audit intacte : {n} entrées vérifiées.|سلسلة التدقيق سليمة: تم التحقق من {n} سجل.
+137|Journal d’audit|سجل التدقيق
+138|Authentification|المصادقة
+139|Statut automatique des transactions|الحالة التلقائية للمعاملات
+140|Moyenne|المتوسط
+141|Montant moyen|متوسط المبلغ
+144|BLOQUÉE|محظورة
+145|BLOQUÉE à partir du niveau de risque|محظورة ابتداءً من مستوى الخطر
+146|Retour à la connexion|العودة إلى تسجيل الدخول
+147|Sauvegarder maintenant|نسخ احتياطي الآن
+149|Sauvegarde {f} créée et vérifiée par un test de restauration.|تم إنشاء النسخة {f} والتحقق منها باختبار استرجاع.
+150|La sauvegarde {f} a échoué à son test de restauration.|فشلت النسخة {f} في اختبار الاسترجاع.
+151|Banque|البنك
+152|API bancaire|واجهة البنك البرمجية
+153|Identifiant de la banque|معرّف البنك
+154|Compte bancaire|الحساب البنكي
+155|Numéro de compte bancaire|رقم الحساب البنكي
+156|Banque créée|تم إنشاء البنك
+157|Client de la banque ?|عميل لدى البنك؟
+158|Banque introuvable|البنك غير موجود
+159|Le personnel d’une banque ne voit que les clients et transactions de sa banque.|لا يرى موظفو البنك إلا عملاء ومعاملات بنكهم.
+160|Banque mise à jour|تم تحديث البنك
+161|Banques|البنوك
+163|Jeton Bearer|رمز Bearer
+164|Comportement|السلوك
+165|Indicateurs comportementaux|مؤشرات سلوكية
+166|En cours de vérification par la banque|قيد التحقق من البنك
+167|En dessous du niveau REVUE, le statut est APPROUVÉE. Les décisions manuelles ne sont jamais modifiées par la détection. Politique hybride recommandée : risque élevé → REVUE avec escalade et deux approbateurs ; seul le critique → BLOQUÉE.|تحت مستوى المراجعة تكون الحالة «موافق عليها». لا يغيّر الكشف القرارات اليدوية أبدًا. السياسة الهجينة الموصى بها: خطر مرتفع ← مراجعة مع تصعيد وموافقَين؛ الحرج فقط ← حظر.
+168|Bloquer|حظر
+169|Bloquer cette transaction ?|حظر هذه المعاملة؟

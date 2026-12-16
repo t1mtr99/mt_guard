@@ -1,0 +1,180 @@
+700|Payer à|الدفع إلى
+701|Payeur|الدافع
+702|Payeurs|الدافعون
+703|Paiement|الدفع
+704|Codes QR de paiement, leur statut, expiration et réutilisation (calculés à partir des transactions)|رموز QR للدفع وحالتها وانتهاؤها وإعادة استعمالها (محسوبة من المعاملات)
+705|Paiement approuvé|تمت الموافقة على الدفع
+706|Paiement en cours de traitement|الدفع قيد المعالجة
+707|Paiement effectué|اكتمل الدفع
+708|Paiement refusé|رُفض الدفع
+709|Détails du paiement|تفاصيل الدفع
+710|Paiement échoué|فشل الدفع
+711|Moyen de paiement|طريقة الدفع
+712|Paiement non accepté|الدفع غير مقبول
+713|Paiement en attente d’une vérification de sécurité|الدفع معلّق لفحص أمني
+714|Motif du paiement|غرض الدفع
+715|Paiement reçu|تم استلام دفعة
+716|Paiement contre-passé|تم عكس الدفع
+717|Paiement à un commerçant|دفع لتاجر
+718|Paiement {ref}|الدفع {ref}
+719|Paiements|المدفوعات
+720|Paiements (qr_reuse_count)|المدفوعات (qr_reuse_count)
+721|Paiements autorisés par code QR|المدفوعات المسموحة لكل رمز QR
+722|Les paiements d’une entreprise vers une personne ne sont pas pris en charge.|الدفع من مؤسسة إلى شخص غير مدعوم.
+723|Paiements depuis le portail|المدفوعات من البوابة
+724|Les paiements correspondant à cette vue apparaîtront ici.|ستظهر هنا المدفوعات المطابقة لهذا العرض.
+725|Paie|يدفع
+726|En attente|قيد الانتظار
+727|Action en attente|إجراء قيد الانتظار
+728|Approbations en attente|الموافقات المعلّقة
+729|Décisions de schéma en attente|قرارات مخطط البيانات المعلّقة
+730|Autorisations|الصلاحيات
+731|Personne|شخص
+732|Personnes|الأشخاص
+733|Téléphone|الهاتف
+734|Numéro de téléphone|رقم الهاتف
+735|Choisissez une autre période.|اختر فترة أخرى.
+736|Lieux d’où vous payez habituellement. Appuyez sur Entrée après chacun.|الأماكن التي تدفع منها عادة. اضغط Enter بعد كل واحد.
+737|Plateforme|المنصة
+738|Plateforme (toutes les banques)|المنصة (كل البنوك)
+739|Personnel de la plateforme (toutes les banques)|موظفو المنصة (كل البنوك)
+740|Pointez la caméra vers le code QR du commerçant.|وجّه الكاميرا نحو رمز QR الخاص بالتاجر.
+741|Portail|البوابة
+742|Accès au portail rétabli|تمت استعادة الوصول إلى البوابة
+743|Accès au portail suspendu|تم تعليق الوصول إلى البوابة
+744|Accès au portail suspendu.|تم تعليق الوصول إلى البوابة.
+745|Compte portail|حساب البوابة
+746|Fractionnement possible|تجزئة محتملة
+747|Précision|الدقة
+748|La précision exige que les analystes clôturent les alertes comme fraude confirmée ou faux positif.|تتطلب الدقة أن يغلق المحللون التنبيهات كاحتيال مؤكد أو إنذار كاذب.
+749|Page précédente|الصفحة السابقة
+750|Les secrets précédents restent valables jusqu’au {d}.|تبقى الأسرار السابقة صالحة حتى {d}.
+751|Prix|السعر
+752|Prix (DZD)|السعر (دج)
+753|Prix {p}|السعر {p}
+754|Transactions antérieures de l’émetteur|المعاملات السابقة للمرسل
+755|Utilisations antérieures du code QR|الاستعمالات السابقة لرمز QR
+756|En traitement|قيد المعالجة
+757|La passerelle de traitement a autorisé le paiement (simulation — rien n’a été transféré).|سمحت بوابة المعالجة بالدفع (محاكاة — لم يُحوَّل شيء).
+758|La passerelle de traitement retient le paiement jusqu’à l’examen de la banque (simulation).|تُبقي بوابة المعالجة الدفع معلّقًا حتى مراجعة البنك (محاكاة).
+759|La passerelle de traitement a refusé le paiement (simulation).|رفضت بوابة المعالجة الدفع (محاكاة).
+760|Produit|المنتج
+761|Produit / service|المنتج / الخدمة
+762|Identifiant du produit / service|معرّف المنتج / الخدمة
+763|Identifiant du produit|معرّف المنتج
+764|Produit créé|تم إنشاء المنتج
+765|Produit supprimé|تم حذف المنتج
+766|Produit ou service|منتج أو خدمة
+767|Produit ou service (facultatif)|منتج أو خدمة (اختياري)
+768|Produit mis à jour|تم تحديث المنتج
+769|Produits et services|المنتجات والخدمات
+770|Les produits sont facultatifs sur une transaction : un virement P2P peut n’en concerner aucun.|المنتجات اختيارية في المعاملة: قد لا يخص التحويل P2P أي منتج.
+771|Les produits utilisés par des transactions ne peuvent pas être supprimés.|لا يمكن حذف منتجات استُعملت في معاملات.
+772|Profil|الملف الشخصي
+773|Profil et mot de passe|الملف الشخصي وكلمة المرور
+774|Les détails du profil sont requis.|تفاصيل الملف الشخصي مطلوبة.
+775|Profil mis à jour|تم تحديث الملف الشخصي
+776|Protégez ce compte avec la double authentification.|احمِ هذا الحساب بالمصادقة الثنائية.
+777|Protégez votre compte avec un second facteur.|احمِ حسابك بعامل ثانٍ.
+778|Protégez vos paiements avec un second facteur : un code à 6 chiffres d’une application d’authentification sur votre téléphone, demandé à la connexion et avant les paiements importants.|احمِ مدفوعاتك بعامل ثانٍ: رمز من 6 أرقام من تطبيق مصادقة على هاتفك، يُطلب عند تسجيل الدخول وقبل المدفوعات الكبيرة.
+779|Achats|المشتريات
+780|Motif|الغرض
+781|Code QR|رمز QR
+782|Identifiant du code QR|معرّف رمز QR
+783|Code QR créé|تم إنشاء رمز QR
+784|Code QR supprimé|تم حذف رمز QR
+785|Paiement par code QR|دفع برمز QR
+786|Code QR reconnu. Choisissez le commerçant ci-dessous.|تم التعرف على رمز QR. اختر التاجر أدناه.
+787|Réutilisation du code QR|إعادة استعمال رمز QR
+788|Code QR mis à jour|تم تحديث رمز QR
+789|Codes QR|رموز QR
+790|Les codes QR sont liés aux transactions via USES_QR.|ترتبط رموز QR بالمعاملات عبر USES_QR.
+791|Codes QR utilisés|رموز QR المستعملة
+792|Codes QR utilisés plus d’une fois|رموز QR استُعملت أكثر من مرة
+793|QR expiré au moment du paiement|QR منتهٍ عند الدفع
+794|REJETÉE|مرفوضة
+795|REVUE|مراجعة
+796|REVUE à partir du niveau de risque|مراجعة ابتداءً من مستوى الخطر
+797|Succession rapide|تتابع سريع
+798|Rythme par jour actif|المعدل لكل يوم نشاط
+799|Ratio à la moyenne|النسبة إلى المتوسط
+800|Ratio à la moyenne de l’émetteur|النسبة إلى متوسط المرسل
+801|Relancer la détection|إعادة تشغيل الكشف
+802|Re-noter toutes les transactions ?|إعادة تقييم كل المعاملات؟
+803|{n} transactions re-notées|تمت إعادة تقييم {n} معاملة
+804|Accès en lecture seule, comptes bancaires, numéros d’identité et coordonnées masqués.|وصول للقراءة فقط مع إخفاء الحسابات البنكية وأرقام الهوية ومعلومات الاتصال.
+805|Lecture seule : seuls les administrateurs peuvent modifier les seuils.|للقراءة فقط: المسؤولون وحدهم يغيّرون العتبات.
+806|Lit toutes les données en clair, crée et modifie les enregistrements, traite les alertes et exporte en CSV.|يقرأ كل البيانات دون إخفاء، وينشئ السجلات ويعدّلها، ويعالج التنبيهات ويصدّر CSV.
+807|Mode bancaire réel|الوضع البنكي الحقيقي
+808|Motif|السبب
+809|Motif de la modification (montré à l’approbateur)|سبب التغيير (يُعرض على الموافِق)
+810|Motif du statut initial|سبب الحالة الأولية
+811|Motif :|السبب:
+812|Les motifs et les noms des réviseurs ne sont visibles que par les analystes et administrateurs.|الأسباب وأسماء المراجعين مرئية للمحللين والمسؤولين فقط.
+813|Reçu|مستلم
+814|Destinataire|المستلم
+815|Identifiant du destinataire|معرّف المستلم
+816|Identifiant utilisateur du destinataire|معرّف المستخدم المستلم
+817|Destinataires|المستلمون
+818|Activité récente|النشاط الأخير
+819|Activité de connexion récente|نشاط تسجيل الدخول الأخير
+820|Activité suspecte récente|نشاط مشبوه حديث
+821|Transactions récentes|المعاملات الأخيرة
+822|Mises à jour récemment|المحدَّثة مؤخرًا
+823|Numéro de compte du destinataire|رقم حساب المستلم
+824|Destinataire déjà payé|مستلم دُفع له سابقًا
+825|Destinataires|المستلمون
+826|Enregistrée|مسجلة
+827|Enregistrée comme|سُجّلت كـ
+828|Registres|السجلات
+829|Codes de récupération — enregistrez-les maintenant|رموز الاسترداد — احفظها الآن
+830|Récurrent|متكرر
+831|Paiement récurrent|دفع متكرر
+832|Paiement récurrent (par exemple une facture mensuelle). Chaque paiement est effectué séparément.|دفع متكرر (مثل فاتورة شهرية). كل دفعة تتم على حدة.
+833|Référence|المرجع
+834|Inscrit|مسجّل
+835|Utilisateurs enregistrés|المستخدمون المسجلون
+836|Rejeter|رفض
+837|Rejeter cette demande ?|رفض هذا الطلب؟
+838|Rejetée|مرفوضة
+839|Enregistrements liés|سجلات مرتبطة
+840|Transaction liée|المعاملة المرتبطة
+841|Reste aujourd’hui : {a} DZD.|المتبقي اليوم: {a} دج.
+842|Retirer le filtre de règle|إزالة تصفية القاعدة
+843|Remplacer|استبدال
+844|Remplacer l’authentificateur|استبدال تطبيق المصادقة
+845|Remplacer les codes de récupération ?|استبدال رموز الاسترداد؟
+846|Signalé par la banque|أبلغ عنه البنك
+847|Demande|الطلب
+848|Demander une contre-passation|طلب عكس العملية
+849|Le corps de la requête doit être un objet JSON.|يجب أن يكون محتوى الطلب كائن JSON.
+850|Le corps de la requête doit être du JSON valide.|يجب أن يكون محتوى الطلب JSON صالحًا.
+851|Demande enregistrée. Un deuxième administrateur doit l’approuver dans les 24 heures.|تم تسجيل الطلب. يجب أن يوافق عليه مسؤول ثانٍ خلال 24 ساعة.
+852|Demande rejetée|تم رفض الطلب
+853|Demander la réinitialisation|طلب إعادة التعيين
+854|Demander une contre-passation|طلب عكس العملية
+855|Demande envoyée pour une seconde approbation|أُرسل الطلب لموافقة ثانية
+856|Demande envoyée. Les secrets sont montrés à l’administrateur qui l’approuve.|أُرسل الطلب. تُعرض الأسرار على المسؤول الذي يوافق عليه.
+857|La signature de la requête n’est pas valide.|توقيع الطلب غير صالح.
+858|Demandé par|طلبه
+859|La portée demandée dépasse ce qui est autorisé pour ce client.|الصلاحية المطلوبة تتجاوز ما هو مسموح لهذا العميل.
+860|Les requêtes avec ses identifiants et jetons sont refusées immédiatement.|تُرفض فورًا الطلبات التي تستعمل بياناته ورموزه.
+861|Requis|مطلوب
+862|Requis avant de pouvoir utiliser votre compte.|مطلوب قبل استعمال حسابك.
+863|Requis.|مطلوب.
+864|Réinitialiser|إعادة تعيين
+865|Réinitialiser la 2FA|إعادة تعيين المصادقة الثنائية
+866|Réinitialiser le mot de passe|إعادة تعيين كلمة المرور
+867|Réinitialiser la double authentification ?|إعادة تعيين المصادقة الثنائية؟
+868|Résidence|مكان الإقامة
+869|Résolution|الحل
+870|Se résout vers une adresse non publique.|يُحال إلى عنوان غير عام.
+871|Rétablir les valeurs par défaut|استعادة القيم الافتراضية
+872|Rétablir l’accès au portail|استعادة الوصول إلى البوابة
+873|Résultat|النتيجة
+874|Analyse de réutilisation|تحليل إعادة الاستعمال
+875|Réutilisé|مُعاد استعماله
+876|Contre-passation en cours|عكس العملية جارٍ
+877|Contre-passation demandée|طُلب عكس العملية
+878|Contre-passation demandée. Un deuxième administrateur doit l’approuver.|طُلب عكس العملية. يجب أن يوافق عليه مسؤول ثانٍ.
+879|Contre-passée|معكوسة

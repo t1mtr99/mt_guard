@@ -1,0 +1,178 @@
+520|Chargez vos données extraites en fichiers CSV UTF-8. Importez dans cet ordre pour que les références se résolvent. Chaque fichier est validé avec les mêmes règles que les formulaires et importé en tout ou rien.|حمّل بياناتك المستخرجة كملفات CSV بترميز UTF-8. استورد بهذا الترتيب لتُحلّ المراجع. يُتحقق من كل ملف بنفس قواعد النماذج ويُستورد كاملًا أو لا شيء.
+521|Chargement du portail client…|جارٍ تحميل بوابة العملاء…
+522|Chargement…|جارٍ التحميل…
+523|Lieu|المكان
+524|Lieu (ville / wilaya)|المكان (المدينة / الولاية)
+525|Accès perdu ou activité suspecte ?|فقدت الوصول أو لاحظت نشاطًا مشبوهًا؟
+526|Authentificateur perdu — identité vérifiée|فُقد تطبيق المصادقة — تم التحقق من الهوية
+527|Faible|منخفض
+528|Accès machine à machine pour les banques (identifiants client OAuth 2.0, requêtes signées, portées minimales). Les humains n’utilisent jamais ces identifiants ; les codes des applications d’authentification ne servent jamais entre systèmes.|وصول آلي بين الأنظمة للبنوك (OAuth 2.0 client credentials، طلبات موقّعة، صلاحيات دنيا). لا يستعمل البشر هذه البيانات أبدًا؛ ولا تُستعمل رموز تطبيقات المصادقة بين الأنظمة.
+529|Décision manuelle par {u} · {d}|قرار يدوي من {u} · {d}
+530|Décision manuelle · {d}|قرار يدوي · {d}
+531|Montant max / min|أكبر / أصغر مبلغ
+532|Montant max (DZD)|أقصى مبلغ (دج)
+533|Moyen à partir de|متوسط ابتداءً من
+534|Moyen ≥ {a} · Élevé ≥ {b} · Critique ≥ {c}|متوسط ≥ {a} · مرتفع ≥ {b} · حرج ≥ {c}
+535|Montant min (DZD)|أدنى مبلغ (دج)
+536|Transactions antérieures minimales avant application des règles comportementales|الحد الأدنى من المعاملات السابقة قبل تطبيق القواعد السلوكية
+537|En-tête Idempotency-Key manquant ou invalide.|ترويسة Idempotency-Key مفقودة أو غير صالحة.
+538|X-AMLG-Timestamp manquant ou périmé.|X-AMLG-Timestamp مفقود أو قديم.
+539|Le fichier du modèle ne correspond pas à AMLG_MODEL_SHA256 et n’a PAS été chargé. Les règles sont utilisées.|ملف النموذج لا يطابق AMLG_MODEL_SHA256 ولم يُحمَّل. تُستعمل القواعد.
+540|Fichier du modèle : {f} · SHA-256 vérifié|ملف النموذج: {f} · تم التحقق من SHA-256
+541|Intégrité du modèle|سلامة النموذج
+542|Modèle non chargé : définissez AMLG_MODEL_SHA256 avec l’empreinte approuvée du fichier. Les règles sont utilisées.|لم يُحمَّل النموذج: اضبط AMLG_MODEL_SHA256 على بصمة الملف المعتمدة. تُستعمل القواعد.
+543|Transfert d’argent|تحويل أموال
+544|Plus de filtres|مزيد من عوامل التصفية
+545|Multiplicateur du maximum historique|مضاعف الحد الأقصى التاريخي
+546|Multiplicateur du rythme quotidien habituel|مضاعف المعدل اليومي المعتاد
+547|Doit être APPROVED, REVIEW ou BLOCKED.|يجب أن تكون APPROVED أو REVIEW أو BLOCKED.
+548|Doit être APPROVED, REVIEW, REJECTED ou BLOCKED.|يجب أن تكون APPROVED أو REVIEW أو REJECTED أو BLOCKED.
+549|Doit être B2B, P2B ou P2P.|يجب أن يكون B2B أو P2B أو P2P.
+550|Doit être portal, staff, import ou bank_api.|يجب أن تكون portal أو staff أو import أو bank_api.
+551|Nom|الاسم
+552|Le nom, l’identité et le numéro de compte sont vérifiés par la banque. Contactez votre agence pour les modifier.|الاسم والهوية ورقم الحساب يتحقق منها البنك. اتصل بوكالتك لتغييرها.
+553|Nom, identifiant ou motif du paiement|الاسم أو المعرّف أو غرض الدفع
+554|Nom, nom commercial ou identifiant utilisateur|الاسم أو الاسم التجاري أو معرّف المستخدم
+555|Identité nationale|الهوية الوطنية
+556|Numéro d’identité nationale|رقم بطاقة التعريف الوطنية
+557|Jamais|أبدًا
+558|Nouvelle|جديد
+559|Nouveau client API|عميل API جديد
+560|Nouveau code QR|رمز QR جديد
+561|Nouvelle banque|بنك جديد
+562|Nouveau client|عميل جديد
+563|Nouveau client ?|عميل جديد؟
+564|Nouvelle intégration|تكامل جديد
+565|Nouvelle forme juridique|شكل قانوني جديد
+566|Nouveau mot de passe|كلمة المرور الجديدة
+567|Nouveau paiement|دفع جديد
+568|Nouveau produit|منتج جديد
+569|Nouveau produit / service|منتج / خدمة جديدة
+570|Nouveau destinataire, montant élevé|مستلم جديد، مبلغ مرتفع
+571|Nouveau destinataire : ratio à la moyenne|مستلم جديد: النسبة إلى المتوسط
+572|Nouveaux codes de récupération|رموز استرداد جديدة
+573|De nouveaux secrets sont émis ; les précédents restent valables 24 heures.|تُصدر أسرار جديدة؛ وتبقى السابقة صالحة 24 ساعة.
+574|Nouveau compte du personnel|حساب موظف جديد
+575|Nouveau statut|الحالة الجديدة
+576|Nouvelle transaction|معاملة جديدة
+577|Nouvel utilisateur|مستخدم جديد
+578|Plus récents d’abord|الأحدث أولًا
+579|Page suivante|الصفحة التالية
+580|Non|لا
+581|Aucun client API|لا يوجد عملاء API
+582|Aucune adresse IP enregistrée|لا توجد عناوين IP مسجلة
+583|Aucun code QR ne correspond|لا توجد رموز QR مطابقة
+584|Aucun code QR enregistré|لا توجد رموز QR مسجلة
+585|Aucune activité enregistrée|لا يوجد نشاط مسجل
+586|Aucune activité pour l’instant.|لا يوجد نشاط بعد.
+587|Aucune alerte n’a encore été clôturée comme fraude confirmée ou faux positif : la précision des règles ne peut pas être mesurée.|لم يُغلق أي تنبيه بعد كاحتيال مؤكد أو إنذار كاذب، لذا لا يمكن قياس دقة القواعد.
+588|Aucune alerte ici|لا توجد تنبيهات هنا
+589|Aucune alerte sur cette période|لا توجد تنبيهات في هذه الفترة
+590|Aucune banque pour l’instant|لا توجد بنوك بعد
+591|Pas encore de données|لا توجد بيانات بعد
+592|Aucun identifiant d’appareil enregistré|لا توجد معرّفات أجهزة مسجلة
+593|Aucun changement d’appareil détecté|لم يُكتشف تغيير في الأجهزة
+594|Aucun appareil ni IP enregistré|لا يوجد جهاز أو IP مسجل
+595|Aucune entrée|لا توجد سجلات
+596|Aucune correspondance exacte pour « {q} ». Affichage des transactions qui le contiennent.|لا يوجد تطابق تام لـ «{q}». عرض المعاملات التي تحتويه.
+597|Sans expiration|بدون انتهاء
+598|Aucun import pour l’instant.|لا يوجد استيراد بعد.
+599|Aucune forme juridique définie|لا توجد أشكال قانونية محددة
+600|Aucune forme juridique définie pour l’instant|لم تُحدَّد أشكال قانونية بعد
+601|Aucun commerçant disponible|لا يوجد تجار متاحون
+602|Aucune alerte ouverte|لا توجد تنبيهات مفتوحة
+603|Aucun autre client ne détient ce numéro de compte.|لا يملك أي عميل آخر رقم الحساب هذا.
+604|Aucun paiement pour l’instant|لا توجد مدفوعات بعد
+605|Aucun produit ne correspond|لا توجد منتجات مطابقة
+606|Aucun produit ni service pour l’instant|لا توجد منتجات أو خدمات بعد
+607|Aucune vraie banque n’est connectée. Les exécutions sont simulées et aucun argent ne circule. Le mode bancaire réel exige une intégration bancaire autorisée, des tests en sandbox et une revue juridique et de sécurité ; sinon le serveur refuse de démarrer dans ce mode.|لا يوجد بنك حقيقي متصل. التنفيذ محاكى ولا تتحرك أي أموال. يتطلب الوضع البنكي الحقيقي تكاملًا بنكيًا مرخّصًا واختبارات Sandbox ومراجعة قانونية وأمنية؛ وإلا يرفض الخادم الإقلاع بهذا الوضع.
+608|Aucune demande pour l’instant|لا توجد طلبات بعد
+609|Aucune règle déclenchée|لم تُفعَّل أي قاعدة
+610|Aucune règle déclenchée pour cette transaction.|لم تُفعَّل أي قاعدة لهذه المعاملة.
+611|Aucun émetteur n’a utilisé plus d’un appareil dans la fenêtre.|لم يستعمل أي مرسل أكثر من جهاز في النافذة.
+612|Aucun modèle entraîné configuré. Les scores proviennent de la base de règles.|لا يوجد نموذج مدرَّب. الدرجات من القواعد الأساسية.
+613|Aucune transaction|لا توجد معاملات
+614|Aucune transaction pour ce produit|لا توجد معاملات لهذا المنتج
+615|Aucune transaction sur cette période|لا توجد معاملات في هذه الفترة
+616|Aucune transaction dans cette fenêtre|لا توجد معاملات في هذه النافذة
+617|Aucune transaction ne correspond à ces filtres|لا توجد معاملات تطابق عوامل التصفية
+618|Aucune transaction enregistrée|لا توجد معاملات مسجلة
+619|Aucune transaction enregistrée pour l’instant|لا توجد معاملات مسجلة بعد
+620|Aucune transaction enregistrée.|لا توجد معاملات مسجلة.
+621|Pas encore de transaction|لا توجد معاملات بعد
+622|Aucun appareil de confiance. À la connexion, vous pouvez faire confiance à un appareil personnel pendant 7 jours.|لا يوجد جهاز موثوق. عند تسجيل الدخول يمكنك الوثوق بجهاز شخصي لمدة 7 أيام.
+623|Aucun utilisateur ne détient cet identifiant.|لا يملك أي مستخدم هذا المعرّف.
+624|Aucun utilisateur ne correspond|لا يوجد مستخدمون مطابقون
+625|Aucun utilisateur pour l’instant|لا يوجد مستخدمون بعد
+626|Aucun|لا شيء
+627|Aucun (CONCERNS 0,1)|لا شيء (CONCERNS 0,1)
+628|Rien d’enregistré|لا شيء مسجل
+629|Pas un paiement QR|ليس دفعًا عبر QR
+630|Non accepté|غير مقبول
+631|Non autorisé|غير مسموح
+632|Non approuvée : elle ne peut pas être exécutée.|غير موافق عليها: لا يمكن تنفيذها.
+633|Non configuré|غير مُعدّ
+634|Non détectable avec le modèle actuel|غير قابل للكشف بالنموذج الحالي
+635|Non traité|لم يُعالج
+636|Non enregistré|غير مسجل
+637|Non noté|غير مُقيَّم
+638|Pas encore noté|لم يُقيَّم بعد
+639|Non défini|غير محدد
+640|Utilisé dans aucune transaction pour l’instant|لم يُستعمل في أي معاملة بعد
+641|Note ajoutée|تمت إضافة الملاحظة
+642|Rien de signalé pour l’instant|لا شيء مُبلَّغ عنه بعد
+643|Rien ici pour l’instant|لا شيء هنا بعد
+644|Aucun résultat|لا توجد نتائج
+645|Rien de noté pour l’instant|لا شيء مُقيَّم بعد
+646|Rien à mettre à jour.|لا شيء للتحديث.
+647|Rien en attente d’approbation|لا شيء ينتظر الموافقة
+648|Notifications|الإشعارات
+649|OAuth2 + HMAC|OAuth2 + HMAC
+650|OAuth2 + requêtes signées (recommandé)|OAuth2 + طلبات موقّعة (موصى به)
+651|ORG → P n’est pas défini (B2B, P2B, P2P uniquement).|ORG ← P غير معرّف (B2B وP2B وP2P فقط).
+652|Désactivée|معطّلة
+653|Plus anciens d’abord|الأقدم أولًا
+654|Activée|مفعّلة
+655|Sur un téléphone, vous pouvez ouvrir directement le lien de configuration :|على الهاتف يمكنك فتح رابط الإعداد مباشرة:
+656|En attente|معلّق
+657|Une approbation enregistrée. Une deuxième personne, différente, doit approuver.|تم تسجيل موافقة واحدة. يجب أن يوافق شخص ثانٍ مختلف.
+658|Ponctuel|لمرة واحدة
+659|Seule une transaction en traitement peut recevoir un résultat d’exécution.|لا يمكن تسجيل نتيجة تنفيذ إلا لمعاملة قيد المعالجة.
+660|Seuls les clients OAuth2 actifs peuvent être renouvelés. Remplacez un jeton historique par un nouveau client OAuth2.|لا يمكن تدوير إلا عملاء OAuth2 النشطين. استبدل الرمز القديم بعميل OAuth2 جديد.
+661|Seule une transaction exécutée peut être contre-passée.|لا يمكن عكس إلا معاملة منفّذة.
+662|Seul grant_type=client_credentials est pris en charge.|لا يُدعم إلا grant_type=client_credentials.
+663|Uniquement sur un appareil personnel et protégé. Les opérations sensibles demandent toujours un code.|على جهاز شخصي محمي فقط. العمليات الحساسة تطلب رمزًا دائمًا.
+664|Uniquement sur votre propre téléphone ou ordinateur. Les paiements importants demandent toujours un code.|على هاتفك أو حاسوبك الخاص فقط. المدفوعات الكبيرة تطلب رمزًا دائمًا.
+665|Ouvertes|مفتوحة
+666|Alertes ouvertes|التنبيهات المفتوحة
+667|Alertes ouvertes par gravité|التنبيهات المفتوحة حسب الخطورة
+668|Ouvrir une alerte à partir du niveau|فتح تنبيه ابتداءً من المستوى
+669|Ouvrir l’import de données|فتح استيراد البيانات
+670|Ouvrir Fraude et risque|فتح الاحتيال والمخاطر
+671|Ouvrir dans l’application d’authentification|فتح في تطبيق المصادقة
+672|Ouvrir la navigation|فتح القائمة
+673|Sessions ouvertes|الجلسات المفتوحة
+674|Ouvrez votre accès Guardian Pay en une minute.|افتح وصولك إلى Guardian Pay في دقيقة.
+675|Mode de fonctionnement|وضع التشغيل
+676|Facultatif|اختياري
+677|Organisation|مؤسسة
+678|Organisation (ORG)|مؤسسة (ORG)
+679|Les paiements d’une organisation vers une personne n’ont pas de type de transaction dans le modèle de référence.|لا يوجد نوع معاملة للدفع من مؤسسة إلى شخص في النموذج المرجعي.
+680|Organisations|المؤسسات
+681|Le résultat doit être executed ou failed.|يجب أن تكون النتيجة executed أو failed.
+682|Vue d’ensemble|نظرة عامة
+685|Les appels POST exigent aussi|نداءات POST تتطلب أيضًا
+686|Les requêtes POST exigent un en-tête Idempotency-Key (8 à 100 caractères).|طلبات POST تتطلب ترويسة Idempotency-Key (من 8 إلى 100 حرف).
+687|Page introuvable|الصفحة غير موجودة
+688|Page {a} / {b}|الصفحة {a} / {b}
+689|Pagination|ترقيم الصفحات
+690|Payé (approuvé)|مدفوع (موافق عليه)
+691|Parties|الأطراف
+692|Mot de passe|كلمة المرور
+693|Mot de passe modifié|تم تغيير كلمة المرور
+694|Mot de passe modifié. Les autres appareils ont été déconnectés.|تم تغيير كلمة المرور. تم تسجيل خروج الأجهزة الأخرى.
+695|Mot de passe trop faible.|كلمة المرور ضعيفة جدًا.
+696|Payer|ادفع
+697|Payer un commerçant|الدفع لتاجر
+698|Payer par code QR|الدفع برمز QR
+699|Payez des commerçants, envoyez de l’argent et suivez vos paiements.|ادفع للتجار، أرسل الأموال وتابع مدفوعاتك.

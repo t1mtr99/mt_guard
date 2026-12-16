@@ -1,0 +1,11 @@
+# Alternative to systemd (crontab -e as the amlg user). Environment comes from /etc/amlg/amlg.env.
+# QR lifecycle every 5 minutes (expiry, exhaustion, replacement codes) - runs even if nobody uses the site
+*/5 * * * *  cd /opt/amlg/backend && set -a && . /etc/amlg/amlg.env && /opt/amlg/.venv/bin/python manage.py qr-maintain >> /var/log/amlg/jobs.log 2>&1
+# Webhooks every minute
+* * * * *    cd /opt/amlg/backend && set -a && . /etc/amlg/amlg.env && /opt/amlg/.venv/bin/python manage.py deliver-webhooks >> /var/log/amlg/jobs.log 2>&1
+# Daily backup (checksum + restore test + retention) and audit-chain check
+0 2 * * *    cd /opt/amlg/backend && set -a && . /etc/amlg/amlg.env && /opt/amlg/.venv/bin/python manage.py backup >> /var/log/amlg/jobs.log 2>&1
+30 2 * * *   cd /opt/amlg/backend && set -a && . /etc/amlg/amlg.env && /opt/amlg/.venv/bin/python manage.py verify-audit >> /var/log/amlg/jobs.log 2>&1
+# External audit copies every minute (file / syslog over TLS) and a health check every 15 minutes
+* * * * *    cd /opt/amlg/backend && set -a && . /etc/amlg/amlg.env && /opt/amlg/.venv/bin/python manage.py audit-ship >> /var/log/amlg/jobs.log 2>&1
+*/15 * * * * cd /opt/amlg/backend && set -a && . /etc/amlg/amlg.env && /opt/amlg/.venv/bin/python manage.py jobs --check >> /var/log/amlg/jobs.log 2>&1 || logger -p user.err -t amlg "scheduled jobs unhealthy"
